@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/pinhead",
   "type": "module",
-  "version": "1.0.44",
+  "version": "1.0.45",
   "homepage": "https://icon-sets.iconify.design/pinhead/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "CC0-1.0",
@@ -173,6 +173,10 @@
     "./3-plus-above-water": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/3/3-plus-above-water.svelte"
+    },
+    "./3x3-grid": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/3/3x3-grid.svelte"
     },
     "./4-above-water": {
       "types": "./types/gfwqskkx.d.ts",
@@ -4385,6 +4389,18 @@
     "./giraffe": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/g/giraffe.svelte"
+    },
+    "./glider-circles": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/g/glider-circles.svelte"
+    },
+    "./glider-circles-in-3x3-grid": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/g/glider-circles-in-3x3-grid.svelte"
+    },
+    "./glider-pattern-in-3x3-grid": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/g/glider-pattern-in-3x3-grid.svelte"
     },
     "./globe": {
       "types": "./types/gfwqskkx.d.ts",
@@ -8922,6 +8938,14 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/scaffold.svelte"
     },
+    "./scalene-triangle": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/scalene-triangle.svelte"
+    },
+    "./scalene-triangle-outline": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/scalene-triangle-outline.svelte"
+    },
     "./school-bus": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/school-bus.svelte"
@@ -10181,6 +10205,14 @@
     "./tall-chevron-up-outline": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/tall-chevron-up-outline.svelte"
+    },
+    "./tall-eaved-gabled-building-with-door": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/tall-eaved-gabled-building-with-door.svelte"
+    },
+    "./tall-eaved-gabled-building-with-door-and-scalene-triangle-outline": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/tall-eaved-gabled-building-with-door-and-scalene-triangle-outline.svelte"
     },
     "./tall-gate": {
       "types": "./types/gfwqskkx.d.ts",
