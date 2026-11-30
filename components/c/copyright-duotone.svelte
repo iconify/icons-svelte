@@ -1,0 +1,31 @@
+<script>
+import Icon from '@iconify/css-svelte';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="nrj6p8qat"><path class="g2u3clbzs"/><path class="i0w2jxb7p"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="keyline-icons:copyright-duotone" {...props}></Icon>
+<style>
+:global(.g2u3clbzs) {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M12 1C18.0753 1 23 5.9247 23 12C23 18.0753 18.0753 23 12 23C5.9247 23 1 18.0753 1 12C1 5.9247 5.9247 1 12 1Z");
+  stroke: none;
+}
+
+:global(.i0w2jxb7p) {
+  d: path("M14.4 8.8C13.7076 8.2807 12.8655 8 12 8C9.7909 8 8 9.7909 8 12C8 14.2091 9.7909 16 12 16C12.8655 16 13.7076 15.7193 14.4 15.2");
+}
+
+:global(.nrj6p8qat) {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+</style>
