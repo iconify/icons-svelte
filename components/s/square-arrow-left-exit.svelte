@@ -1,0 +1,14 @@
+<script>
+import Icon from '@iconify/css-svelte';
+import '../../css/d/dt0cm9dhy.css';
+import '../../css/p/p6u14u35m.css';
+import '../../css/f/fsr2z7bpd.css';
+import '../../css/r/rgspmqbbc.css';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="dt0cm9dhy"><path class="p6u14u35m"/><path class="fsr2z7bpd"/><path class="rgspmqbbc"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="kineticons:square-arrow-left-exit" {...props}></Icon>

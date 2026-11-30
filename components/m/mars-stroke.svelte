@@ -1,0 +1,15 @@
+<script>
+import Icon from '@iconify/css-svelte';
+import '../../css/d/dt0cm9dhy.css';
+import '../../css/p/p0w_3-bvb.css';
+import '../../css/c/c3147o8ct.css';
+import '../../css/l/l1-42qb3x.css';
+import '../../css/y/ytpgbmgat.css';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="dt0cm9dhy"><path class="p0w_3-bvb"/><path class="c3147o8ct"/><path class="l1-42qb3x"/><path class="ytpgbmgat"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="kineticons:mars-stroke" {...props}></Icon>

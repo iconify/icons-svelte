@@ -1,0 +1,18 @@
+<script>
+import Icon from '@iconify/css-svelte';
+import '../../css/d/dt0cm9dhy.css';
+import '../../css/w/wrsa6masq.css';
+import '../../css/i/ipjfvn8mz.css';
+import '../../css/e/eioj8-4zb.css';
+import '../../css/o/od2b1pbqk.css';
+import '../../css/x/x3sflacnk.css';
+import '../../css/p/pra-zlf_j.css';
+import '../../css/a/a_o8hy1wq.css';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="dt0cm9dhy"><path class="wrsa6masq"/><path class="ipjfvn8mz"/><path class="eioj8-4zb"/><path class="od2b1pbqk"/><path class="x3sflacnk"/><path class="pra-zlf_j"/><path class="a_o8hy1wq"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="kineticons:ambulance" {...props}></Icon>

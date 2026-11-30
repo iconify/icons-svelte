@@ -1,0 +1,17 @@
+<script>
+import Icon from '@iconify/css-svelte';
+import '../../css/d/dt0cm9dhy.css';
+import '../../css/h/hwf573-1v.css';
+import '../../css/a/a27p0i-fr.css';
+import '../../css/w/w_euwac7d.css';
+import '../../css/h/h2-2dgnfu.css';
+import '../../css/s/s5eb9p0ha.css';
+import '../../css/n/n4lk63bsz.css';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="dt0cm9dhy"><path class="hwf573-1v"/><path class="a27p0i-fr"/><path class="w_euwac7d"/><path class="h2-2dgnfu"/><path class="s5eb9p0ha"/><path class="n4lk63bsz"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="kineticons:git-graph" {...props}></Icon>

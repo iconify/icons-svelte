@@ -1,0 +1,18 @@
+<script>
+import Icon from '@iconify/css-svelte';
+import '../../css/d/dt0cm9dhy.css';
+import '../../css/a/ax0y5yb0y.css';
+import '../../css/e/ekpv52oqp.css';
+import '../../css/z/zgs4a_b1f.css';
+import '../../css/b/bs15dibot.css';
+import '../../css/a/a10_tg9dy.css';
+import '../../css/i/ivc0p9bus.css';
+import '../../css/h/hfx4_ub0e.css';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="dt0cm9dhy"><path class="ax0y5yb0y"/><path class="ekpv52oqp"/><path class="zgs4a_b1f"/><path class="bs15dibot"/><path class="a10_tg9dy"/><path class="ivc0p9bus"/><path class="hfx4_ub0e"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="kineticons:chess-rook" {...props}></Icon>

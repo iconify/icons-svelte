@@ -1,0 +1,19 @@
+<script>
+import Icon from '@iconify/css-svelte';
+import '../../css/d/dt0cm9dhy.css';
+import '../../css/h/hzx698cyi.css';
+import '../../css/j/jatt2wbhy.css';
+import '../../css/o/on7zzb94y.css';
+import '../../css/v/vn0-hnbjj.css';
+import '../../css/y/ya63gjbgo.css';
+import '../../css/j/j14uf_bjj.css';
+import '../../css/l/l2xogla2k.css';
+import '../../css/q/qarlowbia.css';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="dt0cm9dhy"><mask id="SVGGj8sqbvG" width="72" height="72" x="-24" y="-24" maskUnits="userSpaceOnUse"><rect class="hzx698cyi"/><g class="jatt2wbhy"><path transform="matrix(.62 0 0 .62 4.56 4.56)" class="on7zzb94y"/><path transform="matrix(.62 0 0 .62 4.56 4.56)" class="vn0-hnbjj"/><path transform="matrix(.62 0 0 .62 4.56 4.56)" class="ya63gjbgo"/><path transform="matrix(.62 0 0 .62 4.56 4.56)" class="j14uf_bjj"/><path transform="matrix(.62 0 0 .62 4.56 4.56)" class="l2xogla2k"/></g></mask><rect mask="url(#SVGGj8sqbvG)" class="qarlowbia"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="kineticons:drafting-compass-filled" {...props}></Icon>

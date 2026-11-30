@@ -1,0 +1,16 @@
+<script>
+import Icon from '@iconify/css-svelte';
+import '../../css/d/dt0cm9dhy.css';
+import '../../css/h/hzx698cyi.css';
+import '../../css/j/jatt2wbhy.css';
+import '../../css/a/a9ntfqbwx.css';
+import '../../css/c/chfexdi1f.css';
+import '../../css/q/qarlowbia.css';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="dt0cm9dhy"><mask id="SVGEuDzMbwT" width="72" height="72" x="-24" y="-24" maskUnits="userSpaceOnUse"><rect class="hzx698cyi"/><g class="jatt2wbhy"><path transform="matrix(.62 0 0 .62 4.56 4.56)" class="a9ntfqbwx"/><path transform="matrix(.62 0 0 .62 4.56 4.56)" class="chfexdi1f"/></g></mask><rect mask="url(#SVGEuDzMbwT)" class="qarlowbia"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="kineticons:chevron-first-filled" {...props}></Icon>

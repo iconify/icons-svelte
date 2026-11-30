@@ -1,0 +1,14 @@
+<script>
+import Icon from '@iconify/css-svelte';
+import '../../css/d/dt0cm9dhy.css';
+import '../../css/g/g51wfcbvd.css';
+import '../../css/t/t16v8pffg.css';
+import '../../css/a/a05vi56mf.css';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="dt0cm9dhy"><path class="g51wfcbvd"/><path class="t16v8pffg"/><path class="a05vi56mf"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="kineticons:align-vertical-justify-start" {...props}></Icon>

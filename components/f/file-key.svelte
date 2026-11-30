@@ -1,0 +1,16 @@
+<script>
+import Icon from '@iconify/css-svelte';
+import '../../css/d/dt0cm9dhy.css';
+import '../../css/b/boz1ay-3b.css';
+import '../../css/i/il1x9vbsn.css';
+import '../../css/h/hp7kfvg_p.css';
+import '../../css/f/fqgjkac1o.css';
+import '../../css/h/h5ljs8bra.css';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="dt0cm9dhy"><path class="boz1ay-3b"/><path class="il1x9vbsn"/><path class="hp7kfvg_p"/><path class="fqgjkac1o"/><path class="h5ljs8bra"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="kineticons:file-key" {...props}></Icon>

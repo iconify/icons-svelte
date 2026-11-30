@@ -1,0 +1,15 @@
+<script>
+import Icon from '@iconify/css-svelte';
+import '../../css/d/dt0cm9dhy.css';
+import '../../css/l/l4oz8yd2d.css';
+import '../../css/g/gvkb_9spu.css';
+import '../../css/o/ogv6r7b2c.css';
+import '../../css/k/kw9vwzbec.css';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="dt0cm9dhy"><path class="l4oz8yd2d"/><path class="gvkb_9spu"/><path class="ogv6r7b2c"/><path class="kw9vwzbec"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="kineticons:smartphone-user" {...props}></Icon>
