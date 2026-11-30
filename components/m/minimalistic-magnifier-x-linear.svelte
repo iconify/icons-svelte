@@ -1,0 +1,33 @@
+<script>
+import Icon from '@iconify/css-svelte';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="ipq1z-bjh"><circle class="hllyxzboc"/><path class="mj_6ev9oe"/><path class="fn6r1xb-q"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="solar:minimalistic-magnifier-x-linear" {...props}></Icon>
+<style>
+:global(.fn6r1xb-q) {
+  d: path("M9.73223 9.73188L11.5 11.4996M11.5 11.4996L13.2678 13.2674M11.5 11.4996L9.73223 13.2674M11.5 11.4996L13.2678 9.73188");
+}
+
+:global(.hllyxzboc) {
+  cx: 11.5px;
+  cy: 11.5px;
+  r: 9.5px;
+}
+
+:global(.ipq1z-bjh) {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+}
+
+:global(.mj_6ev9oe) {
+  d: path("M20 20L22 22");
+}
+
+</style>

@@ -1,0 +1,52 @@
+<script>
+import Icon from '@iconify/css-svelte';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="hntgybcog"><path class="slv365_-o"/><path class="nvd5_vbly"/><path class="owfysh-uj"/><path class="qr5lpsb8a"/><path class="u-6m13q7s"/><path class="w4trw0bya"/><path class="k7by386ms"/><path class="r5ced0b5b"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="solar:database-x-linear" {...props}></Icon>
+<style>
+:global(.hntgybcog) {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+}
+
+:global(.k7by386ms) {
+  d: path("M16.2002 18.2L20.0002 22");
+}
+
+:global(.nvd5_vbly) {
+  d: path("M20 6V15.05");
+}
+
+:global(.owfysh-uj) {
+  d: path("M4 6C4 8.2091 7.5817 10 12 10C16.4183 10 20 8.2091 20 6C20 3.7909 16.4183 2 12 2C7.5817 2 4 3.7909 4 6Z");
+}
+
+:global(.qr5lpsb8a) {
+  d: path("M20 12C20 13.2739 18.8089 14.4088 16.9531 15.1413");
+}
+
+:global(.r5ced0b5b) {
+  d: path("M20.0002 18.2L16.2002 22");
+}
+
+:global(.slv365_-o) {
+  d: path("M4 18V6");
+}
+
+:global(.u-6m13q7s) {
+  d: path("M14.0887 15.8623C13.4228 15.9521 12.7226 16 12 16C7.5817 16 4 14.2091 4 12");
+}
+
+:global(.w4trw0bya) {
+  d: path("M13.0502 21.9658C12.7065 21.9884 12.356 22 12 22C7.5817 22 4 20.2091 4 18");
+}
+
+</style>

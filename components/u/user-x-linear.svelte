@@ -1,0 +1,38 @@
+<script>
+import Icon from '@iconify/css-svelte';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="ipq1z-bjh"><circle class="dtl23o_xq"/><path class="r0p-ejt9x"/><path class="ra4aljbui"/><path class="lt36robqc"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="solar:user-x-linear" {...props}></Icon>
+<style>
+:global(.dtl23o_xq) {
+  cx: 12px;
+  cy: 6px;
+  r: 4px;
+}
+
+:global(.ipq1z-bjh) {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+}
+
+:global(.lt36robqc) {
+  d: path("M15.02 13.3317C14.0882 13.1178 13.0685 13 12 13C7.58172 13 4 15.0147 4 17.5C4 19.9853 4 22 12 22C17.5794 22 19.2676 21.02 19.7784 19.5839");
+}
+
+:global(.r0p-ejt9x) {
+  d: path("M22 16C22 18.2091 20.2091 20 18 20C15.7909 20 14 18.2091 14 16C14 13.7909 15.7909 12 18 12C20.2091 12 22 13.7909 22 16Z");
+}
+
+:global(.ra4aljbui) {
+  stroke-linejoin: round;
+  d: path("M16.666 14.6666L19.3327 17.3333M19.333 14.6666L16.6663 17.3333");
+}
+
+</style>
