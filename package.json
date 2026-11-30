@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/devicon",
   "type": "module",
-  "version": "1.0.43",
+  "version": "1.0.44",
   "homepage": "https://icon-sets.iconify.design/devicon/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "MIT",
@@ -705,6 +705,14 @@
     "./coffeescript-wordmark": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/coffeescript-wordmark.svelte"
+    },
+    "./cohere": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/cohere.svelte"
+    },
+    "./cohere-wordmark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/cohere-wordmark.svelte"
     },
     "./composer": {
       "types": "./types/gfwqskkx.d.ts",
@@ -4593,6 +4601,14 @@
     "./wireguard-wordmark": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/w/wireguard-wordmark.svelte"
+    },
+    "./wireshark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/w/wireshark.svelte"
+    },
+    "./wireshark-wordmark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/w/wireshark-wordmark.svelte"
     },
     "./wolfram": {
       "types": "./types/gfwqskkx.d.ts",
