@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/devicon-plain",
   "type": "module",
-  "version": "1.0.38",
+  "version": "1.0.39",
   "homepage": "https://icon-sets.iconify.design/devicon-plain/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "MIT",
@@ -529,6 +529,14 @@
     "./codex": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/codex.svelte"
+    },
+    "./cohere": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/cohere.svelte"
+    },
+    "./cohere-wordmark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/cohere-wordmark.svelte"
     },
     "./confluence": {
       "types": "./types/gfwqskkx.d.ts",
@@ -3401,6 +3409,10 @@
     "./wireguard-wordmark": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/w/wireguard-wordmark.svelte"
+    },
+    "./wireshark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/w/wireshark.svelte"
     },
     "./wolfram": {
       "types": "./types/gfwqskkx.d.ts",
