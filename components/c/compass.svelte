@@ -1,0 +1,15 @@
+<script>
+import Icon from '@iconify/css-svelte';
+import '../../css/f/ft5dv1b6b.css';
+import '../../css/v/v5q7swfuh.css';
+import '../../css/i/irn_pfcrt.css';
+import '../../css/h/h9qe0ib-l.css';
+import '../../css/r/r86ey2i4s.css';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":16,"height":16};
+const content = `<g class="ft5dv1b6b"><defs><mask id="SVG6tzSmbIq" width="20" height="20" x="-2" y="-2" maskUnits="userSpaceOnUse"><rect class="v5q7swfuh"/><path class="irn_pfcrt"/></mask></defs><path class="h9qe0ib-l"/><g mask="url(#SVG6tzSmbIq)"><path class="r86ey2i4s"/></g></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="kubai-duotone:compass" {...props}></Icon>

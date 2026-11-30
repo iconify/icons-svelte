@@ -1,0 +1,17 @@
+<script>
+import Icon from '@iconify/css-svelte';
+import '../../css/f/ft5dv1b6b.css';
+import '../../css/v/v5q7swfuh.css';
+import '../../css/j/j8f5i-nit.css';
+import '../../css/l/lr_4ilbyy.css';
+import '../../css/o/o1l7vo3cg.css';
+import '../../css/k/kgauuzvcu.css';
+import '../../css/h/h7srk7-2d.css';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":16,"height":16};
+const content = `<g class="ft5dv1b6b"><defs><mask id="SVG7oYdWdEM" width="20" height="20" x="-2" y="-2" maskUnits="userSpaceOnUse"><rect class="v5q7swfuh"/><path class="j8f5i-nit"/></mask><mask id="SVGk7TkRb6i" width="20" height="20" x="-2" y="-2" maskUnits="userSpaceOnUse"><rect class="v5q7swfuh"/><path class="lr_4ilbyy"/></mask></defs><g mask="url(#SVGk7TkRb6i)"><g mask="url(#SVG7oYdWdEM)"><path class="o1l7vo3cg"/></g></g><g mask="url(#SVGk7TkRb6i)"><path class="kgauuzvcu"/></g><path class="h7srk7-2d"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="kubai-duotone:waves" {...props}></Icon>
