@@ -5,37 +5,19 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":32,"height":32};
-const content = `<defs><radialGradient id="SVGsr9J0dXk" cx="290.179" cy="-321.728" r="8.902" gradientTransform="matrix(1.711 .138 .094 -1.169 -444.134 -394.022)" gradientUnits="userSpaceOnUse"><stop offset="0" class="h-u97vs8u"/><stop offset="1" class="lkf9wobch"/></radialGradient><linearGradient id="SVGr38c3Wdn" x1="262.559" x2="262.559" y1="-662.427" y2="-659.102" gradientTransform="matrix(1 0 0 -1 -250.518 -647.956)" gradientUnits="userSpaceOnUse"><stop offset="0" class="i1x2zac2t"/><stop offset="1" class="ymr_cqbuq"/></linearGradient></defs><path class="wmy0s9hki"/><path class="q1imd7ygz"/><rect class="qttgjlbdi"/><rect fill="url(#SVGsr9J0dXk)" class="c_vl693jx"/><rect class="a53u8zbsm"/><path class="y5gg7c-jf"/><path class="cl_6_b0qt"/><path class="vy1e-mbhu"/><path fill="url(#SVGr38c3Wdn)" class="cw9gyobdm"/>`;
+const content = `<defs><radialGradient id="SVG740DbqyO" cx="304.44" cy="-324.06" r="8.9" gradientTransform="matrix(1.711 .138 .094 -1.169 -468.32 -398.71)" gradientUnits="userSpaceOnUse"><stop offset="0" class="h-u97vs8u"/><stop offset="1" class="bv2ee39-b"/></radialGradient><linearGradient id="SVGq9wjccib" x1="262.56" x2="262.56" y1="-662.43" y2="-659.1" gradientTransform="matrix(1 0 0 -1 -250.52 -647.96)" gradientUnits="userSpaceOnUse"><stop offset="0" class="i1x2zac2t"/><stop offset="1" class="ymr_cqbuq"/></linearGradient></defs><path class="q9efswbws"/><path class="q1imd7ygz"/><g transform="translate(-1.15 -1.13)"><rect class="wbjip0bsd"/><rect fill="url(#SVG740DbqyO)" class="wk71h_bwj"/><rect class="j_mj1lbwj"/><path class="j9fnytxtz"/><path class="j5xpq0bzq"/><path class="ebo_fibdt"/><path fill="url(#SVGq9wjccib)" class="tdfx82u4g"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="vscode-icons:folder-type-nuget-opened" {...props}></Icon>
 <style>
-:global(.a53u8zbsm) {
-  width: 14.57px;
-  height: 14.57px;
-  x: 14.528px;
-  y: 15.138px;
-  fill: var(--svg-color--016fd2, #016fd2);
-  rx: 4.565px;
-  ry: 4.565px;
+:global(.bv2ee39-b) {
+  stop-color: var(--svg-color--16adff, #16adff);
+  stop-opacity: 0.69;
 }
 
-:global(.c_vl693jx) {
-  width: 17.092px;
-  height: 16.917px;
-  x: 13.558px;
-  y: 13.713px;
-  opacity: var(--svg-opacity--0-823, 0.823);
-  rx: 5.47px;
-  ry: 5.47px;
-}
-
-:global(.cl_6_b0qt) {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M28.375 25.2a3.733 3.733 0 1 1-7.467 0a3.733 3.733 0 1 1 7.467 0m-8.458-6.821a2.158 2.158 0 0 1-4.317 0a2.158 2.158 0 0 1 4.317 0");
-}
-
-:global(.cw9gyobdm) {
-  d: path("M13.617 12.663a1.575 1.575 0 0 1-3.15 0a1.575 1.575 0 0 1 3.15 0");
+:global(.ebo_fibdt) {
+  fill: var(--svg-color--cbedf2, #cbedf2);
+  fill-opacity: var(--svg-fill-opacity--0-93, 0.93);
+  d: path("M14.08 12.66a2.04 2.04 0 1 1-4.08 0a2.04 2.04 0 1 1 4.08 0");
 }
 
 :global(.h-u97vs8u) {
@@ -46,9 +28,25 @@ const content = `<defs><radialGradient id="SVGsr9J0dXk" cx="290.179" cy="-321.72
   stop-color: var(--svg-color--047fc7, #047fc7);
 }
 
-:global(.lkf9wobch) {
-  stop-color: var(--svg-color--16adff, #16adff);
-  stop-opacity: 0.685;
+:global(.j_mj1lbwj) {
+  width: 14.57px;
+  height: 14.57px;
+  x: 14.53px;
+  y: 15.14px;
+  fill: var(--svg-color--016fd2, #016fd2);
+  rx: 4.57px;
+  ry: 4.57px;
+}
+
+:global(.j5xpq0bzq) {
+  fill: var(--svg-color--fff, #fff);
+  d: path("M28.38 25.2a3.73 3.73 0 1 1-7.47 0a3.73 3.73 0 1 1 7.47 0m-8.46-6.82a2.16 2.16 0 0 1-4.32 0a2.16 2.16 0 0 1 4.32 0");
+}
+
+:global(.j9fnytxtz) {
+  fill: var(--svg-color--5fffe6, #5fffe6);
+  d: path("M30.63 18.76a5.47 5.47 0 0 0-5.45-5.05h-6.15a5.47 5.47 0 0 0-5.47 5.47v5.98l.02.37q.58.03 1.18.03a22 22 0 0 0 15.87-6.8");
+  opacity: var(--svg-opacity--0-17, 0.17);
 }
 
 :global(.q1imd7ygz) {
@@ -56,31 +54,33 @@ const content = `<defs><radialGradient id="SVGsr9J0dXk" cx="290.179" cy="-321.72
   d: path("M25.7 13.7H.5l3.8 12.8h25.2z");
 }
 
-:global(.qttgjlbdi) {
-  width: 17.792px;
-  height: 17.792px;
-  x: 13.208px;
-  y: 13.188px;
-  fill: var(--svg-color--c7ebf1, #c7ebf1);
-  rx: 5.775px;
-  ry: 5.775px;
-}
-
-:global(.vy1e-mbhu) {
-  fill: var(--svg-color--cbedf2, #cbedf2);
-  fill-opacity: var(--svg-fill-opacity--0-925, 0.925);
-  d: path("M14.083 12.663a2.042 2.042 0 1 1-4.083 0a2.042 2.042 0 1 1 4.083 0");
-}
-
-:global(.wmy0s9hki) {
+:global(.q9efswbws) {
   fill: var(--svg-color--7baddb, #7baddb);
-  d: path("M27.4 5.5h-9.2l-2.1 4.2H4.3v16.8h25.2v-21Zm0 18.7H6.6V11.8h20.8Zm0-14.5h-8.2l1-2.1h7.1v2.1Z");
+  d: path("M27.5 5.5h-9.3l-2.1 4.2H4.4v16.8h25.2v-21Zm0 18.7H6.6V11.8h20.8Zm0-14.5h-8.2l1.1-2.1h7.1Z");
 }
 
-:global(.y5gg7c-jf) {
-  fill: var(--svg-color--5fffe6, #5fffe6);
-  d: path("M30.629 18.763a5.467 5.467 0 0 0-5.449-5.051h-6.151a5.47 5.47 0 0 0-5.47 5.47v5.976c0 .124.01.245.018.367q.586.032 1.181.032a21.9 21.9 0 0 0 15.871-6.794");
-  opacity: var(--svg-opacity--0-173, 0.173);
+:global(.tdfx82u4g) {
+  d: path("M13.62 12.66a1.58 1.58 0 0 1-3.15 0a1.58 1.58 0 0 1 3.15 0");
+}
+
+:global(.wbjip0bsd) {
+  width: 17.79px;
+  height: 17.79px;
+  x: 13.21px;
+  y: 13.19px;
+  fill: var(--svg-color--c7ebf1, #c7ebf1);
+  rx: 5.78px;
+  ry: 5.78px;
+}
+
+:global(.wk71h_bwj) {
+  width: 17.09px;
+  height: 16.92px;
+  x: 13.56px;
+  y: 13.71px;
+  opacity: var(--svg-opacity--0-82, 0.82);
+  rx: 5.47px;
+  ry: 5.47px;
 }
 
 :global(.ymr_cqbuq) {

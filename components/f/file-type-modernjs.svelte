@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":32,"height":32};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGZgGFv9p)" transform="translate(.64 5.15)scale(.67903)"><path clip-rule="evenodd" class="yyn8dfk-x"/></g><defs><clipPath id="SVGGZgGFv9p"><path class="xewuxsbdv"/></clipPath></defs></g>`;
+const content = `<g transform="translate(.2)scale(.98886)" class="ft5dv1b6b"><g clip-path="url(#SVGGZgGFv9p)" transform="translate(.64 5.15)scale(.67903)"><path clip-rule="evenodd" class="yyn8dfk-x"/></g><defs><clipPath id="SVGGZgGFv9p"><path class="xewuxsbdv"/></clipPath></defs></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="vscode-icons:file-type-modernjs" {...props}></Icon>
 <style>

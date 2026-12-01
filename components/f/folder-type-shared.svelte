@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":32,"height":32};
-const content = `<defs><clipPath id="SVG3r0EoLIG"><path class="x8r3bo3uc"/></clipPath></defs><g clip-path="url(#SVG3r0EoLIG)"><path class="c7rebdc7a"/><path class="sqhj29p-g"/><path class="u-jtx5m1f"/></g>`;
+const content = `<defs><clipPath id="SVG3r0EoLIG"><path class="x8r3bo3uc"/></clipPath></defs><path class="c7rebdc7a"/><g clip-path="url(#SVG3r0EoLIG)" transform="translate(-1.1 -1.1)" class="sb-3cbbdj"><path class="ugo8ycb3a"/><path class="jbeomjbic"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="vscode-icons:folder-type-shared" {...props}></Icon>
 <style>
@@ -14,14 +14,16 @@ const content = `<defs><clipPath id="SVG3r0EoLIG"><path class="x8r3bo3uc"/></cli
   d: path("M27.5 5.5h-9.3l-2.1 4.2H4.4v16.8h25.2v-21Zm0 4.2h-8.2l1.1-2.1h7.1Z");
 }
 
-:global(.sqhj29p-g) {
-  fill: var(--svg-color--b094ff, #b094ff);
-  d: path("M15 11a4 4 0 0 0-4 4v6a4 4 0 0 0 4 4h6.17a3 3 0 1 0 0-2H15a2 2 0 0 1-2-2v-6a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2h2a4 4 0 0 0-4-4Zm12 20a4 4 0 0 0 4-4v-6a4 4 0 0 0-4-4h-6.17a3 3 0 1 0 0 2H27a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-6a2 2 0 0 1-2-2h-2a4 4 0 0 0 4 4Z");
+:global(.jbeomjbic) {
+  d: path("M17 26.5v.5h2v-.5Z");
 }
 
-:global(.u-jtx5m1f) {
+:global(.sb-3cbbdj) {
   fill: var(--svg-color--b094ff, #b094ff);
-  d: path("M17 26.5v.5h2v-.5Z");
+}
+
+:global(.ugo8ycb3a) {
+  d: path("M15 11a4 4 0 0 0-4 4v6a4 4 0 0 0 4 4h6.17a3 3 0 1 0 0-2H15a2 2 0 0 1-2-2v-6a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2h2a4 4 0 0 0-4-4Zm12 20a4 4 0 0 0 4-4v-6a4 4 0 0 0-4-4h-6.17a3 3 0 1 0 0 2H27a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-6a2 2 0 0 1-2-2h-2a4 4 0 0 0 4 4Z");
 }
 
 :global(.x8r3bo3uc) {

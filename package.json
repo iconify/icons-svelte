@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/vscode-icons",
   "type": "module",
-  "version": "1.0.76",
+  "version": "1.0.77",
   "homepage": "https://icon-sets.iconify.design/vscode-icons/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "MIT",
@@ -4110,6 +4110,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-rust-toolchain.svelte"
     },
+    "./file-type-rustfmt": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-rustfmt.svelte"
+    },
     "./file-type-s-lang": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-s-lang.svelte"
@@ -4333,6 +4337,10 @@
     "./file-type-sparql": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-sparql.svelte"
+    },
+    "./file-type-spectral": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-spectral.svelte"
     },
     "./file-type-spin": {
       "types": "./types/gfwqskkx.d.ts",
@@ -6905,6 +6913,14 @@
     "./folder-type-windsurf-opened": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-type-windsurf-opened.svelte"
+    },
+    "./folder-type-wit": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-wit.svelte"
+    },
+    "./folder-type-wit-opened": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-wit-opened.svelte"
     },
     "./folder-type-www": {
       "types": "./types/gfwqskkx.d.ts",

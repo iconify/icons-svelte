@@ -5,18 +5,23 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":32,"height":32};
-const content = `<path class="im_lx0b_v"/><path class="nxn90btum"/><path class="so-exjjmi"/><path class="mnofdjf2s"/><path class="n-7e46b9c"/><path class="u-jc1hkrd"/><path class="ymfrxlzus"/><path class="oy_ec8bwu"/><path class="kpbt6p_xn"/><path class="h29pbwbvo"/><path class="s3xl8oo_s"/><path class="xo68gnb2o"/><path class="k98bu45oq"/><path class="fqg09xv9i"/><path class="ly-sfhbni"/><path class="l6nrvr-7y"/><path class="jwyf3jbac"/>`;
+const content = `<path class="im_lx0b_v"/><path class="bji_zjbeb"/><path class="p10mj4b7r"/><path class="osgurvbyj"/><path class="c38vn3bau"/><path class="r9dvq8byh"/><path class="usfk5vblp"/><path class="w6-ag1y6v"/><path class="rsuetfqvc"/><path class="k071rub8l"/><path class="ms_ooab5v"/><path class="w4bi8dc4d"/><path class="pxlpbpbug"/><path class="o141o2bea"/><path class="hvzw_kbig"/><path class="xb7dq7i3n"/><path class="io3669nuk"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="vscode-icons:folder-type-model" {...props}></Icon>
 <style>
-:global(.fqg09xv9i) {
+:global(.bji_zjbeb) {
   fill: var(--svg-color--b2cde5, #b2cde5);
-  d: path("M30.995 22.002L25.807 25l.003-6");
+  d: path("M19.48 8.85v6l-5.2-3");
 }
 
-:global(.h29pbwbvo) {
+:global(.c38vn3bau) {
   fill: var(--svg-color--0057a9, #0057a9);
-  d: path("m20.622 22l-.002 6l5.187-2.998");
+  d: path("M14.29 11.85v6l5.19-3m0 0v6l-5.2-3");
+}
+
+:global(.hvzw_kbig) {
+  fill: var(--svg-color--4c89c3, #4c89c3);
+  d: path("M29.85 20.85v6l-5.19-3");
 }
 
 :global(.im_lx0b_v) {
@@ -24,74 +29,69 @@ const content = `<path class="im_lx0b_v"/><path class="nxn90btum"/><path class="
   d: path("M27.5 5.5h-9.3l-2.1 4.2H4.4v16.8h25.2v-21Zm0 4.2h-8.2l1.1-2.1h7.1Z");
 }
 
-:global(.jwyf3jbac) {
+:global(.io3669nuk) {
   fill: var(--svg-color--4c89c3, #4c89c3);
-  d: path("m25.81 25l-.003 6l5.188-2.998");
+  d: path("M24.67 23.85v6l5.18-3");
 }
 
-:global(.k98bu45oq) {
-  fill: var(--svg-color--4c89c3, #4c89c3);
-  d: path("m15.434 25l-.002 6l5.188-2.998");
-}
-
-:global(.kpbt6p_xn) {
-  fill: var(--svg-color--4c89c3, #4c89c3);
-  d: path("M20.62 22v6l-5.188-3");
-}
-
-:global(.l6nrvr-7y) {
+:global(.k071rub8l) {
   fill: var(--svg-color--0057a9, #0057a9);
-  d: path("M25.807 25v6l-5.187-3");
+  d: path("M19.48 20.85v6l5.18-3");
 }
 
-:global(.ly-sfhbni) {
+:global(.ms_ooab5v) {
+  fill: var(--svg-color--b2cde5, #b2cde5);
+  d: path("M14.29 17.85v6l-5.19-3");
+}
+
+:global(.o141o2bea) {
+  fill: var(--svg-color--b2cde5, #b2cde5);
+  d: path("m29.85 20.85l-5.19 3v-6");
+}
+
+:global(.osgurvbyj) {
   fill: var(--svg-color--4c89c3, #4c89c3);
-  d: path("M30.995 22v6l-5.188-3");
+  d: path("M24.66 11.85v6l-5.19-3");
 }
 
-:global(.mnofdjf2s) {
+:global(.p10mj4b7r) {
+  fill: var(--svg-color--b2cde5, #b2cde5);
+  d: path("m24.66 11.85l-5.19 3v-6");
+}
+
+:global(.pxlpbpbug) {
   fill: var(--svg-color--4c89c3, #4c89c3);
-  d: path("M25.807 12.999V19l-5.187-3.001");
+  d: path("M14.29 23.85v6l5.19-3");
 }
 
-:global(.n-7e46b9c) {
+:global(.r9dvq8byh) {
+  fill: var(--svg-color--4c89c3, #4c89c3);
+  d: path("M19.48 14.85v6l5.18-3");
+}
+
+:global(.rsuetfqvc) {
+  fill: var(--svg-color--4c89c3, #4c89c3);
+  d: path("M19.48 20.85v6l-5.2-3");
+}
+
+:global(.usfk5vblp) {
+  fill: var(--svg-color--b2cde5, #b2cde5);
+  d: path("M24.66 17.85v6l-5.19-3");
+}
+
+:global(.w4bi8dc4d) {
   fill: var(--svg-color--0057a9, #0057a9);
-  d: path("M15.432 12.999V19l5.188-3.001m0 0V22l-5.188-3");
+  d: path("M9.1 20.85v6l5.19-3m0 0v6l-5.19-3");
 }
 
-:global(.nxn90btum) {
+:global(.w6-ag1y6v) {
   fill: var(--svg-color--b2cde5, #b2cde5);
-  d: path("M20.62 10v5.999l-5.188-3");
+  d: path("M14.29 17.85v6l5.19-3");
 }
 
-:global(.oy_ec8bwu) {
-  fill: var(--svg-color--b2cde5, #b2cde5);
-  d: path("M15.432 19v6l5.188-3");
-}
-
-:global(.s3xl8oo_s) {
-  fill: var(--svg-color--b2cde5, #b2cde5);
-  d: path("M15.432 19v6l-5.187-3");
-}
-
-:global(.so-exjjmi) {
-  fill: var(--svg-color--b2cde5, #b2cde5);
-  d: path("m25.807 12.999l-5.187 3V10");
-}
-
-:global(.u-jc1hkrd) {
-  fill: var(--svg-color--4c89c3, #4c89c3);
-  d: path("M20.622 15.999L20.62 22l5.187-2.998");
-}
-
-:global(.xo68gnb2o) {
+:global(.xb7dq7i3n) {
   fill: var(--svg-color--0057a9, #0057a9);
-  d: path("M10.245 22v6l5.187-3m0 0v6l-5.187-3");
-}
-
-:global(.ymfrxlzus) {
-  fill: var(--svg-color--b2cde5, #b2cde5);
-  d: path("M25.807 19v6l-5.187-3");
+  d: path("M24.66 23.85v6l-5.19-3");
 }
 
 </style>

@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":32,"height":32};
-const content = `<path class="t1kqrcbsn"/><path class="t41vpchvv"/><path class="gv-201b8r"/><circle class="epu15hb3t"/><path class="qv5jvsbxa"/><path class="eujns8b4p"/><path class="r0oagj41s"/>`;
+const content = `<g transform="translate(0 .15)scale(.98886)"><path class="t1kqrcbsn"/><path class="t41vpchvv"/><path class="gv-201b8r"/><circle class="epu15hb3t"/><path class="qv5jvsbxa"/><path class="eujns8b4p"/><path class="r0oagj41s"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="vscode-icons:file-type-bundlemon" {...props}></Icon>
 <style>
