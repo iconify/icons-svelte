@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/thesvg-color",
   "type": "module",
-  "version": "1.0.32",
+  "version": "1.0.33",
   "homepage": "https://icon-sets.iconify.design/thesvg-color/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "MIT",
@@ -20173,6 +20173,14 @@
     "./whatsapp": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/w/whatsapp.svelte"
+    },
+    "./whatsapp-dark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/w/whatsapp-dark.svelte"
+    },
+    "./whatsapp-light": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/w/whatsapp-light.svelte"
     },
     "./when-i-work": {
       "types": "./types/gfwqskkx.d.ts",
