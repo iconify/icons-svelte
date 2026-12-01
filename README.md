@@ -1,6 +1,5 @@
 # @iconify-svelte/circle-flags
 
-⚠️ This is an alternative repository. Main repository has moved to [GitLab](https://gitlab.com/iconify-icons/svelte/-/tree/circle-flags).
 **Circle Flags**
 
 Author: [HatScripts](https://github.com/HatScripts/circle-flags)
@@ -28,7 +27,7 @@ Few usage examples:
 
 ```svelte
 <script lang="ts">
-import SampleIcon from '@iconify-svelte/circle-flags/ee';
+import SampleIcon from '@iconify-svelte/circle-flags/klingon';
 </script>
 
 <SampleIcon />
@@ -38,7 +37,7 @@ To resize icon, set `width` and/or `height` parameters:
 
 ```svelte
 <script lang="ts">
-import SampleIcon from '@iconify-svelte/circle-flags/klingon';
+import SampleIcon from '@iconify-svelte/circle-flags/de';
 </script>
 
 <SampleIcon height="1em" />
