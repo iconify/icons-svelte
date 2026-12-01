@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/tabler",
   "type": "module",
-  "version": "1.0.28",
+  "version": "1.0.29",
   "homepage": "https://icon-sets.iconify.design/tabler/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "MIT",
@@ -266,6 +266,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/a/air-conditioning-disabled.svelte"
     },
+    "./air-conditioning-disabled-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/a/air-conditioning-disabled-filled.svelte"
+    },
     "./air-traffic-control": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/a/air-traffic-control.svelte"
@@ -325,6 +329,10 @@
     "./album": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/a/album.svelte"
+    },
+    "./album-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/a/album-filled.svelte"
     },
     "./album-off": {
       "types": "./types/gfwqskkx.d.ts",
@@ -438,6 +446,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/a/align-box-center-bottom.svelte"
     },
+    "./align-box-center-bottom-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/a/align-box-center-bottom-filled.svelte"
+    },
     "./align-box-center-middle": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/a/align-box-center-middle.svelte"
@@ -450,9 +462,17 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/a/align-box-center-stretch.svelte"
     },
+    "./align-box-center-stretch-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/a/align-box-center-stretch-filled.svelte"
+    },
     "./align-box-center-top": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/a/align-box-center-top.svelte"
+    },
+    "./align-box-center-top-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/a/align-box-center-top-filled.svelte"
     },
     "./align-box-left-bottom": {
       "types": "./types/gfwqskkx.d.ts",
@@ -473,6 +493,10 @@
     "./align-box-left-stretch": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/a/align-box-left-stretch.svelte"
+    },
+    "./align-box-left-stretch-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/a/align-box-left-stretch-filled.svelte"
     },
     "./align-box-left-top": {
       "types": "./types/gfwqskkx.d.ts",
@@ -501,6 +525,10 @@
     "./align-box-right-stretch": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/a/align-box-right-stretch.svelte"
+    },
+    "./align-box-right-stretch-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/a/align-box-right-stretch-filled.svelte"
     },
     "./align-box-right-top": {
       "types": "./types/gfwqskkx.d.ts",
@@ -709,6 +737,10 @@
     "./aperture": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/a/aperture.svelte"
+    },
+    "./aperture-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/a/aperture-filled.svelte"
     },
     "./aperture-off": {
       "types": "./types/gfwqskkx.d.ts",
@@ -1866,6 +1898,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/a/avocado.svelte"
     },
+    "./avocado-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/a/avocado-filled.svelte"
+    },
     "./award": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/a/award.svelte"
@@ -1938,6 +1974,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/badge-2k.svelte"
     },
+    "./badge-2k-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/badge-2k-filled.svelte"
+    },
     "./badge-3d": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/badge-3d.svelte"
@@ -1961,6 +2001,10 @@
     "./badge-5k": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/badge-5k.svelte"
+    },
+    "./badge-5k-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/badge-5k-filled.svelte"
     },
     "./badge-8k": {
       "types": "./types/gfwqskkx.d.ts",
@@ -2074,6 +2118,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/ball-american-football.svelte"
     },
+    "./ball-american-football-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/ball-american-football-filled.svelte"
+    },
     "./ball-american-football-off": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/ball-american-football-off.svelte"
@@ -2085,6 +2133,10 @@
     "./ball-basketball": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/ball-basketball.svelte"
+    },
+    "./ball-basketball-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/ball-basketball-filled.svelte"
     },
     "./ball-bowling": {
       "types": "./types/gfwqskkx.d.ts",
@@ -2106,9 +2158,17 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/ball-tennis.svelte"
     },
+    "./ball-tennis-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/ball-tennis-filled.svelte"
+    },
     "./ball-volleyball": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/ball-volleyball.svelte"
+    },
+    "./ball-volleyball-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/ball-volleyball-filled.svelte"
     },
     "./balloon": {
       "types": "./types/gfwqskkx.d.ts",
@@ -2138,9 +2198,17 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/ban.svelte"
     },
+    "./ban-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/ban-filled.svelte"
+    },
     "./banana": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/banana.svelte"
+    },
+    "./banana-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/banana-filled.svelte"
     },
     "./bandage": {
       "types": "./types/gfwqskkx.d.ts",
@@ -2322,6 +2390,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/bat.svelte"
     },
+    "./bat-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/bat-filled.svelte"
+    },
     "./bath": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/bath.svelte"
@@ -2449,6 +2521,10 @@
     "./battery-vertical-charging-2": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/battery-vertical-charging-2.svelte"
+    },
+    "./battery-vertical-charging-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/battery-vertical-charging-filled.svelte"
     },
     "./battery-vertical-eco": {
       "types": "./types/gfwqskkx.d.ts",
@@ -2738,6 +2814,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/bleach-chlorine.svelte"
     },
+    "./bleach-chlorine-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/bleach-chlorine-filled.svelte"
+    },
     "./bleach-no-chlorine": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/bleach-no-chlorine.svelte"
@@ -2801,6 +2881,10 @@
     "./blur": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/blur.svelte"
+    },
+    "./blur-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/blur-filled.svelte"
     },
     "./blur-off": {
       "types": "./types/gfwqskkx.d.ts",
@@ -2873,6 +2957,10 @@
     "./book-2": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/book-2.svelte"
+    },
+    "./book-2-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/book-2-filled.svelte"
     },
     "./book-clone": {
       "types": "./types/gfwqskkx.d.ts",
@@ -3246,6 +3334,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/box-align-top-right-filled.svelte"
     },
+    "./box-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/box-filled.svelte"
+    },
     "./box-margin": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/box-margin.svelte"
@@ -3257,6 +3349,10 @@
     "./box-model-2": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/box-model-2.svelte"
+    },
+    "./box-model-2-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/box-model-2-filled.svelte"
     },
     "./box-model-2-off": {
       "types": "./types/gfwqskkx.d.ts",
@@ -5074,6 +5170,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/brightness-2.svelte"
     },
+    "./brightness-2-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/brightness-2-filled.svelte"
+    },
     "./brightness-auto": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/brightness-auto.svelte"
@@ -5097,6 +5197,10 @@
     "./brightness-half": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/brightness-half.svelte"
+    },
+    "./brightness-half-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/brightness-half-filled.svelte"
     },
     "./brightness-off": {
       "types": "./types/gfwqskkx.d.ts",
@@ -5126,6 +5230,14 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/browser-check.svelte"
     },
+    "./browser-check-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/browser-check-filled.svelte"
+    },
+    "./browser-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/browser-filled.svelte"
+    },
     "./browser-maximize": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/browser-maximize.svelte"
@@ -5149,6 +5261,10 @@
     "./browser-x": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/browser-x.svelte"
+    },
+    "./browser-x-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/browser-x-filled.svelte"
     },
     "./brush": {
       "types": "./types/gfwqskkx.d.ts",
@@ -5273,6 +5389,10 @@
     "./building-castle": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/building-castle.svelte"
+    },
+    "./building-castle-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/building-castle-filled.svelte"
     },
     "./building-check": {
       "types": "./types/gfwqskkx.d.ts",
@@ -5778,6 +5898,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/camera-rotate.svelte"
     },
+    "./camera-rotate-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/camera-rotate-filled.svelte"
+    },
     "./camera-search": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/camera-search.svelte"
@@ -5785,6 +5909,10 @@
     "./camera-selfie": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/camera-selfie.svelte"
+    },
+    "./camera-selfie-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/camera-selfie-filled.svelte"
     },
     "./camera-share": {
       "types": "./types/gfwqskkx.d.ts",
@@ -5921,6 +6049,10 @@
     "./car-door": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/car-door.svelte"
+    },
+    "./car-door-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/car-door-filled.svelte"
     },
     "./car-fan": {
       "types": "./types/gfwqskkx.d.ts",
@@ -6318,6 +6450,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/category-2.svelte"
     },
+    "./category-2-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/category-2-filled.svelte"
+    },
     "./category-filled": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/category-filled.svelte"
@@ -6345,6 +6481,10 @@
     "./cell-signal-1": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/cell-signal-1.svelte"
+    },
+    "./cell-signal-1-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/cell-signal-1-filled.svelte"
     },
     "./cell-signal-2": {
       "types": "./types/gfwqskkx.d.ts",
@@ -6490,9 +6630,17 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/chart-donut-2.svelte"
     },
+    "./chart-donut-2-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/chart-donut-2-filled.svelte"
+    },
     "./chart-donut-3": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/chart-donut-3.svelte"
+    },
+    "./chart-donut-3-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/chart-donut-3-filled.svelte"
     },
     "./chart-donut-4": {
       "types": "./types/gfwqskkx.d.ts",
@@ -6617,6 +6765,10 @@
     "./chart-treemap": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/chart-treemap.svelte"
+    },
+    "./chart-treemap-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/chart-treemap-filled.svelte"
     },
     "./check": {
       "types": "./types/gfwqskkx.d.ts",
@@ -6818,6 +6970,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/chocolate.svelte"
     },
+    "./chocolate-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/chocolate-filled.svelte"
+    },
     "./christmas-ball": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/christmas-ball.svelte"
@@ -6945,6 +7101,10 @@
     "./circle-asterisk": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/circle-asterisk.svelte"
+    },
+    "./circle-asterisk-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circle-asterisk-filled.svelte"
     },
     "./circle-caret-down": {
       "types": "./types/gfwqskkx.d.ts",
@@ -7346,6 +7506,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/circle-half-2.svelte"
     },
+    "./circle-half-2-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circle-half-2-filled.svelte"
+    },
     "./circle-half-vertical": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/circle-half-vertical.svelte"
@@ -7353,6 +7517,10 @@
     "./circle-heart": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/circle-heart.svelte"
+    },
+    "./circle-heart-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circle-heart-filled.svelte"
     },
     "./circle-key": {
       "types": "./types/gfwqskkx.d.ts",
@@ -7578,6 +7746,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/circle-minus-2.svelte"
     },
+    "./circle-minus-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circle-minus-filled.svelte"
+    },
     "./circle-number-0": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/circle-number-0.svelte"
@@ -7682,6 +7854,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/circle-pause.svelte"
     },
+    "./circle-pause-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circle-pause-filled.svelte"
+    },
     "./circle-percentage": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/circle-percentage.svelte"
@@ -7693,6 +7869,10 @@
     "./circle-play": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/circle-play.svelte"
+    },
+    "./circle-play-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circle-play-filled.svelte"
     },
     "./circle-plus": {
       "types": "./types/gfwqskkx.d.ts",
@@ -7709,6 +7889,10 @@
     "./circle-plus-minus": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/circle-plus-minus.svelte"
+    },
+    "./circle-plus-minus-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circle-plus-minus-filled.svelte"
     },
     "./circle-rectangle": {
       "types": "./types/gfwqskkx.d.ts",
@@ -7730,9 +7914,17 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/circle-stop.svelte"
     },
+    "./circle-stop-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circle-stop-filled.svelte"
+    },
     "./circle-triangle": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/circle-triangle.svelte"
+    },
+    "./circle-triangle-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circle-triangle-filled.svelte"
     },
     "./circle-x": {
       "types": "./types/gfwqskkx.d.ts",
@@ -7957,6 +8149,10 @@
     "./clock-2": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/clock-2.svelte"
+    },
+    "./clock-2-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/clock-2-filled.svelte"
     },
     "./clock-24": {
       "types": "./types/gfwqskkx.d.ts",
@@ -8618,6 +8814,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/components.svelte"
     },
+    "./components-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/components-filled.svelte"
+    },
     "./components-off": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/components-off.svelte"
@@ -8713,6 +8913,10 @@
     "./cooker": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/cooker.svelte"
+    },
+    "./cooker-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/cooker-filled.svelte"
     },
     "./cookie": {
       "types": "./types/gfwqskkx.d.ts",
@@ -8894,13 +9098,29 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/creative-commons-by.svelte"
     },
+    "./creative-commons-by-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/creative-commons-by-filled.svelte"
+    },
+    "./creative-commons-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/creative-commons-filled.svelte"
+    },
     "./creative-commons-nc": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/creative-commons-nc.svelte"
     },
+    "./creative-commons-nc-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/creative-commons-nc-filled.svelte"
+    },
     "./creative-commons-nd": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/creative-commons-nd.svelte"
+    },
+    "./creative-commons-nd-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/creative-commons-nd-filled.svelte"
     },
     "./creative-commons-off": {
       "types": "./types/gfwqskkx.d.ts",
@@ -8910,9 +9130,17 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/creative-commons-sa.svelte"
     },
+    "./creative-commons-sa-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/creative-commons-sa-filled.svelte"
+    },
     "./creative-commons-zero": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/creative-commons-zero.svelte"
+    },
+    "./creative-commons-zero-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/creative-commons-zero-filled.svelte"
     },
     "./credit-card": {
       "types": "./types/gfwqskkx.d.ts",
@@ -9081,6 +9309,10 @@
     "./cube-unfolded": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/cube-unfolded.svelte"
+    },
+    "./cube-unfolded-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/cube-unfolded-filled.svelte"
     },
     "./cup": {
       "types": "./types/gfwqskkx.d.ts",
@@ -9542,6 +9774,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/d/decagram.svelte"
     },
+    "./decagram-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/decagram-filled.svelte"
+    },
     "./decimal": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/d/decimal.svelte"
@@ -9561,6 +9797,14 @@
     "./dental-broken": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/d/dental-broken.svelte"
+    },
+    "./dental-broken-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/dental-broken-filled.svelte"
+    },
+    "./dental-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/dental-filled.svelte"
     },
     "./dental-off": {
       "types": "./types/gfwqskkx.d.ts",
@@ -9586,6 +9830,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/d/device-3d-camera.svelte"
     },
+    "./device-3d-camera-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/device-3d-camera-filled.svelte"
+    },
     "./device-3d-lens": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/d/device-3d-lens.svelte"
@@ -9598,9 +9846,21 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/d/device-airpods-case.svelte"
     },
+    "./device-airpods-case-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/device-airpods-case-filled.svelte"
+    },
+    "./device-airpods-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/device-airpods-filled.svelte"
+    },
     "./device-airtag": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/d/device-airtag.svelte"
+    },
+    "./device-airtag-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/device-airtag-filled.svelte"
     },
     "./device-analytics": {
       "types": "./types/gfwqskkx.d.ts",
@@ -9966,6 +10226,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/d/device-ipad-horizontal-exclamation.svelte"
     },
+    "./device-ipad-horizontal-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/device-ipad-horizontal-filled.svelte"
+    },
     "./device-ipad-horizontal-flame": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/d/device-ipad-horizontal-flame.svelte"
@@ -10106,6 +10370,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/d/device-mobile-charging.svelte"
     },
+    "./device-mobile-charging-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/device-mobile-charging-filled.svelte"
+    },
     "./device-mobile-check": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/d/device-mobile-check.svelte"
@@ -10178,6 +10446,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/d/device-mobile-rotated.svelte"
     },
+    "./device-mobile-rotated-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/device-mobile-rotated-filled.svelte"
+    },
     "./device-mobile-search": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/d/device-mobile-search.svelte"
@@ -10230,9 +10502,17 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/d/device-screen.svelte"
     },
+    "./device-screen-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/device-screen-filled.svelte"
+    },
     "./device-sd-card": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/d/device-sd-card.svelte"
+    },
+    "./device-sd-card-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/device-sd-card-filled.svelte"
     },
     "./device-sim": {
       "types": "./types/gfwqskkx.d.ts",
@@ -10242,13 +10522,29 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/d/device-sim-1.svelte"
     },
+    "./device-sim-1-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/device-sim-1-filled.svelte"
+    },
     "./device-sim-2": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/d/device-sim-2.svelte"
     },
+    "./device-sim-2-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/device-sim-2-filled.svelte"
+    },
     "./device-sim-3": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/d/device-sim-3.svelte"
+    },
+    "./device-sim-3-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/device-sim-3-filled.svelte"
+    },
+    "./device-sim-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/device-sim-filled.svelte"
     },
     "./device-speaker": {
       "types": "./types/gfwqskkx.d.ts",
@@ -10866,6 +11162,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/d/door-hanger.svelte"
     },
+    "./door-hanger-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/door-hanger-filled.svelte"
+    },
     "./door-off": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/d/door-off.svelte"
@@ -10877,6 +11177,10 @@
     "./dots-circle-horizontal": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/d/dots-circle-horizontal.svelte"
+    },
+    "./dots-circle-horizontal-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/dots-circle-horizontal-filled.svelte"
     },
     "./dots-diagonal": {
       "types": "./types/gfwqskkx.d.ts",
@@ -11098,6 +11402,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/e/e-passport.svelte"
     },
+    "./e-passport-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/e/e-passport-filled.svelte"
+    },
     "./ear": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/e/ear.svelte"
@@ -11222,6 +11530,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/e/email-stamp.svelte"
     },
+    "./email-stamp-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/e/email-stamp-filled.svelte"
+    },
     "./emergency-bed": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/e/emergency-bed.svelte"
@@ -11229,6 +11541,10 @@
     "./empathize": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/e/empathize.svelte"
+    },
+    "./empathize-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/e/empathize-filled.svelte"
     },
     "./empathize-off": {
       "types": "./types/gfwqskkx.d.ts",
@@ -11626,6 +11942,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-alert.svelte"
     },
+    "./file-alert-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-alert-filled.svelte"
+    },
     "./file-analytics": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-analytics.svelte"
@@ -11638,13 +11958,25 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-arrow-left.svelte"
     },
+    "./file-arrow-left-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-arrow-left-filled.svelte"
+    },
     "./file-arrow-right": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-arrow-right.svelte"
     },
+    "./file-arrow-right-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-arrow-right-filled.svelte"
+    },
     "./file-barcode": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-barcode.svelte"
+    },
+    "./file-barcode-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-barcode-filled.svelte"
     },
     "./file-bitcoin": {
       "types": "./types/gfwqskkx.d.ts",
@@ -11661,6 +11993,10 @@
     "./file-chart": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-chart.svelte"
+    },
+    "./file-chart-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-chart-filled.svelte"
     },
     "./file-check": {
       "types": "./types/gfwqskkx.d.ts",
@@ -11769,6 +12105,10 @@
     "./file-excel": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-excel.svelte"
+    },
+    "./file-excel-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-excel-filled.svelte"
     },
     "./file-export": {
       "types": "./types/gfwqskkx.d.ts",
@@ -11898,6 +12238,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-plus.svelte"
     },
+    "./file-plus-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-plus-filled.svelte"
+    },
     "./file-power": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-power.svelte"
@@ -11973,6 +12317,10 @@
     "./file-spreadsheet": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-spreadsheet.svelte"
+    },
+    "./file-spreadsheet-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-spreadsheet-filled.svelte"
     },
     "./file-stack": {
       "types": "./types/gfwqskkx.d.ts",
@@ -12221,6 +12569,10 @@
     "./file-word": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-word.svelte"
+    },
+    "./file-word-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-word-filled.svelte"
     },
     "./file-x": {
       "types": "./types/gfwqskkx.d.ts",
@@ -12702,6 +13054,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/flip-flops.svelte"
     },
+    "./flip-flops-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/flip-flops-filled.svelte"
+    },
     "./flip-horizontal": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/flip-horizontal.svelte"
@@ -12870,6 +13226,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-root.svelte"
     },
+    "./folder-root-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-root-filled.svelte"
+    },
     "./folder-search": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-search.svelte"
@@ -12926,6 +13286,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/footsteps.svelte"
     },
+    "./footsteps-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/footsteps-filled.svelte"
+    },
     "./forbid": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/forbid.svelte"
@@ -12974,9 +13338,17 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/free-rights.svelte"
     },
+    "./free-rights-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/free-rights-filled.svelte"
+    },
     "./freeze-column": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/freeze-column.svelte"
+    },
+    "./freeze-column-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/freeze-column-filled.svelte"
     },
     "./freeze-row": {
       "types": "./types/gfwqskkx.d.ts",
@@ -12986,9 +13358,21 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/freeze-row-column.svelte"
     },
+    "./freeze-row-column-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/freeze-row-column-filled.svelte"
+    },
+    "./freeze-row-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/freeze-row-filled.svelte"
+    },
     "./fridge": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/fridge.svelte"
+    },
+    "./fridge-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/fridge-filled.svelte"
     },
     "./fridge-off": {
       "types": "./types/gfwqskkx.d.ts",
@@ -13005,6 +13389,10 @@
     "./frustum": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/frustum.svelte"
+    },
+    "./frustum-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/frustum-filled.svelte"
     },
     "./frustum-off": {
       "types": "./types/gfwqskkx.d.ts",
@@ -13077,6 +13465,10 @@
     "./gender-agender": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/g/gender-agender.svelte"
+    },
+    "./gender-agender-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/g/gender-agender-filled.svelte"
     },
     "./gender-androgyne": {
       "types": "./types/gfwqskkx.d.ts",
@@ -13922,6 +14314,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/h/hexagon-asterisk.svelte"
     },
+    "./hexagon-asterisk-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/h/hexagon-asterisk-filled.svelte"
+    },
     "./hexagon-filled": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/h/hexagon-filled.svelte"
@@ -14258,6 +14654,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/h/hexagonal-pyramid.svelte"
     },
+    "./hexagonal-pyramid-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/h/hexagonal-pyramid-filled.svelte"
+    },
     "./hexagonal-pyramid-off": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/h/hexagonal-pyramid-off.svelte"
@@ -14293,6 +14693,10 @@
     "./highlight": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/h/highlight.svelte"
+    },
+    "./highlight-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/h/highlight-filled.svelte"
     },
     "./highlight-off": {
       "types": "./types/gfwqskkx.d.ts",
@@ -14474,6 +14878,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/h/horseshoe.svelte"
     },
+    "./horseshoe-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/h/horseshoe-filled.svelte"
+    },
     "./hospital": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/h/hospital.svelte"
@@ -14486,9 +14894,17 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/h/hospital-circle-filled.svelte"
     },
+    "./hospital-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/h/hospital-filled.svelte"
+    },
     "./hotel-service": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/h/hotel-service.svelte"
+    },
+    "./hotel-service-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/h/hotel-service-filled.svelte"
     },
     "./hourglass": {
       "types": "./types/gfwqskkx.d.ts",
@@ -14498,6 +14914,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/h/hourglass-empty.svelte"
     },
+    "./hourglass-empty-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/h/hourglass-empty-filled.svelte"
+    },
     "./hourglass-filled": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/h/hourglass-filled.svelte"
@@ -14506,9 +14926,17 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/h/hourglass-high.svelte"
     },
+    "./hourglass-high-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/h/hourglass-high-filled.svelte"
+    },
     "./hourglass-low": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/h/hourglass-low.svelte"
+    },
+    "./hourglass-low-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/h/hourglass-low-filled.svelte"
     },
     "./hourglass-off": {
       "types": "./types/gfwqskkx.d.ts",
@@ -14658,6 +15086,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/i/id-badge-2.svelte"
     },
+    "./id-badge-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/i/id-badge-filled.svelte"
+    },
     "./id-badge-off": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/i/id-badge-off.svelte"
@@ -14681,6 +15113,10 @@
     "./inbox": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/i/inbox.svelte"
+    },
+    "./inbox-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/i/inbox-filled.svelte"
     },
     "./inbox-off": {
       "types": "./types/gfwqskkx.d.ts",
@@ -14897,6 +15333,10 @@
     "./irregular-polyhedron": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/i/irregular-polyhedron.svelte"
+    },
+    "./irregular-polyhedron-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/i/irregular-polyhedron-filled.svelte"
     },
     "./irregular-polyhedron-off": {
       "types": "./types/gfwqskkx.d.ts",
@@ -15174,6 +15614,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/l/layers-difference.svelte"
     },
+    "./layers-difference-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/l/layers-difference-filled.svelte"
+    },
     "./layers-intersect": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/l/layers-intersect.svelte"
@@ -15205,6 +15649,10 @@
     "./layers-union": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/l/layers-union.svelte"
+    },
+    "./layers-union-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/l/layers-union-filled.svelte"
     },
     "./layout": {
       "types": "./types/gfwqskkx.d.ts",
@@ -15310,6 +15758,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/l/layout-bottombar-inactive.svelte"
     },
+    "./layout-bottombar-inactive-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/l/layout-bottombar-inactive-filled.svelte"
+    },
     "./layout-cards": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/l/layout-cards.svelte"
@@ -15322,9 +15774,17 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/l/layout-collage.svelte"
     },
+    "./layout-collage-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/l/layout-collage-filled.svelte"
+    },
     "./layout-columns": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/l/layout-columns.svelte"
+    },
+    "./layout-columns-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/l/layout-columns-filled.svelte"
     },
     "./layout-dashboard": {
       "types": "./types/gfwqskkx.d.ts",
@@ -15414,6 +15874,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/l/layout-navbar-inactive.svelte"
     },
+    "./layout-navbar-inactive-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/l/layout-navbar-inactive-filled.svelte"
+    },
     "./layout-off": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/l/layout-off.svelte"
@@ -15421,6 +15885,10 @@
     "./layout-rows": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/l/layout-rows.svelte"
+    },
+    "./layout-rows-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/l/layout-rows-filled.svelte"
     },
     "./layout-sidebar": {
       "types": "./types/gfwqskkx.d.ts",
@@ -15433,6 +15901,10 @@
     "./layout-sidebar-inactive": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/l/layout-sidebar-inactive.svelte"
+    },
+    "./layout-sidebar-inactive-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/l/layout-sidebar-inactive-filled.svelte"
     },
     "./layout-sidebar-left-collapse": {
       "types": "./types/gfwqskkx.d.ts",
@@ -15477,6 +15949,10 @@
     "./layout-sidebar-right-inactive": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/l/layout-sidebar-right-inactive.svelte"
+    },
+    "./layout-sidebar-right-inactive-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/l/layout-sidebar-right-inactive-filled.svelte"
     },
     "./leaf": {
       "types": "./types/gfwqskkx.d.ts",
@@ -15526,9 +16002,17 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/l/lens-concave.svelte"
     },
+    "./lens-concave-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/l/lens-concave-filled.svelte"
+    },
     "./lens-convex": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/l/lens-convex.svelte"
+    },
+    "./lens-convex-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/l/lens-convex-filled.svelte"
     },
     "./letter-a": {
       "types": "./types/gfwqskkx.d.ts",
@@ -15777,6 +16261,10 @@
     "./library-photo": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/l/library-photo.svelte"
+    },
+    "./library-photo-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/l/library-photo-filled.svelte"
     },
     "./library-plus": {
       "types": "./types/gfwqskkx.d.ts",
@@ -16230,6 +16718,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/l/lock-square.svelte"
     },
+    "./lock-square-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/l/lock-square-filled.svelte"
+    },
     "./lock-square-rounded": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/l/lock-square-rounded.svelte"
@@ -16554,9 +17046,17 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/map-east.svelte"
     },
+    "./map-east-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/map-east-filled.svelte"
+    },
     "./map-exclamation": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/map-exclamation.svelte"
+    },
+    "./map-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/map-filled.svelte"
     },
     "./map-flame": {
       "types": "./types/gfwqskkx.d.ts",
@@ -16581,6 +17081,10 @@
     "./map-north": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/map-north.svelte"
+    },
+    "./map-north-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/map-north-filled.svelte"
     },
     "./map-off": {
       "types": "./types/gfwqskkx.d.ts",
@@ -16702,6 +17206,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/map-pins.svelte"
     },
+    "./map-pins-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/map-pins-filled.svelte"
+    },
     "./map-pins-off": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/map-pins-off.svelte"
@@ -16717,6 +17225,10 @@
     "./map-route": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/map-route.svelte"
+    },
+    "./map-route-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/map-route-filled.svelte"
     },
     "./map-search": {
       "types": "./types/gfwqskkx.d.ts",
@@ -16750,6 +17262,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/map-west.svelte"
     },
+    "./map-west-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/map-west-filled.svelte"
+    },
     "./map-x": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/map-x.svelte"
@@ -16757,6 +17273,10 @@
     "./markdown": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/markdown.svelte"
+    },
+    "./markdown-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/markdown-filled.svelte"
     },
     "./markdown-off": {
       "types": "./types/gfwqskkx.d.ts",
@@ -16781,6 +17301,10 @@
     "./mask": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/mask.svelte"
+    },
+    "./mask-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/mask-filled.svelte"
     },
     "./mask-off": {
       "types": "./types/gfwqskkx.d.ts",
@@ -16994,6 +17518,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/medical-cross-circle.svelte"
     },
+    "./medical-cross-circle-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/medical-cross-circle-filled.svelte"
+    },
     "./medical-cross-filled": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/medical-cross-filled.svelte"
@@ -17061,6 +17589,10 @@
     "./mesh": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/mesh.svelte"
+    },
+    "./mesh-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/mesh-filled.svelte"
     },
     "./message": {
       "types": "./types/gfwqskkx.d.ts",
@@ -17326,6 +17858,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/message-dots.svelte"
     },
+    "./message-dots-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/message-dots-filled.svelte"
+    },
     "./message-down": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/message-down.svelte"
@@ -17346,6 +17882,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/message-forward.svelte"
     },
+    "./message-forward-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/message-forward-filled.svelte"
+    },
     "./message-heart": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/message-heart.svelte"
@@ -17357,6 +17897,10 @@
     "./message-language": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/message-language.svelte"
+    },
+    "./message-language-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/message-language-filled.svelte"
     },
     "./message-minus": {
       "types": "./types/gfwqskkx.d.ts",
@@ -17385,6 +17929,10 @@
     "./message-reply": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/message-reply.svelte"
+    },
+    "./message-reply-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/message-reply-filled.svelte"
     },
     "./message-report": {
       "types": "./types/gfwqskkx.d.ts",
@@ -17646,6 +18194,14 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/mood-annoyed-2.svelte"
     },
+    "./mood-annoyed-2-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/mood-annoyed-2-filled.svelte"
+    },
+    "./mood-annoyed-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/mood-annoyed-filled.svelte"
+    },
     "./mood-bitcoin": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/mood-bitcoin.svelte"
@@ -17722,17 +18278,33 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/mood-look-down.svelte"
     },
+    "./mood-look-down-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/mood-look-down-filled.svelte"
+    },
     "./mood-look-left": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/mood-look-left.svelte"
+    },
+    "./mood-look-left-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/mood-look-left-filled.svelte"
     },
     "./mood-look-right": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/mood-look-right.svelte"
     },
+    "./mood-look-right-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/mood-look-right-filled.svelte"
+    },
     "./mood-look-up": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/mood-look-up.svelte"
+    },
+    "./mood-look-up-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/mood-look-up-filled.svelte"
     },
     "./mood-minus": {
       "types": "./types/gfwqskkx.d.ts",
@@ -17745,6 +18317,10 @@
     "./mood-nervous": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/mood-nervous.svelte"
+    },
+    "./mood-nervous-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/mood-nervous-filled.svelte"
     },
     "./mood-neutral": {
       "types": "./types/gfwqskkx.d.ts",
@@ -17778,9 +18354,17 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/mood-sad-2.svelte"
     },
+    "./mood-sad-2-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/mood-sad-2-filled.svelte"
+    },
     "./mood-sad-dizzy": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/mood-sad-dizzy.svelte"
+    },
+    "./mood-sad-dizzy-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/mood-sad-dizzy-filled.svelte"
     },
     "./mood-sad-filled": {
       "types": "./types/gfwqskkx.d.ts",
@@ -17789,6 +18373,10 @@
     "./mood-sad-squint": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/mood-sad-squint.svelte"
+    },
+    "./mood-sad-squint-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/mood-sad-squint-filled.svelte"
     },
     "./mood-search": {
       "types": "./types/gfwqskkx.d.ts",
@@ -17802,13 +18390,25 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/mood-sick.svelte"
     },
+    "./mood-sick-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/mood-sick-filled.svelte"
+    },
     "./mood-silence": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/mood-silence.svelte"
     },
+    "./mood-silence-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/mood-silence-filled.svelte"
+    },
     "./mood-sing": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/mood-sing.svelte"
+    },
+    "./mood-sing-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/mood-sing-filled.svelte"
     },
     "./mood-smile": {
       "types": "./types/gfwqskkx.d.ts",
@@ -17818,9 +18418,17 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/mood-smile-beam.svelte"
     },
+    "./mood-smile-beam-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/mood-smile-beam-filled.svelte"
+    },
     "./mood-smile-dizzy": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/mood-smile-dizzy.svelte"
+    },
+    "./mood-smile-dizzy-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/mood-smile-dizzy-filled.svelte"
     },
     "./mood-smile-filled": {
       "types": "./types/gfwqskkx.d.ts",
@@ -17834,9 +18442,17 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/mood-surprised.svelte"
     },
+    "./mood-surprised-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/mood-surprised-filled.svelte"
+    },
     "./mood-tongue": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/mood-tongue.svelte"
+    },
+    "./mood-tongue-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/mood-tongue-filled.svelte"
     },
     "./mood-tongue-wink": {
       "types": "./types/gfwqskkx.d.ts",
@@ -17846,9 +18462,21 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/mood-tongue-wink-2.svelte"
     },
+    "./mood-tongue-wink-2-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/mood-tongue-wink-2-filled.svelte"
+    },
+    "./mood-tongue-wink-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/mood-tongue-wink-filled.svelte"
+    },
     "./mood-unamused": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/mood-unamused.svelte"
+    },
+    "./mood-unamused-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/mood-unamused-filled.svelte"
     },
     "./mood-up": {
       "types": "./types/gfwqskkx.d.ts",
@@ -17861,6 +18489,14 @@
     "./mood-wink-2": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/mood-wink-2.svelte"
+    },
+    "./mood-wink-2-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/mood-wink-2-filled.svelte"
+    },
+    "./mood-wink-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/mood-wink-filled.svelte"
     },
     "./mood-wrrr": {
       "types": "./types/gfwqskkx.d.ts",
@@ -17877,6 +18513,10 @@
     "./mood-xd": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/mood-xd.svelte"
+    },
+    "./mood-xd-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/mood-xd-filled.svelte"
     },
     "./moon": {
       "types": "./types/gfwqskkx.d.ts",
@@ -17934,6 +18574,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/mouse-2.svelte"
     },
+    "./mouse-2-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/mouse-2-filled.svelte"
+    },
     "./mouse-filled": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/mouse-filled.svelte"
@@ -17946,9 +18590,17 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/moustache.svelte"
     },
+    "./moustache-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/moustache-filled.svelte"
+    },
     "./movie": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/movie.svelte"
+    },
+    "./movie-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/movie-filled.svelte"
     },
     "./movie-off": {
       "types": "./types/gfwqskkx.d.ts",
@@ -18222,6 +18874,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/n/needle.svelte"
     },
+    "./needle-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/n/needle-filled.svelte"
+    },
     "./needle-thread": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/n/needle-thread.svelte"
@@ -18250,6 +18906,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/n/nfc.svelte"
     },
+    "./nfc-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/n/nfc-filled.svelte"
+    },
     "./nfc-off": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/n/nfc-off.svelte"
@@ -18258,17 +18918,33 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/n/no-copyright.svelte"
     },
+    "./no-copyright-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/n/no-copyright-filled.svelte"
+    },
     "./no-creative-commons": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/n/no-creative-commons.svelte"
+    },
+    "./no-creative-commons-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/n/no-creative-commons-filled.svelte"
     },
     "./no-derivatives": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/n/no-derivatives.svelte"
     },
+    "./no-derivatives-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/n/no-derivatives-filled.svelte"
+    },
     "./noise-reduction": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/n/noise-reduction.svelte"
+    },
+    "./noise-reduction-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/n/noise-reduction-filled.svelte"
     },
     "./north-star": {
       "types": "./types/gfwqskkx.d.ts",
@@ -18297,6 +18973,10 @@
     "./notes": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/n/notes.svelte"
+    },
+    "./notes-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/n/notes-filled.svelte"
     },
     "./notes-off": {
       "types": "./types/gfwqskkx.d.ts",
@@ -18786,6 +19466,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/n/nut.svelte"
     },
+    "./nut-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/n/nut-filled.svelte"
+    },
     "./object-scan": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/o/object-scan.svelte"
@@ -18846,6 +19530,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/o/olympic-torch.svelte"
     },
+    "./olympic-torch-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/o/olympic-torch-filled.svelte"
+    },
     "./olympics": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/o/olympics.svelte"
@@ -18866,6 +19554,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/o/opacity.svelte"
     },
+    "./opacity-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/o/opacity-filled.svelte"
+    },
     "./option": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/o/option.svelte"
@@ -18885,6 +19577,10 @@
     "./outbound": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/o/outbound.svelte"
+    },
+    "./outbound-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/o/outbound-filled.svelte"
     },
     "./outlet": {
       "types": "./types/gfwqskkx.d.ts",
@@ -18917,6 +19613,10 @@
     "./package-export": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/package-export.svelte"
+    },
+    "./package-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/package-filled.svelte"
     },
     "./package-import": {
       "types": "./types/gfwqskkx.d.ts",
@@ -19094,6 +19794,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/peace.svelte"
     },
+    "./peace-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/peace-filled.svelte"
+    },
     "./pencil": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/pencil.svelte"
@@ -19109,6 +19813,10 @@
     "./pencil-cancel": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/pencil-cancel.svelte"
+    },
+    "./pencil-cancel-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pencil-cancel-filled.svelte"
     },
     "./pencil-check": {
       "types": "./types/gfwqskkx.d.ts",
@@ -19170,6 +19878,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/pencil-pin.svelte"
     },
+    "./pencil-pin-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pencil-pin-filled.svelte"
+    },
     "./pencil-plus": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/pencil-plus.svelte"
@@ -19193,6 +19905,10 @@
     "./pencil-spark": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/pencil-spark.svelte"
+    },
+    "./pencil-spark-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pencil-spark-filled.svelte"
     },
     "./pencil-star": {
       "types": "./types/gfwqskkx.d.ts",
@@ -19246,41 +19962,81 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/pentagon-number-0.svelte"
     },
+    "./pentagon-number-0-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pentagon-number-0-filled.svelte"
+    },
     "./pentagon-number-1": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/pentagon-number-1.svelte"
+    },
+    "./pentagon-number-1-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pentagon-number-1-filled.svelte"
     },
     "./pentagon-number-2": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/pentagon-number-2.svelte"
     },
+    "./pentagon-number-2-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pentagon-number-2-filled.svelte"
+    },
     "./pentagon-number-3": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/pentagon-number-3.svelte"
+    },
+    "./pentagon-number-3-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pentagon-number-3-filled.svelte"
     },
     "./pentagon-number-4": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/pentagon-number-4.svelte"
     },
+    "./pentagon-number-4-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pentagon-number-4-filled.svelte"
+    },
     "./pentagon-number-5": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/pentagon-number-5.svelte"
+    },
+    "./pentagon-number-5-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pentagon-number-5-filled.svelte"
     },
     "./pentagon-number-6": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/pentagon-number-6.svelte"
     },
+    "./pentagon-number-6-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pentagon-number-6-filled.svelte"
+    },
     "./pentagon-number-7": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/pentagon-number-7.svelte"
+    },
+    "./pentagon-number-7-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pentagon-number-7-filled.svelte"
     },
     "./pentagon-number-8": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/pentagon-number-8.svelte"
     },
+    "./pentagon-number-8-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pentagon-number-8-filled.svelte"
+    },
     "./pentagon-number-9": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/pentagon-number-9.svelte"
+    },
+    "./pentagon-number-9-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pentagon-number-9-filled.svelte"
     },
     "./pentagon-off": {
       "types": "./types/gfwqskkx.d.ts",
@@ -19293,6 +20049,10 @@
     "./pentagon-x": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/pentagon-x.svelte"
+    },
+    "./pentagon-x-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pentagon-x-filled.svelte"
     },
     "./pentagram": {
       "types": "./types/gfwqskkx.d.ts",
@@ -19377,6 +20137,10 @@
     "./perspective": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/perspective.svelte"
+    },
+    "./perspective-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/perspective-filled.svelte"
     },
     "./perspective-off": {
       "types": "./types/gfwqskkx.d.ts",
@@ -19494,6 +20258,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/photo-circle.svelte"
     },
+    "./photo-circle-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/photo-circle-filled.svelte"
+    },
     "./photo-circle-minus": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/photo-circle-minus.svelte"
@@ -19550,6 +20318,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/photo-hexagon.svelte"
     },
+    "./photo-hexagon-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/photo-hexagon-filled.svelte"
+    },
     "./photo-key": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/photo-key.svelte"
@@ -19569,6 +20341,10 @@
     "./photo-pentagon": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/photo-pentagon.svelte"
+    },
+    "./photo-pentagon-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/photo-pentagon-filled.svelte"
     },
     "./photo-pin": {
       "types": "./types/gfwqskkx.d.ts",
@@ -19618,6 +20394,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/photo-square-rounded.svelte"
     },
+    "./photo-square-rounded-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/photo-square-rounded-filled.svelte"
+    },
     "./photo-star": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/photo-star.svelte"
@@ -19641,6 +20421,10 @@
     "./piano": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/piano.svelte"
+    },
+    "./piano-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/piano-filled.svelte"
     },
     "./pick": {
       "types": "./types/gfwqskkx.d.ts",
@@ -19718,9 +20502,17 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/pillow.svelte"
     },
+    "./pillow-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pillow-filled.svelte"
+    },
     "./pills": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/pills.svelte"
+    },
+    "./pills-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pills-filled.svelte"
     },
     "./pin": {
       "types": "./types/gfwqskkx.d.ts",
@@ -20098,17 +20890,33 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/playstation-circle.svelte"
     },
+    "./playstation-circle-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/playstation-circle-filled.svelte"
+    },
     "./playstation-square": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/playstation-square.svelte"
+    },
+    "./playstation-square-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/playstation-square-filled.svelte"
     },
     "./playstation-triangle": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/playstation-triangle.svelte"
     },
+    "./playstation-triangle-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/playstation-triangle-filled.svelte"
+    },
     "./playstation-x": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/playstation-x.svelte"
+    },
+    "./playstation-x-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/playstation-x-filled.svelte"
     },
     "./plug": {
       "types": "./types/gfwqskkx.d.ts",
@@ -20181,6 +20989,10 @@
     "./pointer-2": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/pointer-2.svelte"
+    },
+    "./pointer-2-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pointer-2-filled.svelte"
     },
     "./pointer-bolt": {
       "types": "./types/gfwqskkx.d.ts",
@@ -20290,6 +21102,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/pokeball.svelte"
     },
+    "./pokeball-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pokeball-filled.svelte"
+    },
     "./pokeball-off": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/pokeball-off.svelte"
@@ -20341,6 +21157,10 @@
     "./premium-rights": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/premium-rights.svelte"
+    },
+    "./premium-rights-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/premium-rights-filled.svelte"
     },
     "./prescription": {
       "types": "./types/gfwqskkx.d.ts",
@@ -20453,6 +21273,10 @@
     "./puzzle-2": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/puzzle-2.svelte"
+    },
+    "./puzzle-2-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/puzzle-2-filled.svelte"
     },
     "./puzzle-filled": {
       "types": "./types/gfwqskkx.d.ts",
@@ -20582,21 +21406,41 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/rating-12-plus.svelte"
     },
+    "./rating-12-plus-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/rating-12-plus-filled.svelte"
+    },
     "./rating-14-plus": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/rating-14-plus.svelte"
+    },
+    "./rating-14-plus-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/rating-14-plus-filled.svelte"
     },
     "./rating-16-plus": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/rating-16-plus.svelte"
     },
+    "./rating-16-plus-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/rating-16-plus-filled.svelte"
+    },
     "./rating-18-plus": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/rating-18-plus.svelte"
     },
+    "./rating-18-plus-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/rating-18-plus-filled.svelte"
+    },
     "./rating-21-plus": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/rating-21-plus.svelte"
+    },
+    "./rating-21-plus-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/rating-21-plus-filled.svelte"
     },
     "./razor": {
       "types": "./types/gfwqskkx.d.ts",
@@ -20614,9 +21458,17 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/receipt-2.svelte"
     },
+    "./receipt-2-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/receipt-2-filled.svelte"
+    },
     "./receipt-bitcoin": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/receipt-bitcoin.svelte"
+    },
+    "./receipt-bitcoin-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/receipt-bitcoin-filled.svelte"
     },
     "./receipt-dollar": {
       "types": "./types/gfwqskkx.d.ts",
@@ -20653,6 +21505,10 @@
     "./receipt-refund": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/receipt-refund.svelte"
+    },
+    "./receipt-refund-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/receipt-refund-filled.svelte"
     },
     "./receipt-rupee": {
       "types": "./types/gfwqskkx.d.ts",
@@ -20706,9 +21562,17 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/rectangle-rounded-bottom.svelte"
     },
+    "./rectangle-rounded-bottom-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/rectangle-rounded-bottom-filled.svelte"
+    },
     "./rectangle-rounded-top": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/rectangle-rounded-top.svelte"
+    },
+    "./rectangle-rounded-top-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/rectangle-rounded-top-filled.svelte"
     },
     "./rectangle-vertical": {
       "types": "./types/gfwqskkx.d.ts",
@@ -20986,6 +21850,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/road-sign.svelte"
     },
+    "./road-sign-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/road-sign-filled.svelte"
+    },
     "./robot": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/robot.svelte"
@@ -21014,6 +21882,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/roller-skating.svelte"
     },
+    "./roller-skating-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/roller-skating-filled.svelte"
+    },
     "./rollercoaster": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/rollercoaster.svelte"
@@ -21033,6 +21905,10 @@
     "./rosette-asterisk": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/rosette-asterisk.svelte"
+    },
+    "./rosette-asterisk-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/rosette-asterisk-filled.svelte"
     },
     "./rosette-discount": {
       "types": "./types/gfwqskkx.d.ts",
@@ -21066,41 +21942,81 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/rosette-number-0.svelte"
     },
+    "./rosette-number-0-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/rosette-number-0-filled.svelte"
+    },
     "./rosette-number-1": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/rosette-number-1.svelte"
+    },
+    "./rosette-number-1-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/rosette-number-1-filled.svelte"
     },
     "./rosette-number-2": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/rosette-number-2.svelte"
     },
+    "./rosette-number-2-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/rosette-number-2-filled.svelte"
+    },
     "./rosette-number-3": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/rosette-number-3.svelte"
+    },
+    "./rosette-number-3-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/rosette-number-3-filled.svelte"
     },
     "./rosette-number-4": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/rosette-number-4.svelte"
     },
+    "./rosette-number-4-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/rosette-number-4-filled.svelte"
+    },
     "./rosette-number-5": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/rosette-number-5.svelte"
+    },
+    "./rosette-number-5-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/rosette-number-5-filled.svelte"
     },
     "./rosette-number-6": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/rosette-number-6.svelte"
     },
+    "./rosette-number-6-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/rosette-number-6-filled.svelte"
+    },
     "./rosette-number-7": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/rosette-number-7.svelte"
+    },
+    "./rosette-number-7-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/rosette-number-7-filled.svelte"
     },
     "./rosette-number-8": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/rosette-number-8.svelte"
     },
+    "./rosette-number-8-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/rosette-number-8-filled.svelte"
+    },
     "./rosette-number-9": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/rosette-number-9.svelte"
+    },
+    "./rosette-number-9-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/rosette-number-9-filled.svelte"
     },
     "./rotate": {
       "types": "./types/gfwqskkx.d.ts",
@@ -21222,6 +22138,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/ruler-2.svelte"
     },
+    "./ruler-2-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/ruler-2-filled.svelte"
+    },
     "./ruler-2-off": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/ruler-2-off.svelte"
@@ -21229,6 +22149,14 @@
     "./ruler-3": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/ruler-3.svelte"
+    },
+    "./ruler-3-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/ruler-3-filled.svelte"
+    },
+    "./ruler-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/ruler-filled.svelte"
     },
     "./ruler-measure": {
       "types": "./types/gfwqskkx.d.ts",
@@ -21329,6 +22257,10 @@
     "./scale-outline": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/scale-outline.svelte"
+    },
+    "./scale-outline-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/scale-outline-filled.svelte"
     },
     "./scale-outline-off": {
       "types": "./types/gfwqskkx.d.ts",
@@ -21486,6 +22418,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/secret-phrases.svelte"
     },
+    "./secret-phrases-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/secret-phrases-filled.svelte"
+    },
     "./section": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/section.svelte"
@@ -21522,6 +22458,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/select-all.svelte"
     },
+    "./select-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/select-filled.svelte"
+    },
     "./selector": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/selector.svelte"
@@ -21537,6 +22477,10 @@
     "./send-2": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/send-2.svelte"
+    },
+    "./send-2-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/send-2-filled.svelte"
     },
     "./send-filled": {
       "types": "./types/gfwqskkx.d.ts",
@@ -21570,6 +22514,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/server-2.svelte"
     },
+    "./server-2-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/server-2-filled.svelte"
+    },
     "./server-bolt": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/server-bolt.svelte"
@@ -21577,6 +22525,10 @@
     "./server-cog": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/server-cog.svelte"
+    },
+    "./server-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/server-filled.svelte"
     },
     "./server-off": {
       "types": "./types/gfwqskkx.d.ts",
@@ -21602,13 +22554,25 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/settings-2.svelte"
     },
+    "./settings-2-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/settings-2-filled.svelte"
+    },
     "./settings-ai": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/settings-ai.svelte"
     },
+    "./settings-ai-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/settings-ai-filled.svelte"
+    },
     "./settings-automation": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/settings-automation.svelte"
+    },
+    "./settings-automation-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/settings-automation-filled.svelte"
     },
     "./settings-bolt": {
       "types": "./types/gfwqskkx.d.ts",
@@ -21710,6 +22674,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/shadow.svelte"
     },
+    "./shadow-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/shadow-filled.svelte"
+    },
     "./shadow-off": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/shadow-off.svelte"
@@ -21741,6 +22709,10 @@
     "./share-3": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/share-3.svelte"
+    },
+    "./share-3-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/share-3-filled.svelte"
     },
     "./share-off": {
       "types": "./types/gfwqskkx.d.ts",
@@ -21781,6 +22753,10 @@
     "./shield-chevron": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/shield-chevron.svelte"
+    },
+    "./shield-chevron-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/shield-chevron-filled.svelte"
     },
     "./shield-code": {
       "types": "./types/gfwqskkx.d.ts",
@@ -21905,6 +22881,10 @@
     "./shirt-sport": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/shirt-sport.svelte"
+    },
+    "./shirt-sport-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/shirt-sport-filled.svelte"
     },
     "./shoe": {
       "types": "./types/gfwqskkx.d.ts",
@@ -22230,9 +23210,17 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/skew-x.svelte"
     },
+    "./skew-x-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/skew-x-filled.svelte"
+    },
     "./skew-y": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/skew-y.svelte"
+    },
+    "./skew-y-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/skew-y-filled.svelte"
     },
     "./ski-jumping": {
       "types": "./types/gfwqskkx.d.ts",
@@ -22250,6 +23238,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/skull.svelte"
     },
+    "./skull-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/skull-filled.svelte"
+    },
     "./slash": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/slash.svelte"
@@ -22266,6 +23258,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/slice.svelte"
     },
+    "./slice-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/slice-filled.svelte"
+    },
     "./slideshow": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/slideshow.svelte"
@@ -22273,6 +23269,10 @@
     "./smart-home": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/smart-home.svelte"
+    },
+    "./smart-home-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/smart-home-filled.svelte"
     },
     "./smart-home-off": {
       "types": "./types/gfwqskkx.d.ts",
@@ -22494,6 +23494,14 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/sparkle-2.svelte"
     },
+    "./sparkle-2-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/sparkle-2-filled.svelte"
+    },
+    "./sparkle-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/sparkle-filled.svelte"
+    },
     "./sparkle-highlight": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/sparkle-highlight.svelte"
@@ -22537,6 +23545,14 @@
     "./sphere-2": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/sphere-2.svelte"
+    },
+    "./sphere-2-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/sphere-2-filled.svelte"
+    },
+    "./sphere-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/sphere-filled.svelte"
     },
     "./sphere-off": {
       "types": "./types/gfwqskkx.d.ts",
@@ -22850,13 +23866,29 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/square-forbid-2.svelte"
     },
+    "./square-forbid-2-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/square-forbid-2-filled.svelte"
+    },
+    "./square-forbid-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/square-forbid-filled.svelte"
+    },
     "./square-half": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/square-half.svelte"
     },
+    "./square-half-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/square-half-filled.svelte"
+    },
     "./square-key": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/square-key.svelte"
+    },
+    "./square-key-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/square-key-filled.svelte"
     },
     "./square-letter-a": {
       "types": "./types/gfwqskkx.d.ts",
@@ -23166,6 +24198,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/square-percentage.svelte"
     },
+    "./square-percentage-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/square-percentage-filled.svelte"
+    },
     "./square-plus": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/square-plus.svelte"
@@ -23173,6 +24209,10 @@
     "./square-plus-2": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/square-plus-2.svelte"
+    },
+    "./square-plus-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/square-plus-filled.svelte"
     },
     "./square-root": {
       "types": "./types/gfwqskkx.d.ts",
@@ -23190,6 +24230,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/square-rotated-asterisk.svelte"
     },
+    "./square-rotated-asterisk-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/square-rotated-asterisk-filled.svelte"
+    },
     "./square-rotated-filled": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/square-rotated-filled.svelte"
@@ -23201,6 +24245,14 @@
     "./square-rotated-forbid-2": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/square-rotated-forbid-2.svelte"
+    },
+    "./square-rotated-forbid-2-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/square-rotated-forbid-2-filled.svelte"
+    },
+    "./square-rotated-forbid-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/square-rotated-forbid-filled.svelte"
     },
     "./square-rotated-off": {
       "types": "./types/gfwqskkx.d.ts",
@@ -23622,6 +24674,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/square-rounded-percentage.svelte"
     },
+    "./square-rounded-percentage-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/square-rounded-percentage-filled.svelte"
+    },
     "./square-rounded-plus": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/square-rounded-plus.svelte"
@@ -23898,6 +24954,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/subtitles-edit.svelte"
     },
+    "./subtitles-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/subtitles-filled.svelte"
+    },
     "./subtitles-off": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/subtitles-off.svelte"
@@ -24098,6 +25158,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/table-column.svelte"
     },
+    "./table-column-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/table-column-filled.svelte"
+    },
     "./table-dashed": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/table-dashed.svelte"
@@ -24161,6 +25225,10 @@
     "./table-row": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/table-row.svelte"
+    },
+    "./table-row-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/table-row-filled.svelte"
     },
     "./table-search": {
       "types": "./types/gfwqskkx.d.ts",
@@ -24278,6 +25346,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/tag-starred.svelte"
     },
+    "./tag-starred-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/tag-starred-filled.svelte"
+    },
     "./tag-up": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/tag-up.svelte"
@@ -24294,17 +25366,33 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/tags-chevron-down.svelte"
     },
+    "./tags-chevron-down-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/tags-chevron-down-filled.svelte"
+    },
     "./tags-chevron-left": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/tags-chevron-left.svelte"
+    },
+    "./tags-chevron-left-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/tags-chevron-left-filled.svelte"
     },
     "./tags-chevron-right": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/tags-chevron-right.svelte"
     },
+    "./tags-chevron-right-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/tags-chevron-right-filled.svelte"
+    },
     "./tags-chevron-up": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/tags-chevron-up.svelte"
+    },
+    "./tags-chevron-up-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/tags-chevron-up-filled.svelte"
     },
     "./tags-filled": {
       "types": "./types/gfwqskkx.d.ts",
@@ -24354,6 +25442,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/target-arrow.svelte"
     },
+    "./target-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/target-filled.svelte"
+    },
     "./target-off": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/target-off.svelte"
@@ -24366,9 +25458,21 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/tax-euro.svelte"
     },
+    "./tax-euro-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/tax-euro-filled.svelte"
+    },
+    "./tax-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/tax-filled.svelte"
+    },
     "./tax-pound": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/tax-pound.svelte"
+    },
+    "./tax-pound-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/tax-pound-filled.svelte"
     },
     "./teapot": {
       "types": "./types/gfwqskkx.d.ts",
@@ -24393,6 +25497,10 @@
     "./temperature-fahrenheit": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/temperature-fahrenheit.svelte"
+    },
+    "./temperature-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/temperature-filled.svelte"
     },
     "./temperature-minus": {
       "types": "./types/gfwqskkx.d.ts",
@@ -24453,6 +25561,10 @@
     "./terminal-2": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/terminal-2.svelte"
+    },
+    "./terminal-2-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/terminal-2-filled.svelte"
     },
     "./test": {
       "types": "./types/gfwqskkx.d.ts",
@@ -24694,6 +25806,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/time-duration-60.svelte"
     },
+    "./time-duration-60-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/time-duration-60-filled.svelte"
+    },
     "./time-duration-90": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/time-duration-90.svelte"
@@ -24786,6 +25902,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/tool.svelte"
     },
+    "./tool-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/tool-filled.svelte"
+    },
     "./tools": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/tools.svelte"
@@ -24825,6 +25945,10 @@
     "./tooltip": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/tooltip.svelte"
+    },
+    "./tooltip-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/tooltip-filled.svelte"
     },
     "./topology-bus": {
       "types": "./types/gfwqskkx.d.ts",
@@ -24894,6 +26018,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/tower.svelte"
     },
+    "./tower-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/tower-filled.svelte"
+    },
     "./tower-off": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/tower-off.svelte"
@@ -24929,6 +26057,10 @@
     "./traffic-lights": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/traffic-lights.svelte"
+    },
+    "./traffic-lights-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/traffic-lights-filled.svelte"
     },
     "./traffic-lights-off": {
       "types": "./types/gfwqskkx.d.ts",
@@ -25074,6 +26206,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/treasure-chest.svelte"
     },
+    "./treasure-chest-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/treasure-chest-filled.svelte"
+    },
     "./tree": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/tree.svelte"
@@ -25142,6 +26278,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/triangle-minus-2.svelte"
     },
+    "./triangle-minus-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/triangle-minus-filled.svelte"
+    },
     "./triangle-off": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/triangle-off.svelte"
@@ -25153,6 +26293,10 @@
     "./triangle-plus-2": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/triangle-plus-2.svelte"
+    },
+    "./triangle-plus-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/triangle-plus-filled.svelte"
     },
     "./triangle-square-circle": {
       "types": "./types/gfwqskkx.d.ts",
@@ -25233,6 +26377,10 @@
     "./typeface": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/typeface.svelte"
+    },
+    "./typeface-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/typeface-filled.svelte"
     },
     "./typography": {
       "types": "./types/gfwqskkx.d.ts",
@@ -25406,6 +26554,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/u/user-pentagon.svelte"
     },
+    "./user-pentagon-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/u/user-pentagon-filled.svelte"
+    },
     "./user-pin": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/u/user-pin.svelte"
@@ -25446,9 +26598,17 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/u/user-square.svelte"
     },
+    "./user-square-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/u/user-square-filled.svelte"
+    },
     "./user-square-rounded": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/u/user-square-rounded.svelte"
+    },
+    "./user-square-rounded-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/u/user-square-rounded-filled.svelte"
     },
     "./user-star": {
       "types": "./types/gfwqskkx.d.ts",
@@ -25558,6 +26718,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/u/ux-circle.svelte"
     },
+    "./ux-circle-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/u/ux-circle-filled.svelte"
+    },
     "./vaccine": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/v/vaccine.svelte"
@@ -25578,6 +26742,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/v/vacuum-cleaner.svelte"
     },
+    "./vacuum-cleaner-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/v/vacuum-cleaner-filled.svelte"
+    },
     "./variable": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/v/variable.svelte"
@@ -25597,6 +26765,10 @@
     "./vault": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/v/vault.svelte"
+    },
+    "./vault-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/v/vault-filled.svelte"
     },
     "./vector": {
       "types": "./types/gfwqskkx.d.ts",
@@ -25698,6 +26870,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/v/viewfinder.svelte"
     },
+    "./viewfinder-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/v/viewfinder-filled.svelte"
+    },
     "./viewfinder-off": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/v/viewfinder-off.svelte"
@@ -25721,6 +26897,10 @@
     "./vignette": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/v/vignette.svelte"
+    },
+    "./vignette-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/v/vignette-filled.svelte"
     },
     "./vinyl": {
       "types": "./types/gfwqskkx.d.ts",
@@ -25758,6 +26938,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/v/vocabulary.svelte"
     },
+    "./vocabulary-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/v/vocabulary-filled.svelte"
+    },
     "./vocabulary-off": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/v/vocabulary-off.svelte"
@@ -25790,6 +26974,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/v/volume-4.svelte"
     },
+    "./volume-4-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/v/volume-4-filled.svelte"
+    },
     "./volume-off": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/v/volume-off.svelte"
@@ -25805,6 +26993,10 @@
     "./wall": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/w/wall.svelte"
+    },
+    "./wall-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/w/wall-filled.svelte"
     },
     "./wall-off": {
       "types": "./types/gfwqskkx.d.ts",
@@ -25830,6 +27022,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/w/wand.svelte"
     },
+    "./wand-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/w/wand-filled.svelte"
+    },
     "./wand-off": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/w/wand-off.svelte"
@@ -25846,33 +27042,65 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/w/wash-dry-1.svelte"
     },
+    "./wash-dry-1-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/w/wash-dry-1-filled.svelte"
+    },
     "./wash-dry-2": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/w/wash-dry-2.svelte"
+    },
+    "./wash-dry-2-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/w/wash-dry-2-filled.svelte"
     },
     "./wash-dry-3": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/w/wash-dry-3.svelte"
     },
+    "./wash-dry-3-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/w/wash-dry-3-filled.svelte"
+    },
     "./wash-dry-a": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/w/wash-dry-a.svelte"
+    },
+    "./wash-dry-a-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/w/wash-dry-a-filled.svelte"
     },
     "./wash-dry-dip": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/w/wash-dry-dip.svelte"
     },
+    "./wash-dry-dip-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/w/wash-dry-dip-filled.svelte"
+    },
     "./wash-dry-f": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/w/wash-dry-f.svelte"
+    },
+    "./wash-dry-f-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/w/wash-dry-f-filled.svelte"
     },
     "./wash-dry-flat": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/w/wash-dry-flat.svelte"
     },
+    "./wash-dry-flat-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/w/wash-dry-flat-filled.svelte"
+    },
     "./wash-dry-hang": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/w/wash-dry-hang.svelte"
+    },
+    "./wash-dry-hang-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/w/wash-dry-hang-filled.svelte"
     },
     "./wash-dry-off": {
       "types": "./types/gfwqskkx.d.ts",
@@ -25882,13 +27110,25 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/w/wash-dry-p.svelte"
     },
+    "./wash-dry-p-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/w/wash-dry-p-filled.svelte"
+    },
     "./wash-dry-shade": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/w/wash-dry-shade.svelte"
     },
+    "./wash-dry-shade-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/w/wash-dry-shade-filled.svelte"
+    },
     "./wash-dry-w": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/w/wash-dry-w.svelte"
+    },
+    "./wash-dry-w-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/w/wash-dry-w-filled.svelte"
     },
     "./wash-dryclean": {
       "types": "./types/gfwqskkx.d.ts",
@@ -25913,6 +27153,10 @@
     "./wash-machine": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/w/wash-machine.svelte"
+    },
+    "./wash-machine-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/w/wash-machine-filled.svelte"
     },
     "./wash-off": {
       "types": "./types/gfwqskkx.d.ts",
@@ -25949,6 +27193,10 @@
     "./wash-tumble-dry": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/w/wash-tumble-dry.svelte"
+    },
+    "./wash-tumble-dry-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/w/wash-tumble-dry-filled.svelte"
     },
     "./wash-tumble-off": {
       "types": "./types/gfwqskkx.d.ts",
@@ -26001,6 +27249,10 @@
     "./wheel": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/w/wheel.svelte"
+    },
+    "./wheel-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/w/wheel-filled.svelte"
     },
     "./wheelchair": {
       "types": "./types/gfwqskkx.d.ts",
@@ -26065,6 +27317,10 @@
     "./window": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/w/window.svelte"
+    },
+    "./window-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/w/window-filled.svelte"
     },
     "./window-maximize": {
       "types": "./types/gfwqskkx.d.ts",
@@ -26165,6 +27421,10 @@
     "./world-latitude": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/w/world-latitude.svelte"
+    },
+    "./world-latitude-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/w/world-latitude-filled.svelte"
     },
     "./world-longitude": {
       "types": "./types/gfwqskkx.d.ts",
@@ -26273,6 +27533,10 @@
     "./x-mark": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/x/x-mark.svelte"
+    },
+    "./x-mark-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/x/x-mark-filled.svelte"
     },
     "./x-power-y": {
       "types": "./types/gfwqskkx.d.ts",
@@ -26517,6 +27781,10 @@
     "./zsh": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/z/zsh.svelte"
+    },
+    "./zsh-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/z/zsh-filled.svelte"
     },
     "./zzz": {
       "types": "./types/gfwqskkx.d.ts",
