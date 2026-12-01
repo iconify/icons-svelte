@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/lucide",
   "type": "module",
-  "version": "1.0.95",
+  "version": "1.0.96",
   "homepage": "https://icon-sets.iconify.design/lucide/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "ISC",
@@ -230,6 +230,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/a/app-window-mac-plus.svelte"
     },
+    "./app-window-mac-x": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/a/app-window-mac-x.svelte"
+    },
     "./app-window-minus": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/a/app-window-minus.svelte"
@@ -237,6 +241,10 @@
     "./app-window-plus": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/a/app-window-plus.svelte"
+    },
+    "./app-window-x": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/a/app-window-x.svelte"
     },
     "./apple": {
       "types": "./types/gfwqskkx.d.ts",
@@ -2050,6 +2058,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/circle-letter-z.svelte"
     },
+    "./circle-list": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circle-list.svelte"
+    },
     "./circle-minus": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/circle-minus.svelte"
@@ -2777,6 +2789,10 @@
     "./disc-album": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/d/disc-album.svelte"
+    },
+    "./display-port": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/display-port.svelte"
     },
     "./divide": {
       "types": "./types/gfwqskkx.d.ts",
@@ -4766,13 +4782,29 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/l/link.svelte"
     },
-    "./link-2": {
+    "./link-broken": {
       "types": "./types/gfwqskkx.d.ts",
-      "svelte": "./components/l/link-2.svelte"
+      "svelte": "./components/l/link-broken.svelte"
     },
-    "./link-2-off": {
+    "./link-horizontal": {
       "types": "./types/gfwqskkx.d.ts",
-      "svelte": "./components/l/link-2-off.svelte"
+      "svelte": "./components/l/link-horizontal.svelte"
+    },
+    "./link-horizontal-broken": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/l/link-horizontal-broken.svelte"
+    },
+    "./link-horizontal-off": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/l/link-horizontal-off.svelte"
+    },
+    "./link-interlocked": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/l/link-interlocked.svelte"
+    },
+    "./link-off": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/l/link-off.svelte"
     },
     "./linkedin": {
       "types": "./types/gfwqskkx.d.ts",
@@ -5938,9 +5970,65 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/perfume-bottle.svelte"
     },
+    "./person": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/person.svelte"
+    },
+    "./person-arms-spread": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/person-arms-spread.svelte"
+    },
+    "./person-cycling": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/person-cycling.svelte"
+    },
+    "./person-ellipse": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/person-ellipse.svelte"
+    },
+    "./person-height": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/person-height.svelte"
+    },
+    "./person-running": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/person-running.svelte"
+    },
+    "./person-sitting": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/person-sitting.svelte"
+    },
     "./person-standing": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/person-standing.svelte"
+    },
+    "./person-swimming": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/person-swimming.svelte"
+    },
+    "./person-walking": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/person-walking.svelte"
+    },
+    "./person-walking-cane": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/person-walking-cane.svelte"
+    },
+    "./person-walking-stick": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/person-walking-stick.svelte"
+    },
+    "./person-wheelchair": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/person-wheelchair.svelte"
+    },
+    "./person-wheelchair-mobility": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/person-wheelchair-mobility.svelte"
+    },
+    "./persons-holding-hands": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/persons-holding-hands.svelte"
     },
     "./phi": {
       "types": "./types/gfwqskkx.d.ts",
@@ -6693,6 +6781,10 @@
     "./search-slash": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/search-slash.svelte"
+    },
+    "./search-sparkles": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/search-sparkles.svelte"
     },
     "./search-x": {
       "types": "./types/gfwqskkx.d.ts",
@@ -7485,6 +7577,10 @@
     "./square-library": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/square-library.svelte"
+    },
+    "./square-list": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/square-list.svelte"
     },
     "./square-m": {
       "types": "./types/gfwqskkx.d.ts",
@@ -8425,10 +8521,6 @@
     "./unlink": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/u/unlink.svelte"
-    },
-    "./unlink-2": {
-      "types": "./types/gfwqskkx.d.ts",
-      "svelte": "./components/u/unlink-2.svelte"
     },
     "./unplug": {
       "types": "./types/gfwqskkx.d.ts",
@@ -9498,6 +9590,14 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/l/library-square.svelte"
     },
+    "./link-2": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/l/link-2.svelte"
+    },
+    "./link-2-off": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/l/link-2-off.svelte"
+    },
     "./loader-2": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/l/loader-2.svelte"
@@ -9865,6 +9965,10 @@
     "./tv-2": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/tv-2.svelte"
+    },
+    "./unlink-2": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/u/unlink-2.svelte"
     },
     "./unlock": {
       "types": "./types/gfwqskkx.d.ts",
