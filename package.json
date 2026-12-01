@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/codex",
   "type": "module",
-  "version": "1.0.7",
+  "version": "1.0.8",
   "homepage": "https://icon-sets.iconify.design/codex/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "MIT",
@@ -469,6 +469,10 @@
     "./layers": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/l/layers.svelte"
+    },
+    "./leaf": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/l/leaf.svelte"
     },
     "./lightbulb": {
       "types": "./types/gfwqskkx.d.ts",
