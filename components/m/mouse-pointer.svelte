@@ -1,11 +1,11 @@
 <script>
 import Icon from '@iconify/css-svelte';
-import '../../css/h/hwc8sccak.css';
+import '../../css/b/bnmzyi8ry.css';
 
 /** @type {{width?: string; height?: string;}} */
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="hwc8sccak"/>`;
+const content = `<path class="bnmzyi8ry"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="lucide:mouse-pointer" {...props}></Icon>

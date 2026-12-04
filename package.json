@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/lucide",
   "type": "module",
-  "version": "1.0.96",
+  "version": "1.0.97",
   "homepage": "https://icon-sets.iconify.design/lucide/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "ISC",
@@ -1225,6 +1225,14 @@
     "./bug-play": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/bug-play.svelte"
+    },
+    "./bug-stop": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/bug-stop.svelte"
+    },
+    "./bug-x": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/bug-x.svelte"
     },
     "./building": {
       "types": "./types/gfwqskkx.d.ts",
@@ -3978,6 +3986,18 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/g/grid-3x3-off.svelte"
     },
+    "./grid-lines": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/g/grid-lines.svelte"
+    },
+    "./grid-lines-horizontal": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/g/grid-lines-horizontal.svelte"
+    },
+    "./grid-lines-vertical": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/g/grid-lines-vertical.svelte"
+    },
     "./grip": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/g/grip.svelte"
@@ -4065,6 +4085,10 @@
     "./handle-bottom-right": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/h/handle-bottom-right.svelte"
+    },
+    "./hands-folded": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/h/hands-folded.svelte"
     },
     "./handshake": {
       "types": "./types/gfwqskkx.d.ts",
@@ -4261,6 +4285,10 @@
     "./house-plus": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/h/house-plus.svelte"
+    },
+    "./house-plus-center": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/h/house-plus-center.svelte"
     },
     "./house-wifi": {
       "types": "./types/gfwqskkx.d.ts",
@@ -5622,6 +5650,14 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/n/navigation-off.svelte"
     },
+    "./navigation-vertical": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/n/navigation-vertical.svelte"
+    },
+    "./navigation-vertical-off": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/n/navigation-vertical-off.svelte"
+    },
     "./nepali-rupee": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/n/nepali-rupee.svelte"
@@ -6401,6 +6437,10 @@
     "./rectangle-vertical": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/rectangle-vertical.svelte"
+    },
+    "./rectangle-vertical-arrow-down": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/rectangle-vertical-arrow-down.svelte"
     },
     "./recycle": {
       "types": "./types/gfwqskkx.d.ts",
@@ -8633,6 +8673,10 @@
     "./user-round-star": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/u/user-round-star.svelte"
+    },
+    "./user-round-stethoscope": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/u/user-round-stethoscope.svelte"
     },
     "./user-round-x": {
       "types": "./types/gfwqskkx.d.ts",
