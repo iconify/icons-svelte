@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/vscode-icons",
   "type": "module",
-  "version": "1.0.77",
+  "version": "1.0.78",
   "homepage": "https://icon-sets.iconify.design/vscode-icons/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "MIT",
@@ -33,6 +33,10 @@
     "./file-type-access2": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-access2.svelte"
+    },
+    "./file-type-accessibility": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-accessibility.svelte"
     },
     "./file-type-actionscript": {
       "types": "./types/gfwqskkx.d.ts",
@@ -534,6 +538,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-cfm2.svelte"
     },
+    "./file-type-changelog": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-changelog.svelte"
+    },
     "./file-type-changelogen": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-changelogen.svelte"
@@ -626,6 +634,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-codemagic.svelte"
     },
+    "./file-type-codeofconduct": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-codeofconduct.svelte"
+    },
     "./file-type-codeowners": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-codeowners.svelte"
@@ -681,6 +693,10 @@
     "./file-type-context7": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-context7.svelte"
+    },
+    "./file-type-contributing": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-contributing.svelte"
     },
     "./file-type-convex": {
       "types": "./types/gfwqskkx.d.ts",
@@ -1362,6 +1378,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-git2.svelte"
     },
+    "./file-type-githubactions": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-githubactions.svelte"
+    },
     "./file-type-gitlab": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-gitlab.svelte"
@@ -1493,6 +1513,10 @@
     "./file-type-greenkeeper": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-greenkeeper.svelte"
+    },
+    "./file-type-greptile": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-greptile.svelte"
     },
     "./file-type-gridsome": {
       "types": "./types/gfwqskkx.d.ts",
@@ -1874,9 +1898,17 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-karma.svelte"
     },
+    "./file-type-kdl": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-kdl.svelte"
+    },
     "./file-type-key": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-key.svelte"
+    },
+    "./file-type-keystatic": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-keystatic.svelte"
     },
     "./file-type-kitchenci": {
       "types": "./types/gfwqskkx.d.ts",
@@ -1897,6 +1929,10 @@
     "./file-type-knip": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-knip.svelte"
+    },
+    "./file-type-ko": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-ko.svelte"
     },
     "./file-type-kodiak": {
       "types": "./types/gfwqskkx.d.ts",
@@ -2086,6 +2122,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-light-copilot.svelte"
     },
+    "./file-type-light-crowdin": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-light-crowdin.svelte"
+    },
     "./file-type-light-crystal": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-light-crystal.svelte"
@@ -2178,6 +2218,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-light-font.svelte"
     },
+    "./file-type-light-fossa": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-light-fossa.svelte"
+    },
     "./file-type-light-gamemaker2": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-light-gamemaker2.svelte"
@@ -2249,6 +2293,10 @@
     "./file-type-light-jsonld": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-light-jsonld.svelte"
+    },
+    "./file-type-light-keystatic": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-light-keystatic.svelte"
     },
     "./file-type-light-kite": {
       "types": "./types/gfwqskkx.d.ts",
@@ -2950,6 +2998,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-neo4j.svelte"
     },
+    "./file-type-neon": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-neon.svelte"
+    },
     "./file-type-nest-adapter-js": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-nest-adapter-js.svelte"
@@ -3394,6 +3446,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-opam.svelte"
     },
+    "./file-type-openapi": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-openapi.svelte"
+    },
     "./file-type-opencl": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-opencl.svelte"
@@ -3802,6 +3858,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-pyinstaller.svelte"
     },
+    "./file-type-pylint": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-pylint.svelte"
+    },
     "./file-type-pypi": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-pypi.svelte"
@@ -4098,6 +4158,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-ruby.svelte"
     },
+    "./file-type-rubygems": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-rubygems.svelte"
+    },
     "./file-type-ruff": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-ruff.svelte"
@@ -4178,6 +4242,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-search-result.svelte"
     },
+    "./file-type-security": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-security.svelte"
+    },
     "./file-type-seedkit": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-seedkit.svelte"
@@ -4185,6 +4253,10 @@
     "./file-type-semanticrelease": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-semanticrelease.svelte"
+    },
+    "./file-type-semgrep": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-semgrep.svelte"
     },
     "./file-type-sentry": {
       "types": "./types/gfwqskkx.d.ts",
@@ -4506,6 +4578,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-tamagui.svelte"
     },
+    "./file-type-tanstack-router": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-tanstack-router.svelte"
+    },
     "./file-type-taplo": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-taplo.svelte"
@@ -4585,6 +4661,10 @@
     "./file-type-thinkscript": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-thinkscript.svelte"
+    },
+    "./file-type-tidelift": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-tidelift.svelte"
     },
     "./file-type-tiltfile": {
       "types": "./types/gfwqskkx.d.ts",
@@ -5682,6 +5762,14 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-type-fonts-opened.svelte"
     },
+    "./folder-type-forgejo": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-forgejo.svelte"
+    },
+    "./folder-type-forgejo-opened": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-forgejo-opened.svelte"
+    },
     "./folder-type-frontcommerce": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-type-frontcommerce.svelte"
@@ -5738,6 +5826,14 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-type-github-opened.svelte"
     },
+    "./folder-type-githubactions": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-githubactions.svelte"
+    },
+    "./folder-type-githubactions-opened": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-githubactions-opened.svelte"
+    },
     "./folder-type-gitlab": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-type-gitlab.svelte"
@@ -5745,6 +5841,14 @@
     "./folder-type-gitlab-opened": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-type-gitlab-opened.svelte"
+    },
+    "./folder-type-globals": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-globals.svelte"
+    },
+    "./folder-type-globals-opened": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-globals-opened.svelte"
     },
     "./folder-type-godot": {
       "types": "./types/gfwqskkx.d.ts",
@@ -5769,6 +5873,14 @@
     "./folder-type-graphql-opened": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-type-graphql-opened.svelte"
+    },
+    "./folder-type-greptile": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-greptile.svelte"
+    },
+    "./folder-type-greptile-opened": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-greptile-opened.svelte"
     },
     "./folder-type-grok": {
       "types": "./types/gfwqskkx.d.ts",
@@ -6058,6 +6170,14 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-type-light-mysql-opened.svelte"
     },
+    "./folder-type-light-netlify": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-light-netlify.svelte"
+    },
+    "./folder-type-light-netlify-opened": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-light-netlify-opened.svelte"
+    },
     "./folder-type-light-node": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-type-light-node.svelte"
@@ -6097,6 +6217,14 @@
     "./folder-type-light-skill-opened": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-type-light-skill-opened.svelte"
+    },
+    "./folder-type-light-tanstack": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-light-tanstack.svelte"
+    },
+    "./folder-type-light-tanstack-opened": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-light-tanstack-opened.svelte"
     },
     "./folder-type-light-zed": {
       "types": "./types/gfwqskkx.d.ts",
@@ -6281,6 +6409,14 @@
     "./folder-type-mysql-opened": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-type-mysql-opened.svelte"
+    },
+    "./folder-type-neon": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-neon.svelte"
+    },
+    "./folder-type-neon-opened": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-neon-opened.svelte"
     },
     "./folder-type-netlify": {
       "types": "./types/gfwqskkx.d.ts",
@@ -6506,6 +6642,14 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-type-route-opened.svelte"
     },
+    "./folder-type-rubygems": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-rubygems.svelte"
+    },
+    "./folder-type-rubygems-opened": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-rubygems-opened.svelte"
+    },
     "./folder-type-sass": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-type-sass.svelte"
@@ -6537,6 +6681,14 @@
     "./folder-type-seedkit-opened": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-type-seedkit-opened.svelte"
+    },
+    "./folder-type-semgrep": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-semgrep.svelte"
+    },
+    "./folder-type-semgrep-opened": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-semgrep-opened.svelte"
     },
     "./folder-type-server": {
       "types": "./types/gfwqskkx.d.ts",
@@ -6657,6 +6809,14 @@
     "./folder-type-swagger-opened": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-type-swagger-opened.svelte"
+    },
+    "./folder-type-tanstack": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-tanstack.svelte"
+    },
+    "./folder-type-tanstack-opened": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-tanstack-opened.svelte"
     },
     "./folder-type-tauri": {
       "types": "./types/gfwqskkx.d.ts",
