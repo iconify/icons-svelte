@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/pinhead",
   "type": "module",
-  "version": "1.0.45",
+  "version": "1.0.46",
   "homepage": "https://icon-sets.iconify.design/pinhead/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "CC0-1.0",
@@ -253,6 +253,10 @@
     "./a-frame-signboard": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/a/a-frame-signboard.svelte"
+    },
+    "./a-frame-signboard-with-flush-left-text": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/a/a-frame-signboard-with-flush-left-text.svelte"
     },
     "./a-frame-tent": {
       "types": "./types/gfwqskkx.d.ts",
@@ -978,6 +982,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/barred-door.svelte"
     },
+    "./barred-fence": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/barred-fence.svelte"
+    },
     "./barrel-with-bunghole": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/barrel-with-bunghole.svelte"
@@ -1025,6 +1033,10 @@
     "./bear-and-question-mark": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/bear-and-question-mark.svelte"
+    },
+    "./bear-behind-barred-fence": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/bear-behind-barred-fence.svelte"
     },
     "./bear-on-zoo-uppercase": {
       "types": "./types/gfwqskkx.d.ts",
@@ -1342,6 +1354,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/bison.svelte"
     },
+    "./bison-behind-barred-fence": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/bison-behind-barred-fence.svelte"
+    },
     "./bison-on-zoo-uppercase": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/bison-on-zoo-uppercase.svelte"
@@ -1390,6 +1406,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/book.svelte"
     },
+    "./book-in-slot": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/book-in-slot.svelte"
+    },
     "./book-with-arrows-recirculating": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/book-with-arrows-recirculating.svelte"
@@ -1405,6 +1425,22 @@
     "./book-with-bookmark-in-slot": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/book-with-bookmark-in-slot.svelte"
+    },
+    "./book-with-cover-text": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/book-with-cover-text.svelte"
+    },
+    "./book-with-cover-text-and-bookmark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/book-with-cover-text-and-bookmark.svelte"
+    },
+    "./book-with-cover-text-and-bookmark-in-slot": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/book-with-cover-text-and-bookmark-in-slot.svelte"
+    },
+    "./book-with-cover-text-in-slot": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/book-with-cover-text-in-slot.svelte"
     },
     "./book-with-dna": {
       "types": "./types/gfwqskkx.d.ts",
@@ -1630,9 +1666,25 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/briefcase-with-open-book.svelte"
     },
+    "./briefcase-with-palette": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/briefcase-with-palette.svelte"
+    },
     "./briefcase-with-pawprint": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/briefcase-with-pawprint.svelte"
+    },
+    "./briefcase-with-pen": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/briefcase-with-pen.svelte"
+    },
+    "./briefcase-with-pen-nib-bottom-right": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/briefcase-with-pen-nib-bottom-right.svelte"
+    },
+    "./briefcase-with-pencil": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/briefcase-with-pencil.svelte"
     },
     "./briefcase-with-phone-top-right": {
       "types": "./types/gfwqskkx.d.ts",
@@ -1934,13 +1986,13 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/campsite-on-platform.svelte"
     },
+    "./campsite-under-flush-left-text": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/campsite-under-flush-left-text.svelte"
+    },
     "./campsite-under-list-beside-checkmark": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/campsite-under-list-beside-checkmark.svelte"
-    },
-    "./campsite-under-paragraph": {
-      "types": "./types/gfwqskkx.d.ts",
-      "svelte": "./components/c/campsite-under-paragraph.svelte"
     },
     "./campsite-with-baht": {
       "types": "./types/gfwqskkx.d.ts",
@@ -2410,6 +2462,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/celtic-cross.svelte"
     },
+    "./centered-text": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/centered-text.svelte"
+    },
     "./chainsaw": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/chainsaw.svelte"
@@ -2846,6 +2902,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/conifer-tree-and-flower-and-snowcapped-mountain.svelte"
     },
+    "./conifer-tree-and-tag": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/conifer-tree-and-tag.svelte"
+    },
     "./conifer-tree-beside-conifer-tree": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/conifer-tree-beside-conifer-tree.svelte"
@@ -3122,13 +3182,13 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/d/deer-head.svelte"
     },
+    "./deer-head-under-flush-left-text": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/deer-head-under-flush-left-text.svelte"
+    },
     "./deer-head-under-list-beside-checkmark": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/d/deer-head-under-list-beside-checkmark.svelte"
-    },
-    "./deer-head-under-paragraph": {
-      "types": "./types/gfwqskkx.d.ts",
-      "svelte": "./components/d/deer-head-under-paragraph.svelte"
     },
     "./deer-head-with-antlers": {
       "types": "./types/gfwqskkx.d.ts",
@@ -3286,6 +3346,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/d/dog-sitting-and-question-mark.svelte"
     },
+    "./dog-sitting-behind-barred-fence": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/dog-sitting-behind-barred-fence.svelte"
+    },
     "./dog-sitting-wearing-collar": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/d/dog-sitting-wearing-collar.svelte"
@@ -3357,6 +3421,30 @@
     "./dog-wearing-harness-on-leash": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/d/dog-wearing-harness-on-leash.svelte"
+    },
+    "./dogeared-paper": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/dogeared-paper.svelte"
+    },
+    "./dogeared-paper-outline": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/dogeared-paper-outline.svelte"
+    },
+    "./dogeared-paper-outline-atop-paper-outline": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/dogeared-paper-outline-atop-paper-outline.svelte"
+    },
+    "./dogeared-paper-outline-with-justified-text": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/dogeared-paper-outline-with-justified-text.svelte"
+    },
+    "./dogeared-paper-outline-with-justified-text-atop-paper-outline-with-justified-text": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/dogeared-paper-outline-with-justified-text-atop-paper-outline-with-justified-text.svelte"
+    },
+    "./dogeared-paper-with-justified-text": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/dogeared-paper-with-justified-text.svelte"
     },
     "./dollar": {
       "types": "./types/gfwqskkx.d.ts",
@@ -3954,9 +4042,9 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/fish-head-beside-barbed-hook-on-line-under-water.svelte"
     },
-    "./fish-head-beside-barbed-hook-under-paragraph": {
+    "./fish-head-beside-barbed-hook-under-flush-left-text": {
       "types": "./types/gfwqskkx.d.ts",
-      "svelte": "./components/f/fish-head-beside-barbed-hook-under-paragraph.svelte"
+      "svelte": "./components/f/fish-head-beside-barbed-hook-under-flush-left-text.svelte"
     },
     "./fish-jumping-above-cascade": {
       "types": "./types/gfwqskkx.d.ts",
@@ -3970,13 +4058,13 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/fish-under-fillet-knife.svelte"
     },
+    "./fish-under-flush-left-text": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/fish-under-flush-left-text.svelte"
+    },
     "./fish-under-list-beside-checkmark": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/fish-under-list-beside-checkmark.svelte"
-    },
-    "./fish-under-paragraph": {
-      "types": "./types/gfwqskkx.d.ts",
-      "svelte": "./components/f/fish-under-paragraph.svelte"
     },
     "./fish-under-water": {
       "types": "./types/gfwqskkx.d.ts",
@@ -4089,6 +4177,14 @@
     "./flush-curb-with-question-mark": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/flush-curb-with-question-mark.svelte"
+    },
+    "./flush-left-text": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/flush-left-text.svelte"
+    },
+    "./flush-right-text": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/flush-right-text.svelte"
     },
     "./flying-saucer": {
       "types": "./types/gfwqskkx.d.ts",
@@ -4389,6 +4485,10 @@
     "./giraffe": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/g/giraffe.svelte"
+    },
+    "./giraffe-behind-barred-fence": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/g/giraffe-behind-barred-fence.svelte"
     },
     "./glider-circles": {
       "types": "./types/gfwqskkx.d.ts",
@@ -5098,6 +5198,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/j/junk-car.svelte"
     },
+    "./justified-text": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/j/justified-text.svelte"
+    },
     "./k": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/k/k.svelte"
@@ -5313,6 +5417,10 @@
     "./lion-and-whistle": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/l/lion-and-whistle.svelte"
+    },
+    "./lion-behind-barred-fence": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/l/lion-behind-barred-fence.svelte"
     },
     "./lion-on-zoo-uppercase": {
       "types": "./types/gfwqskkx.d.ts",
@@ -5678,6 +5786,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/memorial-stone-with-ankh.svelte"
     },
+    "./memorial-stone-with-centered-text": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/memorial-stone-with-centered-text.svelte"
+    },
     "./memorial-stone-with-dharma-wheel": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/memorial-stone-with-dharma-wheel.svelte"
@@ -5689,10 +5801,6 @@
     "./memorial-stone-with-flaming-chalice": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/memorial-stone-with-flaming-chalice.svelte"
-    },
-    "./memorial-stone-with-inscription": {
-      "types": "./types/gfwqskkx.d.ts",
-      "svelte": "./components/m/memorial-stone-with-inscription.svelte"
     },
     "./memorial-stone-with-khanda": {
       "types": "./types/gfwqskkx.d.ts",
@@ -6498,6 +6606,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/paintbrush.svelte"
     },
+    "./paintbrush-with-line": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/paintbrush-with-line.svelte"
+    },
     "./palace": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/palace.svelte"
@@ -6525,6 +6637,22 @@
     "./paper-and-pencil": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/paper-and-pencil.svelte"
+    },
+    "./paper-outline-with-justified-text": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/paper-outline-with-justified-text.svelte"
+    },
+    "./paper-outline-with-justified-text-beside-pencil": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/paper-outline-with-justified-text-beside-pencil.svelte"
+    },
+    "./paper-with-justified-text": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/paper-with-justified-text.svelte"
+    },
+    "./paper-with-justified-text-beside-pencil": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/paper-with-justified-text-beside-pencil.svelte"
     },
     "./paperclip": {
       "types": "./types/gfwqskkx.d.ts",
@@ -6618,13 +6746,37 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/peace-sign.svelte"
     },
-    "./pen-nib": {
+    "./pen": {
       "types": "./types/gfwqskkx.d.ts",
-      "svelte": "./components/p/pen-nib.svelte"
+      "svelte": "./components/p/pen.svelte"
+    },
+    "./pen-nib-bottom-right": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pen-nib-bottom-right.svelte"
+    },
+    "./pen-nib-down": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pen-nib-down.svelte"
+    },
+    "./pen-nib-up": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pen-nib-up.svelte"
+    },
+    "./pen-with-line": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pen-with-line.svelte"
+    },
+    "./pencil": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pencil.svelte"
     },
     "./pencil-and-apple": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/pencil-and-apple.svelte"
+    },
+    "./pencil-beside-pen": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pencil-beside-pen.svelte"
     },
     "./pencil-beside-ruler": {
       "types": "./types/gfwqskkx.d.ts",
@@ -6633,6 +6785,10 @@
     "./pencil-bottom-left-to-square-outline": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/pencil-bottom-left-to-square-outline.svelte"
+    },
+    "./pencil-with-line": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pencil-with-line.svelte"
     },
     "./pennsylvania": {
       "types": "./types/gfwqskkx.d.ts",
@@ -6890,9 +7046,9 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/person-driving-motorboat-on-water.svelte"
     },
-    "./person-driving-motorboat-on-water-under-paragraph": {
+    "./person-driving-motorboat-on-water-under-flush-left-text": {
       "types": "./types/gfwqskkx.d.ts",
-      "svelte": "./components/p/person-driving-motorboat-on-water-under-paragraph.svelte"
+      "svelte": "./components/p/person-driving-motorboat-on-water-under-flush-left-text.svelte"
     },
     "./person-dropping-trash-into-wheelie-bin": {
       "types": "./types/gfwqskkx.d.ts",
@@ -7874,6 +8030,46 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/pint-glass.svelte"
     },
+    "./pixel-0": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pixel-0.svelte"
+    },
+    "./pixel-1": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pixel-1.svelte"
+    },
+    "./pixel-2": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pixel-2.svelte"
+    },
+    "./pixel-3": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pixel-3.svelte"
+    },
+    "./pixel-4": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pixel-4.svelte"
+    },
+    "./pixel-5": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pixel-5.svelte"
+    },
+    "./pixel-6": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pixel-6.svelte"
+    },
+    "./pixel-7": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pixel-7.svelte"
+    },
+    "./pixel-8": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pixel-8.svelte"
+    },
+    "./pixel-9": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pixel-9.svelte"
+    },
     "./pixel-anchor": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/pixel-anchor.svelte"
@@ -8145,6 +8341,10 @@
     "./pixel-transit-vehicle-on-railway-track": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/pixel-transit-vehicle-on-railway-track.svelte"
+    },
+    "./pixel-unicycle": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pixel-unicycle.svelte"
     },
     "./pixel-water": {
       "types": "./types/gfwqskkx.d.ts",
@@ -8730,9 +8930,9 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/round-rock.svelte"
     },
-    "./round-rock-with-inscription": {
+    "./round-rock-with-centered-text": {
       "types": "./types/gfwqskkx.d.ts",
-      "svelte": "./components/r/round-rock-with-inscription.svelte"
+      "svelte": "./components/r/round-rock-with-centered-text.svelte"
     },
     "./round-structure-with-flag": {
       "types": "./types/gfwqskkx.d.ts",
@@ -9222,6 +9422,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/shopping-bag-with-open-book.svelte"
     },
+    "./shopping-bag-with-palette": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/shopping-bag-with-palette.svelte"
+    },
     "./shopping-bag-with-pawprint": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/shopping-bag-with-pawprint.svelte"
@@ -9326,9 +9530,37 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/sign-beside-taxi.svelte"
     },
+    "./sign-on-post": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/sign-on-post.svelte"
+    },
+    "./sign-on-post-with-base-plate": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/sign-on-post-with-base-plate.svelte"
+    },
+    "./sign-with-flush-left-text-on-post": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/sign-with-flush-left-text-on-post.svelte"
+    },
+    "./sign-with-flush-left-text-on-post-with-base-plate": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/sign-with-flush-left-text-on-post-with-base-plate.svelte"
+    },
+    "./sign-with-justified-text-on-post-with-base-plate": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/sign-with-justified-text-on-post-with-base-plate.svelte"
+    },
     "./signboard": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/signboard.svelte"
+    },
+    "./signboard-outline-with-centered-text": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/signboard-outline-with-centered-text.svelte"
+    },
+    "./signboard-with-centered-text": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/signboard-with-centered-text.svelte"
     },
     "./silo": {
       "types": "./types/gfwqskkx.d.ts",
@@ -9606,13 +9838,13 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/spiky-fish-under-fillet-knife.svelte"
     },
+    "./spiky-fish-under-flush-left-text": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/spiky-fish-under-flush-left-text.svelte"
+    },
     "./spiky-fish-under-list-beside-checkmark": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/spiky-fish-under-list-beside-checkmark.svelte"
-    },
-    "./spiky-fish-under-paragraph": {
-      "types": "./types/gfwqskkx.d.ts",
-      "svelte": "./components/s/spiky-fish-under-paragraph.svelte"
     },
     "./spiky-fish-under-water": {
       "types": "./types/gfwqskkx.d.ts",
@@ -9698,6 +9930,22 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/spoon-beside-table-knife-under-gabled-roof.svelte"
     },
+    "./spouted-oil-lamp": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/spouted-oil-lamp.svelte"
+    },
+    "./spouted-oil-lamp-with-flame": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/spouted-oil-lamp-with-flame.svelte"
+    },
+    "./spouted-oil-lamp-with-smoke-curl": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/spouted-oil-lamp-with-smoke-curl.svelte"
+    },
+    "./spouted-oil-lamp-with-stardust": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/spouted-oil-lamp-with-stardust.svelte"
+    },
     "./spray-paint-can": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/spray-paint-can.svelte"
@@ -9758,9 +10006,9 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/squat-rock.svelte"
     },
-    "./squat-rock-with-inscription": {
+    "./squat-rock-with-centered-text": {
       "types": "./types/gfwqskkx.d.ts",
-      "svelte": "./components/s/squat-rock-with-inscription.svelte"
+      "svelte": "./components/s/squat-rock-with-centered-text.svelte"
     },
     "./squeeze-stile": {
       "types": "./types/gfwqskkx.d.ts",
@@ -11054,6 +11302,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/u/unicorn-rearing.svelte"
     },
+    "./unicycle": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/u/unicycle.svelte"
+    },
     "./utah": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/u/utah.svelte"
@@ -11329,6 +11581,10 @@
     "./water-pipe-return-bend-with-motor-and-handle": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/w/water-pipe-return-bend-with-motor-and-handle.svelte"
+    },
+    "./water-standpipe-with-base-plate-and-pump-handle": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/w/water-standpipe-with-base-plate-and-pump-handle.svelte"
     },
     "./water-standpipe-with-handle": {
       "types": "./types/gfwqskkx.d.ts",
@@ -11874,6 +12130,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/campsite-over-waters.svelte"
     },
+    "./campsite-under-paragraph": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/campsite-under-paragraph.svelte"
+    },
     "./campsite-with-canoe": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/campsite-with-canoe.svelte"
@@ -11961,6 +12221,10 @@
     "./crates-under-roof": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/crates-under-roof.svelte"
+    },
+    "./deer-head-under-paragraph": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/deer-head-under-paragraph.svelte"
     },
     "./desk-lamp": {
       "types": "./types/gfwqskkx.d.ts",
@@ -12066,9 +12330,17 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/e/ethernet-port-in-square.svelte"
     },
+    "./fish-head-beside-barbed-hook-under-paragraph": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/fish-head-beside-barbed-hook-under-paragraph.svelte"
+    },
     "./fish-jumping-up-cascade": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/fish-jumping-up-cascade.svelte"
+    },
+    "./fish-under-paragraph": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/fish-under-paragraph.svelte"
     },
     "./five": {
       "types": "./types/gfwqskkx.d.ts",
@@ -12330,6 +12602,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/k/knife.svelte"
     },
+    "./memorial-stone-with-inscription": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/memorial-stone-with-inscription.svelte"
+    },
     "./motorboat-and-key": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/motorboat-and-key.svelte"
@@ -12526,6 +12802,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/parking-stall-markings-with-p-wide.svelte"
     },
+    "./pen-nib": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pen-nib.svelte"
+    },
     "./people-above-car": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/people-above-car.svelte"
@@ -12581,6 +12861,10 @@
     "./person-cricket-batting-at-cricket-ball": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/person-cricket-batting-at-cricket-ball.svelte"
+    },
+    "./person-driving-motorboat-on-water-under-paragraph": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/person-driving-motorboat-on-water-under-paragraph.svelte"
     },
     "./person-hanging-from-horizontal-bar": {
       "types": "./types/gfwqskkx.d.ts",
@@ -12878,6 +13162,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/roofed-information-board.svelte"
     },
+    "./round-rock-with-inscription": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/round-rock-with-inscription.svelte"
+    },
     "./scissors-open": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/scissors-open.svelte"
@@ -12970,6 +13258,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/sos-text.svelte"
     },
+    "./spiky-fish-under-paragraph": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/spiky-fish-under-paragraph.svelte"
+    },
     "./spiky-fish-with-x": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/spiky-fish-with-x.svelte"
@@ -12985,6 +13277,10 @@
     "./spring-rider": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/spring-rider.svelte"
+    },
+    "./squat-rock-with-inscription": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/squat-rock-with-inscription.svelte"
     },
     "./step-ladder-doubled-sided": {
       "types": "./types/gfwqskkx.d.ts",
