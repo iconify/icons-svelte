@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/codex",
   "type": "module",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "homepage": "https://icon-sets.iconify.design/codex/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "MIT",
@@ -74,6 +74,18 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/bar-chart.svelte"
     },
+    "./battery": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/battery.svelte"
+    },
+    "./battery-full": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/battery-full.svelte"
+    },
+    "./battery-half": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/battery-half.svelte"
+    },
     "./bell": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/bell.svelte"
@@ -137,6 +149,10 @@
     "./calendar": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/calendar.svelte"
+    },
+    "./camera": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/camera.svelte"
     },
     "./cart": {
       "types": "./types/gfwqskkx.d.ts",
@@ -597,6 +613,10 @@
     "./picture": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/picture.svelte"
+    },
+    "./pie-chart": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pie-chart.svelte"
     },
     "./pin": {
       "types": "./types/gfwqskkx.d.ts",
