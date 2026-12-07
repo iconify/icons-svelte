@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/devicon",
   "type": "module",
-  "version": "1.0.46",
+  "version": "1.0.47",
   "homepage": "https://icon-sets.iconify.design/devicon/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "MIT",
@@ -970,6 +970,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/d/detaspace-wordmark.svelte"
     },
+    "./developmentcontainers": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/developmentcontainers.svelte"
+    },
     "./devicon": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/d/devicon.svelte"
@@ -1553,6 +1557,10 @@
     "./glitch": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/g/glitch.svelte"
+    },
+    "./glpi": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/g/glpi.svelte"
     },
     "./gnome": {
       "types": "./types/gfwqskkx.d.ts",
@@ -2178,6 +2186,14 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/k/kdeneon.svelte"
     },
+    "./kdenlive": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/k/kdenlive.svelte"
+    },
+    "./kdenlive-wordmark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/k/kdenlive-wordmark.svelte"
+    },
     "./keras": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/k/keras.svelte"
@@ -2497,6 +2513,14 @@
     "./meteor-wordmark": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/meteor-wordmark.svelte"
+    },
+    "./micronaut": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/micronaut.svelte"
+    },
+    "./micronaut-wordmark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/micronaut-wordmark.svelte"
     },
     "./microsoftgraph": {
       "types": "./types/gfwqskkx.d.ts",
@@ -3141,6 +3165,10 @@
     "./polygon-wordmark": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/polygon-wordmark.svelte"
+    },
+    "./pony": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pony.svelte"
     },
     "./portainer": {
       "types": "./types/gfwqskkx.d.ts",
