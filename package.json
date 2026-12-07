@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/lucide",
   "type": "module",
-  "version": "1.0.97",
+  "version": "1.0.98",
   "homepage": "https://icon-sets.iconify.design/lucide/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "ISC",
@@ -1358,6 +1358,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/calendar-range.svelte"
     },
+    "./calendar-rss": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/calendar-rss.svelte"
+    },
     "./calendar-search": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/calendar-search.svelte"
@@ -1377,6 +1381,14 @@
     "./calendars": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/calendars.svelte"
+    },
+    "./camcorder": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/camcorder.svelte"
+    },
+    "./camcorder-off": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/camcorder-off.svelte"
     },
     "./camera": {
       "types": "./types/gfwqskkx.d.ts",
@@ -4325,6 +4337,10 @@
     "./image-down": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/i/image-down.svelte"
+    },
+    "./image-exclamation-point": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/i/image-exclamation-point.svelte"
     },
     "./image-minus": {
       "types": "./types/gfwqskkx.d.ts",
