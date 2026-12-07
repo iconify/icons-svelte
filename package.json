@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/simple-icons",
   "type": "module",
-  "version": "1.0.54",
+  "version": "1.0.55",
   "homepage": "https://icon-sets.iconify.design/simple-icons/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "CC0-1.0",
@@ -1941,6 +1941,10 @@
     "./brave": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/brave.svelte"
+    },
+    "./braveorigin": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/braveorigin.svelte"
     },
     "./breaker": {
       "types": "./types/gfwqskkx.d.ts",
