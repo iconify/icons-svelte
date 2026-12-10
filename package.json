@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/selfhst",
   "type": "module",
-  "version": "1.0.38",
+  "version": "1.0.39",
   "homepage": "https://icon-sets.iconify.design/selfhst/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "CC-BY-4.0",
@@ -2494,6 +2494,18 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/bitcoin-light.svelte"
     },
+    "./bitgauge": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/bitgauge.svelte"
+    },
+    "./bitgauge-dark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/bitgauge-dark.svelte"
+    },
+    "./bitgauge-light": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/bitgauge-light.svelte"
+    },
     "./bitify": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/bitify.svelte"
@@ -3705,6 +3717,10 @@
     "./clean-slate-light": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/clean-slate-light.svelte"
+    },
+    "./clearml": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/clearml.svelte"
     },
     "./clickhouse": {
       "types": "./types/gfwqskkx.d.ts",
@@ -5538,6 +5554,18 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/d/dockge-light.svelte"
     },
+    "./dockhand": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/dockhand.svelte"
+    },
+    "./dockhand-dark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/dockhand-dark.svelte"
+    },
+    "./dockhand-light": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/dockhand-light.svelte"
+    },
     "./docking-station": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/d/docking-station.svelte"
@@ -6925,6 +6953,18 @@
     "./faridoon-light": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/faridoon-light.svelte"
+    },
+    "./farna-control": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/farna-control.svelte"
+    },
+    "./farna-control-dark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/farna-control-dark.svelte"
+    },
+    "./farna-control-light": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/farna-control-light.svelte"
     },
     "./fasten-health": {
       "types": "./types/gfwqskkx.d.ts",
@@ -12050,6 +12090,18 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/k/kinto.svelte"
     },
+    "./kiosk-satellite": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/k/kiosk-satellite.svelte"
+    },
+    "./kiosk-satellite-dark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/k/kiosk-satellite-dark.svelte"
+    },
+    "./kiosk-satellite-light": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/k/kiosk-satellite-light.svelte"
+    },
     "./kiroshi": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/k/kiroshi.svelte"
@@ -12133,6 +12185,18 @@
     "./klipper-light": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/k/klipper-light.svelte"
+    },
+    "./klique": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/k/klique.svelte"
+    },
+    "./klique-dark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/k/klique-dark.svelte"
+    },
+    "./klique-light": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/k/klique-light.svelte"
     },
     "./ko-fi": {
       "types": "./types/gfwqskkx.d.ts",
@@ -13837,6 +13901,18 @@
     "./magicmirror2-light": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/magicmirror2-light.svelte"
+    },
+    "./maglane": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/maglane.svelte"
+    },
+    "./maglane-dark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/maglane-dark.svelte"
+    },
+    "./maglane-light": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/maglane-light.svelte"
     },
     "./mail-archiver": {
       "types": "./types/gfwqskkx.d.ts",
@@ -15677,6 +15753,18 @@
     "./modrinth-light": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/modrinth-light.svelte"
+    },
+    "./molcajete": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/molcajete.svelte"
+    },
+    "./molcajete-dark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/molcajete-dark.svelte"
+    },
+    "./molcajete-light": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/molcajete-light.svelte"
     },
     "./monero": {
       "types": "./types/gfwqskkx.d.ts",
@@ -17817,6 +17905,18 @@
     "./odysee-light": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/o/odysee-light.svelte"
+    },
+    "./oh-my-cpa": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/o/oh-my-cpa.svelte"
+    },
+    "./oh-my-cpa-dark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/o/oh-my-cpa-dark.svelte"
+    },
+    "./oh-my-cpa-light": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/o/oh-my-cpa-light.svelte"
     },
     "./oikos": {
       "types": "./types/gfwqskkx.d.ts",
@@ -27046,6 +27146,18 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/trilium-notes-light.svelte"
     },
+    "./trivy": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/trivy.svelte"
+    },
+    "./trivy-dark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/trivy-dark.svelte"
+    },
+    "./trivy-light": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/trivy-light.svelte"
+    },
     "./trmnl": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/trmnl.svelte"
@@ -29589,6 +29701,18 @@
     "./yarr-light": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/y/yarr-light.svelte"
+    },
+    "./yata": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/y/yata.svelte"
+    },
+    "./yata-dark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/y/yata-dark.svelte"
+    },
+    "./yata-light": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/y/yata-light.svelte"
     },
     "./yeetfile": {
       "types": "./types/gfwqskkx.d.ts",
