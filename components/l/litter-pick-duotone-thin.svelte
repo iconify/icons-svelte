@@ -5,23 +5,12 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="hntgybcog"><path class="h5q2t-n9y"/><path class="tns1-ur3v"/><path class="nqbub38-r"/><path class="bcqk9b5zt"/><path class="bm-drdp9q"/></g>`;
+const content = `<g class="hntgybcog"><path class="k9wsozbjv"/><path class="ka-rxzb9o"/><path class="g5jrsybhk"/><path class="mboms7b8z"/><path class="rwivcnwaw"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="iconmind:litter-pick-duotone-thin" {...props}></Icon>
 <style>
-:global(.bcqk9b5zt) {
-  d: path("m13 13 3 3");
-}
-
-:global(.bm-drdp9q) {
-  d: path("M8 19h6v3H8Z");
-}
-
-:global(.h5q2t-n9y) {
-  fill: currentColor;
-  d: path("M8 19h6v3H8Z");
-  opacity: var(--svg-opacity--0-2, 0.2);
-  stroke: none;
+:global(.g5jrsybhk) {
+  d: path("m15 12 -3 3");
 }
 
 :global(.hntgybcog) {
@@ -32,12 +21,23 @@ const content = `<g class="hntgybcog"><path class="h5q2t-n9y"/><path class="tns1
   stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
 }
 
-:global(.nqbub38-r) {
-  d: path("m13 13 -3 3");
+:global(.k9wsozbjv) {
+  fill: currentColor;
+  d: path("M10 17.5h6v3h-6Z");
+  opacity: var(--svg-opacity--0-2, 0.2);
+  stroke: none;
 }
 
-:global(.tns1-ur3v) {
-  d: path("m4 4 9 9");
+:global(.ka-rxzb9o) {
+  d: path("m6 3 9 9");
+}
+
+:global(.mboms7b8z) {
+  d: path("m15 12 3 3");
+}
+
+:global(.rwivcnwaw) {
+  d: path("M10 17.5h6v3h-6Z");
 }
 
 </style>

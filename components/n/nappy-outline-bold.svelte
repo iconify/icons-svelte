@@ -5,12 +5,20 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="s0phu2bbs"><path class="yx2y4tasg"/><path class="y62iljmfo"/><path class="l9z5uubso"/></g>`;
+const content = `<g class="s0phu2bbs"><path class="j-rfgxbdg"/><path class="a5wemabtu"/><path class="g18ctfakn"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="iconmind:nappy-outline-bold" {...props}></Icon>
 <style>
-:global(.l9z5uubso) {
-  d: path("M15 8V5h4v3");
+:global(.a5wemabtu) {
+  d: path("M5 11.5v-3h4v3");
+}
+
+:global(.g18ctfakn) {
+  d: path("M15 11.5v-3h4v3");
+}
+
+:global(.j-rfgxbdg) {
+  d: path("M5 11.5h14l-7 7Z");
 }
 
 :global(.s0phu2bbs) {
@@ -19,14 +27,6 @@ const content = `<g class="s0phu2bbs"><path class="yx2y4tasg"/><path class="y62i
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2-5px, 2.5px);
-}
-
-:global(.y62iljmfo) {
-  d: path("M5 8V5h4v3");
-}
-
-:global(.yx2y4tasg) {
-  d: path("M5 8h14l-7 7Z");
 }
 
 </style>

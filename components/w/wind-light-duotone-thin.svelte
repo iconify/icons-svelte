@@ -5,12 +5,14 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="hntgybcog"><path class="l0chbpn3h"/><path class="trrhg5btj"/><path class="byz9m5b8d"/><path class="nx6-lsb9m"/></g>`;
+const content = `<g class="hntgybcog"><path class="yf6dn71im"/><path class="blems6bjq"/><path class="sa97qab2r"/><path class="ioxm8ocul"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="iconmind:wind-light-duotone-thin" {...props}></Icon>
 <style>
-:global(.byz9m5b8d) {
-  d: path("M3 8h16");
+:global(.blems6bjq) {
+  stroke-width: var(--svg-stroke-width--4-5px, 4.5px);
+  d: path("M7 19h14");
+  opacity: var(--svg-opacity--0-2, 0.2);
 }
 
 :global(.hntgybcog) {
@@ -21,19 +23,17 @@ const content = `<g class="hntgybcog"><path class="l0chbpn3h"/><path class="trrh
   stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
 }
 
-:global(.l0chbpn3h) {
-  stroke-width: var(--svg-stroke-width--4-5px, 4.5px);
-  d: path("M3 8h16");
-  opacity: var(--svg-opacity--0-2, 0.2);
+:global(.ioxm8ocul) {
+  d: path("M7 19h14");
 }
 
-:global(.nx6-lsb9m) {
-  d: path("M5 15h16");
+:global(.sa97qab2r) {
+  d: path("M3 9h11a3 3 0 1 0 -3 -3");
 }
 
-:global(.trrhg5btj) {
+:global(.yf6dn71im) {
   stroke-width: var(--svg-stroke-width--4-5px, 4.5px);
-  d: path("M5 15h16");
+  d: path("M3 9h11a3 3 0 1 0 -3 -3");
   opacity: var(--svg-opacity--0-2, 0.2);
 }
 

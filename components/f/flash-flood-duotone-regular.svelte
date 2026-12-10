@@ -5,24 +5,22 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="vkszfebpv"/><path class="mwgdeer7v"/><path class="h0ad5ebtk"/><path class="zmjbj80iu"/><path class="xr4pgs06d"/><path class="kry_r4p8f"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="gr9iiccfn"/><path class="rl44-kxmw"/><path class="ns_u09jxg"/><path class="cqw1yd37m"/><path class="hsdocabsb"/><path class="p759u9b6l"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="iconmind:flash-flood-duotone-regular" {...props}></Icon>
 <style>
-:global(.h0ad5ebtk) {
+:global(.cqw1yd37m) {
+  d: path("M13.5 2 11 4.5h2.5L11 7");
+}
+
+:global(.gr9iiccfn) {
   stroke-width: var(--svg-stroke-width--5px, 5px);
-  d: path("m3 20 2.5 -2.5L8 20l2.5 -2.5L13 20l2.5 -2.5L18 20l2.5 -2.5");
+  d: path("M13.5 2 11 4.5h2.5L11 7");
   opacity: var(--svg-opacity--0-2, 0.2);
 }
 
-:global(.kry_r4p8f) {
-  d: path("m3 20 2.5 -2.5L8 20l2.5 -2.5L13 20l2.5 -2.5L18 20l2.5 -2.5");
-}
-
-:global(.mwgdeer7v) {
-  stroke-width: var(--svg-stroke-width--5px, 5px);
-  d: path("m3 15 2.5 -2.5L8 15l2.5 -2.5L13 15l2.5 -2.5L18 15l2.5 -2.5");
-  opacity: var(--svg-opacity--0-2, 0.2);
+:global(.hsdocabsb) {
+  d: path("m3 13 2.5 -2.5L8 13l2.5 -2.5L13 13l2.5 -2.5L18 13l2.5 -2.5");
 }
 
 :global(.nrj6p8qat) {
@@ -33,18 +31,20 @@ const content = `<g class="nrj6p8qat"><path class="vkszfebpv"/><path class="mwgd
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-:global(.vkszfebpv) {
+:global(.ns_u09jxg) {
   stroke-width: var(--svg-stroke-width--5px, 5px);
-  d: path("M13.5 4 11 6.5h2.5L11 9");
+  d: path("m3 18 2.5 -2.5L8 18l2.5 -2.5L13 18l2.5 -2.5L18 18l2.5 -2.5");
   opacity: var(--svg-opacity--0-2, 0.2);
 }
 
-:global(.xr4pgs06d) {
-  d: path("m3 15 2.5 -2.5L8 15l2.5 -2.5L13 15l2.5 -2.5L18 15l2.5 -2.5");
+:global(.p759u9b6l) {
+  d: path("m3 18 2.5 -2.5L8 18l2.5 -2.5L13 18l2.5 -2.5L18 18l2.5 -2.5");
 }
 
-:global(.zmjbj80iu) {
-  d: path("M13.5 4 11 6.5h2.5L11 9");
+:global(.rl44-kxmw) {
+  stroke-width: var(--svg-stroke-width--5px, 5px);
+  d: path("m3 13 2.5 -2.5L8 13l2.5 -2.5L13 13l2.5 -2.5L18 13l2.5 -2.5");
+  opacity: var(--svg-opacity--0-2, 0.2);
 }
 
 </style>

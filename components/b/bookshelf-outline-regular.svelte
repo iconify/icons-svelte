@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="nzpsuduik"/><path class="ae-e09b3w"/><path class="lfxwg8kjz"/><path class="nz_ew84gn"/><path class="blzbt67pp"/><path class="ih6mqvbrd"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="j0h368bpl"/><path class="ae-e09b3w"/><path class="gpxnhxg6y"/><path class="l_agrx4vc"/><path class="giq5qlbej"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="iconmind:bookshelf-outline-regular" {...props}></Icon>
 <style>
@@ -13,16 +13,20 @@ const content = `<g class="nrj6p8qat"><path class="nzpsuduik"/><path class="ae-e
   d: path("M3 12h18");
 }
 
-:global(.blzbt67pp) {
-  d: path("M14 14v5");
+:global(.giq5qlbej) {
+  d: path("M15 14v7");
 }
 
-:global(.ih6mqvbrd) {
-  d: path("M17 14v5");
+:global(.gpxnhxg6y) {
+  d: path("M7 5v7");
 }
 
-:global(.lfxwg8kjz) {
-  d: path("M7 5v5");
+:global(.j0h368bpl) {
+  d: path("M3 3v18h18V3");
+}
+
+:global(.l_agrx4vc) {
+  d: path("M10 5v7");
 }
 
 :global(.nrj6p8qat) {
@@ -31,14 +35,6 @@ const content = `<g class="nrj6p8qat"><path class="nzpsuduik"/><path class="ae-e
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-}
-
-:global(.nz_ew84gn) {
-  d: path("M10 5v5");
-}
-
-:global(.nzpsuduik) {
-  d: path("M3 5a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2H5a2 2 0 0 1 -2 -2Z");
 }
 
 </style>

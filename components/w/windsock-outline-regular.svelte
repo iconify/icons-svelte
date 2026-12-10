@@ -5,12 +5,20 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="uw5kuce7r"/><path class="h66tg3bvx"/><path class="oe-98mb0w"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="jrmqdhyqk"/><path class="fsymu9q7s"/><path class="gk2sjf0kf"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="iconmind:windsock-outline-regular" {...props}></Icon>
 <style>
-:global(.h66tg3bvx) {
-  d: path("M6 6h6l6 6 -6 6H6Z");
+:global(.fsymu9q7s) {
+  d: path("M8.5 6h6l6 6 -6 6h-6Z");
+}
+
+:global(.gk2sjf0kf) {
+  d: path("M14.5 6v12");
+}
+
+:global(.jrmqdhyqk) {
+  d: path("M5.5 3v18");
 }
 
 :global(.nrj6p8qat) {
@@ -19,14 +27,6 @@ const content = `<g class="nrj6p8qat"><path class="uw5kuce7r"/><path class="h66t
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-}
-
-:global(.oe-98mb0w) {
-  d: path("M12 6v12");
-}
-
-:global(.uw5kuce7r) {
-  d: path("M3 3v18");
 }
 
 </style>

@@ -5,14 +5,10 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="uzqto6b0t"/><path class="qmiganh_y"/><path class="gkuwt-n7o"/><path class="hqvb0ld9c"/><path class="bos0j4biy"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="uzqto6b0t"/><path class="qmiganh_y"/><path class="gkuwt-n7o"/><path class="hqvb0ld9c"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="iconmind:smoke-alert-outline-regular" {...props}></Icon>
 <style>
-:global(.bos0j4biy) {
-  d: path("M3 21h18");
-}
-
 :global(.gkuwt-n7o) {
   d: path("M9 21a3 3 0 0 1 0 -6");
 }

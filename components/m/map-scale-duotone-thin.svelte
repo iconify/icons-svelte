@@ -5,32 +5,38 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="hntgybcog"><path class="yf_brbf0s"/><path class="srrwlob2l"/><path class="vnzngacab"/><path class="cpiyi4b5g"/><path class="fkewqabpv"/><path class="d8abqfbpc"/><path class="h_c4fk0bb"/><path class="l3hfq7bhw"/><path class="gjmq94baq"/><path class="lfyekl_xx"/></g>`;
+const content = `<g class="hntgybcog"><path class="fx63l30wc"/><path class="k_6oqcb3n"/><path class="d2wf4fbyq"/><path class="a9p-whs5k"/><path class="m4gihbb5n"/><path class="ae-e09b3w"/><path class="s9426ibpt"/><path class="g7c6_g9qq"/><path class="h1h08f6go"/><path class="zb-4rhbsf"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="iconmind:map-scale-duotone-thin" {...props}></Icon>
 <style>
-:global(.cpiyi4b5g) {
+:global(.a9p-whs5k) {
   stroke-width: var(--svg-stroke-width--4-5px, 4.5px);
-  d: path("M15 11v4");
+  d: path("M15 12v3");
   opacity: var(--svg-opacity--0-2, 0.2);
 }
 
-:global(.d8abqfbpc) {
-  d: path("M3 11h18");
+:global(.ae-e09b3w) {
+  d: path("M3 12h18");
 }
 
-:global(.fkewqabpv) {
+:global(.d2wf4fbyq) {
   stroke-width: var(--svg-stroke-width--4-5px, 4.5px);
-  d: path("M21 11v6");
+  d: path("M9 12v3");
   opacity: var(--svg-opacity--0-2, 0.2);
 }
 
-:global(.gjmq94baq) {
-  d: path("M15 11v4");
+:global(.fx63l30wc) {
+  stroke-width: var(--svg-stroke-width--4-5px, 4.5px);
+  d: path("M3 12h18");
+  opacity: var(--svg-opacity--0-2, 0.2);
 }
 
-:global(.h_c4fk0bb) {
-  d: path("M3 11v6");
+:global(.g7c6_g9qq) {
+  d: path("M9 12v3");
+}
+
+:global(.h1h08f6go) {
+  d: path("M15 12v3");
 }
 
 :global(.hntgybcog) {
@@ -41,30 +47,24 @@ const content = `<g class="hntgybcog"><path class="yf_brbf0s"/><path class="srrw
   stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
 }
 
-:global(.l3hfq7bhw) {
-  d: path("M9 11v4");
-}
-
-:global(.lfyekl_xx) {
-  d: path("M21 11v6");
-}
-
-:global(.srrwlob2l) {
+:global(.k_6oqcb3n) {
   stroke-width: var(--svg-stroke-width--4-5px, 4.5px);
-  d: path("M3 11v6");
+  d: path("M3 7v10");
   opacity: var(--svg-opacity--0-2, 0.2);
 }
 
-:global(.vnzngacab) {
+:global(.m4gihbb5n) {
   stroke-width: var(--svg-stroke-width--4-5px, 4.5px);
-  d: path("M9 11v4");
+  d: path("M21 7v10");
   opacity: var(--svg-opacity--0-2, 0.2);
 }
 
-:global(.yf_brbf0s) {
-  stroke-width: var(--svg-stroke-width--4-5px, 4.5px);
-  d: path("M3 11h18");
-  opacity: var(--svg-opacity--0-2, 0.2);
+:global(.s9426ibpt) {
+  d: path("M3 7v10");
+}
+
+:global(.zb-4rhbsf) {
+  d: path("M21 7v10");
 }
 
 </style>

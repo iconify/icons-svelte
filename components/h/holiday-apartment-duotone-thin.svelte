@@ -5,18 +5,10 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="hntgybcog"><path class="mzsthfbrb"/><path class="y7cs2bcxe"/><path class="nzpsuduik"/><path class="ae-e09b3w"/><path class="j8_8pdbyc"/><path class="h7j2x7b-d"/></g>`;
+const content = `<g class="hntgybcog"><path class="vae188bne"/><path class="xe9zogbhf"/><path class="i3gcam9kv"/><path class="z8g2jgblp"/><path class="i2d6zlxfp"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="iconmind:holiday-apartment-duotone-thin" {...props}></Icon>
 <style>
-:global(.ae-e09b3w) {
-  d: path("M3 12h18");
-}
-
-:global(.h7j2x7b-d) {
-  d: path("M14 15h5v4h-5Z");
-}
-
 :global(.hntgybcog) {
   fill: none;
   stroke: currentColor;
@@ -25,26 +17,30 @@ const content = `<g class="hntgybcog"><path class="mzsthfbrb"/><path class="y7cs
   stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
 }
 
-:global(.j8_8pdbyc) {
-  d: path("M12 3v9");
+:global(.i2d6zlxfp) {
+  d: path("M12.5 15H16v3h-3.5Z");
 }
 
-:global(.mzsthfbrb) {
+:global(.i3gcam9kv) {
+  d: path("M5 5a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2H7a2 2 0 0 1 -2 -2Z");
+}
+
+:global(.vae188bne) {
   fill: currentColor;
-  d: path("M3 5a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2H5a2 2 0 0 1 -2 -2Z");
+  d: path("M5 5a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2H7a2 2 0 0 1 -2 -2Z");
   opacity: var(--svg-opacity--0-2, 0.2);
   stroke: none;
 }
 
-:global(.nzpsuduik) {
-  d: path("M3 5a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2H5a2 2 0 0 1 -2 -2Z");
-}
-
-:global(.y7cs2bcxe) {
+:global(.xe9zogbhf) {
   fill: currentColor;
-  d: path("M14 15h5v4h-5Z");
+  d: path("M12.5 15H16v3h-3.5Z");
   opacity: var(--svg-opacity--0-2, 0.2);
   stroke: none;
+}
+
+:global(.z8g2jgblp) {
+  d: path("M5 12h14");
 }
 
 </style>

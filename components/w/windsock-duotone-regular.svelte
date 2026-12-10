@@ -5,19 +5,27 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="mjb9t-b_f"/><path class="uw5kuce7r"/><path class="h66tg3bvx"/><path class="oe-98mb0w"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="hko1ug_8l"/><path class="jrmqdhyqk"/><path class="fsymu9q7s"/><path class="gk2sjf0kf"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="iconmind:windsock-duotone-regular" {...props}></Icon>
 <style>
-:global(.h66tg3bvx) {
-  d: path("M6 6h6l6 6 -6 6H6Z");
+:global(.fsymu9q7s) {
+  d: path("M8.5 6h6l6 6 -6 6h-6Z");
 }
 
-:global(.mjb9t-b_f) {
+:global(.gk2sjf0kf) {
+  d: path("M14.5 6v12");
+}
+
+:global(.hko1ug_8l) {
   fill: currentColor;
-  d: path("M6 6h6l6 6 -6 6H6Z");
+  d: path("M8.5 6h6l6 6 -6 6h-6Z");
   opacity: var(--svg-opacity--0-2, 0.2);
   stroke: none;
+}
+
+:global(.jrmqdhyqk) {
+  d: path("M5.5 3v18");
 }
 
 :global(.nrj6p8qat) {
@@ -26,14 +34,6 @@ const content = `<g class="nrj6p8qat"><path class="mjb9t-b_f"/><path class="uw5k
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-}
-
-:global(.oe-98mb0w) {
-  d: path("M12 6v12");
-}
-
-:global(.uw5kuce7r) {
-  d: path("M3 3v18");
 }
 
 </style>

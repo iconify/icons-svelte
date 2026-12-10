@@ -5,16 +5,12 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="s0phu2bbs"><path class="uweslxo3x"/><path class="cfd43lbgp"/><path class="p0hi_9aen"/></g>`;
+const content = `<g class="s0phu2bbs"><path class="nm1j_m59p"/><path class="wcux9_bhq"/><path class="ueb1r-kly"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="iconmind:wind-warning-outline-bold" {...props}></Icon>
 <style>
-:global(.cfd43lbgp) {
-  d: path("M7 13h10");
-}
-
-:global(.p0hi_9aen) {
-  d: path("M5 17h14");
+:global(.nm1j_m59p) {
+  d: path("m12 2 9.5 16.5h-19Z");
 }
 
 :global(.s0phu2bbs) {
@@ -25,8 +21,12 @@ const content = `<g class="s0phu2bbs"><path class="uweslxo3x"/><path class="cfd4
   stroke-width: var(--svg-stroke-width--2-5px, 2.5px);
 }
 
-:global(.uweslxo3x) {
-  d: path("M12 3.5 21.5 20h-19Z");
+:global(.ueb1r-kly) {
+  d: path("M5 15.5h14");
+}
+
+:global(.wcux9_bhq) {
+  d: path("M7 11.5h10");
 }
 
 </style>

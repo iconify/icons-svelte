@@ -5,10 +5,14 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="hntgybcog"><path class="px5-9pj7g"/><path class="khzxabbpm"/><path class="nwsr3kbjq"/><path class="orx4wjbhb"/></g>`;
+const content = `<g class="hntgybcog"><path class="d_rx4pb0x"/><path class="ohpem_bsj"/><path class="m28zkyqfc"/><path class="m3frinioa"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="iconmind:gloves-outline-thin" {...props}></Icon>
 <style>
+:global(.d_rx4pb0x) {
+  d: path("M6 18V7a3 3 0 0 1 6 0v11Z");
+}
+
 :global(.hntgybcog) {
   fill: none;
   stroke: currentColor;
@@ -17,20 +21,16 @@ const content = `<g class="hntgybcog"><path class="px5-9pj7g"/><path class="khzx
   stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
 }
 
-:global(.khzxabbpm) {
-  d: path("M15 21v-8a2.5 2.5 0 0 1 5 0v8Z");
+:global(.m28zkyqfc) {
+  d: path("M6 14h6");
 }
 
-:global(.nwsr3kbjq) {
-  d: path("M6 17h6");
+:global(.m3frinioa) {
+  d: path("M15 15h5");
 }
 
-:global(.orx4wjbhb) {
-  d: path("M15 18h5");
-}
-
-:global(.px5-9pj7g) {
-  d: path("M6 21V10a3 3 0 0 1 6 0v11Z");
+:global(.ohpem_bsj) {
+  d: path("M15 18v-8a2.5 2.5 0 0 1 5 0v8Z");
 }
 
 </style>

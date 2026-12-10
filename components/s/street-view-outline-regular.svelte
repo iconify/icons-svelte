@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="vyks9vbfn"/><path class="mpjdm200q"/><path class="tkeq0bpvv"/><path class="xrw775b-m"/><path class="nzcu_ibws"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="vyks9vbfn"/><path class="mpjdm200q"/><path class="tkeq0bpvv"/><path class="xedmbxbzm"/><path class="uepfj3b0o"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="iconmind:street-view-outline-regular" {...props}></Icon>
 <style>
@@ -21,20 +21,20 @@ const content = `<g class="nrj6p8qat"><path class="vyks9vbfn"/><path class="mpjd
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-:global(.nzcu_ibws) {
-  d: path("M7.5 18a4.5 4.5 0 0 1 9 0");
-}
-
 :global(.tkeq0bpvv) {
   d: path("M18 4v16");
+}
+
+:global(.uepfj3b0o) {
+  d: path("M8.5 17.5a3.5 3.5 0 0 1 7 0");
 }
 
 :global(.vyks9vbfn) {
   d: path("M2 6a2 2 0 0 1 2 -2h16a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2H4a2 2 0 0 1 -2 -2Z");
 }
 
-:global(.xrw775b-m) {
-  d: path("M10 9.5a2 2 0 1 0 4 0 2 2 0 1 0 -4 0");
+:global(.xedmbxbzm) {
+  d: path("M10 10a2 2 0 1 0 4 0 2 2 0 1 0 -4 0");
 }
 
 </style>

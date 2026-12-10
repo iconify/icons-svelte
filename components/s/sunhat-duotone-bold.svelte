@@ -5,28 +5,16 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="s0phu2bbs"><path class="ycftzzhuq"/><path class="hootrpbsy"/><path class="keeez031w"/><path class="l8dn9jbyp"/><path class="y006j0y9x"/><path class="olqfcgidt"/></g>`;
+const content = `<g class="s0phu2bbs"><path class="z3-nz-hgp"/><path class="ujq-sabfc"/><path class="g597t8mkr"/><path class="h_z6hlt9w"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="iconmind:sunhat-duotone-bold" {...props}></Icon>
 <style>
-:global(.hootrpbsy) {
-  stroke-width: var(--svg-stroke-width--5-5px, 5.5px);
-  d: path("M6 15a6 6 0 0 1 12 0");
-  opacity: var(--svg-opacity--0-2, 0.2);
+:global(.g597t8mkr) {
+  d: path("M7 16v-5a5 5 0 0 1 10 0v5");
 }
 
-:global(.keeez031w) {
-  stroke-width: var(--svg-stroke-width--5-5px, 5.5px);
-  d: path("M6 19h12");
-  opacity: var(--svg-opacity--0-2, 0.2);
-}
-
-:global(.l8dn9jbyp) {
-  d: path("M2 15h20");
-}
-
-:global(.olqfcgidt) {
-  d: path("M6 19h12");
+:global(.h_z6hlt9w) {
+  d: path("M2 15c3 3 17 3 20 0");
 }
 
 :global(.s0phu2bbs) {
@@ -37,13 +25,15 @@ const content = `<g class="s0phu2bbs"><path class="ycftzzhuq"/><path class="hoot
   stroke-width: var(--svg-stroke-width--2-5px, 2.5px);
 }
 
-:global(.y006j0y9x) {
-  d: path("M6 15a6 6 0 0 1 12 0");
+:global(.ujq-sabfc) {
+  stroke-width: var(--svg-stroke-width--5-5px, 5.5px);
+  d: path("M2 15c3 3 17 3 20 0");
+  opacity: var(--svg-opacity--0-2, 0.2);
 }
 
-:global(.ycftzzhuq) {
+:global(.z3-nz-hgp) {
   stroke-width: var(--svg-stroke-width--5-5px, 5.5px);
-  d: path("M2 15h20");
+  d: path("M7 16v-5a5 5 0 0 1 10 0v5");
   opacity: var(--svg-opacity--0-2, 0.2);
 }
 

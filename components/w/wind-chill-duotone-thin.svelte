@@ -5,24 +5,10 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="hntgybcog"><path class="qe5nt38fb"/><path class="h8x8ptj-p"/><path class="ll4cdbb5a"/><path class="filuri95n"/><path class="p9fnnqwai"/><path class="g7rxpleju"/></g>`;
+const content = `<g class="hntgybcog"><path class="wgbyv9z-j"/><path class="m-cxx244e"/><path class="nro21obgm"/><path class="iem1pyb4w"/><path class="v_33wotju"/><path class="me6k632rv"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="iconmind:wind-chill-duotone-thin" {...props}></Icon>
 <style>
-:global(.filuri95n) {
-  d: path("M8 4v8m-4 0 8 -8");
-}
-
-:global(.g7rxpleju) {
-  d: path("M4 20h14");
-}
-
-:global(.h8x8ptj-p) {
-  stroke-width: var(--svg-stroke-width--4-5px, 4.5px);
-  d: path("M4 16h11a3 3 0 1 1 -3 3");
-  opacity: var(--svg-opacity--0-2, 0.2);
-}
-
 :global(.hntgybcog) {
   fill: none;
   stroke: currentColor;
@@ -31,19 +17,33 @@ const content = `<g class="hntgybcog"><path class="qe5nt38fb"/><path class="h8x8
   stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
 }
 
-:global(.ll4cdbb5a) {
+:global(.iem1pyb4w) {
+  d: path("M16 2v8m-4 0 8 -8");
+}
+
+:global(.m-cxx244e) {
   stroke-width: var(--svg-stroke-width--4-5px, 4.5px);
-  d: path("M4 20h14");
+  d: path("M3 14h12a3 3 0 1 1 -3 3");
   opacity: var(--svg-opacity--0-2, 0.2);
 }
 
-:global(.p9fnnqwai) {
-  d: path("M4 16h11a3 3 0 1 1 -3 3");
+:global(.me6k632rv) {
+  d: path("M4 20h10");
 }
 
-:global(.qe5nt38fb) {
+:global(.nro21obgm) {
   stroke-width: var(--svg-stroke-width--4-5px, 4.5px);
-  d: path("M8 4v8m-4 0 8 -8");
+  d: path("M4 20h10");
+  opacity: var(--svg-opacity--0-2, 0.2);
+}
+
+:global(.v_33wotju) {
+  d: path("M3 14h12a3 3 0 1 1 -3 3");
+}
+
+:global(.wgbyv9z-j) {
+  stroke-width: var(--svg-stroke-width--4-5px, 4.5px);
+  d: path("M16 2v8m-4 0 8 -8");
   opacity: var(--svg-opacity--0-2, 0.2);
 }
 

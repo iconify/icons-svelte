@@ -5,51 +5,37 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="s0phu2bbs"><path class="g55pkgb9q"/><path class="bzmzml3bu"/><path class="riogcmb0z"/><path class="db4nonbww"/><path class="ud-xiac5d"/><path class="d8abqfbpc"/><path class="h_c4fk0bb"/><path class="l3hfq7bhw"/><path class="gjmq94baq"/><path class="lfyekl_xx"/></g>`;
+const content = `<g class="s0phu2bbs"><path class="v79iaqbup"/><path class="f69ieebxq"/><path class="yckoxcbzu"/><path class="oyxwnbbqv"/><path class="qq15w8b8k"/><path class="ae-e09b3w"/><path class="s9426ibpt"/><path class="g7c6_g9qq"/><path class="h1h08f6go"/><path class="zb-4rhbsf"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="iconmind:map-scale-duotone-bold" {...props}></Icon>
 <style>
-:global(.bzmzml3bu) {
+:global(.ae-e09b3w) {
+  d: path("M3 12h18");
+}
+
+:global(.f69ieebxq) {
   stroke-width: var(--svg-stroke-width--5-5px, 5.5px);
-  d: path("M3 11v6");
+  d: path("M3 7v10");
   opacity: var(--svg-opacity--0-2, 0.2);
 }
 
-:global(.d8abqfbpc) {
-  d: path("M3 11h18");
+:global(.g7c6_g9qq) {
+  d: path("M9 12v3");
 }
 
-:global(.db4nonbww) {
+:global(.h1h08f6go) {
+  d: path("M15 12v3");
+}
+
+:global(.oyxwnbbqv) {
   stroke-width: var(--svg-stroke-width--5-5px, 5.5px);
-  d: path("M15 11v4");
+  d: path("M15 12v3");
   opacity: var(--svg-opacity--0-2, 0.2);
 }
 
-:global(.g55pkgb9q) {
+:global(.qq15w8b8k) {
   stroke-width: var(--svg-stroke-width--5-5px, 5.5px);
-  d: path("M3 11h18");
-  opacity: var(--svg-opacity--0-2, 0.2);
-}
-
-:global(.gjmq94baq) {
-  d: path("M15 11v4");
-}
-
-:global(.h_c4fk0bb) {
-  d: path("M3 11v6");
-}
-
-:global(.l3hfq7bhw) {
-  d: path("M9 11v4");
-}
-
-:global(.lfyekl_xx) {
-  d: path("M21 11v6");
-}
-
-:global(.riogcmb0z) {
-  stroke-width: var(--svg-stroke-width--5-5px, 5.5px);
-  d: path("M9 11v4");
+  d: path("M21 7v10");
   opacity: var(--svg-opacity--0-2, 0.2);
 }
 
@@ -61,10 +47,24 @@ const content = `<g class="s0phu2bbs"><path class="g55pkgb9q"/><path class="bzmz
   stroke-width: var(--svg-stroke-width--2-5px, 2.5px);
 }
 
-:global(.ud-xiac5d) {
+:global(.s9426ibpt) {
+  d: path("M3 7v10");
+}
+
+:global(.v79iaqbup) {
   stroke-width: var(--svg-stroke-width--5-5px, 5.5px);
-  d: path("M21 11v6");
+  d: path("M3 12h18");
   opacity: var(--svg-opacity--0-2, 0.2);
+}
+
+:global(.yckoxcbzu) {
+  stroke-width: var(--svg-stroke-width--5-5px, 5.5px);
+  d: path("M9 12v3");
+  opacity: var(--svg-opacity--0-2, 0.2);
+}
+
+:global(.zb-4rhbsf) {
+  d: path("M21 7v10");
 }
 
 </style>

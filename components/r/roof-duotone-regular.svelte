@@ -5,16 +5,16 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="w21v8jiey"/><path class="kc2e0qvxl"/><path class="cfd43lbgp"/><path class="utcr20lug"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="tvaotkb1h"/><path class="lomzz5abh"/><path class="l01wrb87q"/><path class="xtpdjx99u"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="iconmind:roof-duotone-regular" {...props}></Icon>
 <style>
-:global(.cfd43lbgp) {
-  d: path("M7 13h10");
+:global(.l01wrb87q) {
+  d: path("M7 10.5h10");
 }
 
-:global(.kc2e0qvxl) {
-  d: path("M2 18 12 8l10 10Z");
+:global(.lomzz5abh) {
+  d: path("m2 15.5 10 -10 10 10Z");
 }
 
 :global(.nrj6p8qat) {
@@ -25,15 +25,15 @@ const content = `<g class="nrj6p8qat"><path class="w21v8jiey"/><path class="kc2e
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-:global(.utcr20lug) {
-  d: path("M12 13v5");
-}
-
-:global(.w21v8jiey) {
+:global(.tvaotkb1h) {
   fill: currentColor;
-  d: path("M2 18 12 8l10 10Z");
+  d: path("m2 15.5 10 -10 10 10Z");
   opacity: var(--svg-opacity--0-2, 0.2);
   stroke: none;
+}
+
+:global(.xtpdjx99u) {
+  d: path("M12 10.5v5");
 }
 
 </style>

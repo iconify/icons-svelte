@@ -5,20 +5,24 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="s0phu2bbs"><path class="njyk7_bbr"/><path class="kst16lb8k"/><path class="yjd2gm3-w"/><path class="mfoopsbgc"/></g>`;
+const content = `<g class="s0phu2bbs"><path class="as-9e0bit"/><path class="jnpf6fbqg"/><path class="nfoii3b3c"/><path class="gwnb14bji"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="iconmind:bathtub-outline-bold" {...props}></Icon>
 <style>
-:global(.kst16lb8k) {
-  d: path("M6 18.5V21");
+:global(.as-9e0bit) {
+  d: path("M3 8.5h18v4a4 4 0 0 1 -4 4H7a4 4 0 0 1 -4 -4Z");
 }
 
-:global(.mfoopsbgc) {
-  d: path("M3 11V7");
+:global(.gwnb14bji) {
+  d: path("M3 8.5v-4");
 }
 
-:global(.njyk7_bbr) {
-  d: path("M3 11h18v4a4 4 0 0 1 -4 4H7a4 4 0 0 1 -4 -4Z");
+:global(.jnpf6fbqg) {
+  d: path("M6 16v2.5");
+}
+
+:global(.nfoii3b3c) {
+  d: path("M18 16v2.5");
 }
 
 :global(.s0phu2bbs) {
@@ -27,10 +31,6 @@ const content = `<g class="s0phu2bbs"><path class="njyk7_bbr"/><path class="kst1
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2-5px, 2.5px);
-}
-
-:global(.yjd2gm3-w) {
-  d: path("M18 18.5V21");
 }
 
 </style>
