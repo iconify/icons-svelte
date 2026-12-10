@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/cbi",
   "type": "module",
-  "version": "1.0.60",
+  "version": "1.0.61",
   "homepage": "https://icon-sets.iconify.design/cbi/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "CC-BY-NC-SA-4.0",
@@ -329,6 +329,10 @@
     "./appletv-sim": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/a/appletv-sim.svelte"
+    },
+    "./aqara": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/a/aqara.svelte"
     },
     "./aqara-a100": {
       "types": "./types/gfwqskkx.d.ts",
@@ -1826,6 +1830,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/d/dreame.svelte"
     },
+    "./dreame-logo": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/dreame-logo.svelte"
+    },
     "./driveway": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/d/driveway.svelte"
@@ -2890,9 +2898,21 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/i/icloud.svelte"
     },
+    "./ikea": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/i/ikea.svelte"
+    },
     "./ikea-5-spot": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/i/ikea-5-spot.svelte"
+    },
+    "./ikea-bilresa-dual-button": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/i/ikea-bilresa-dual-button.svelte"
+    },
+    "./ikea-bilresa-scroll-wheel": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/i/ikea-bilresa-scroll-wheel.svelte"
     },
     "./ikea-blind-closed": {
       "types": "./types/gfwqskkx.d.ts",
@@ -2934,6 +2954,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/i/ikea-fornuftig.svelte"
     },
+    "./ikea-grillplats": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/i/ikea-grillplats.svelte"
+    },
     "./ikea-gunnarp-panel": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/i/ikea-gunnarp-panel.svelte"
@@ -2965,6 +2989,14 @@
     "./ikea-jakobsbyn": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/i/ikea-jakobsbyn.svelte"
+    },
+    "./ikea-kajplats-e14-clear": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/i/ikea-kajplats-e14-clear.svelte"
+    },
+    "./ikea-kajplats-gu10": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/i/ikea-kajplats-gu10.svelte"
     },
     "./ikea-kallax1": {
       "types": "./types/gfwqskkx.d.ts",
@@ -2998,9 +3030,17 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/i/ikea-musik-vertical.svelte"
     },
+    "./ikea-myggbett": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/i/ikea-myggbett.svelte"
+    },
     "./ikea-paparlamp": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/i/ikea-paparlamp.svelte"
+    },
+    "./ikea-parasoll": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/i/ikea-parasoll.svelte"
     },
     "./ikea-pilskott": {
       "types": "./types/gfwqskkx.d.ts",
@@ -5086,6 +5126,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/raspberry-pi.svelte"
     },
+    "./raychem": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/raychem.svelte"
+    },
     "./rbb1": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/rbb1.svelte"
@@ -5926,6 +5970,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/sonoff-0p1.svelte"
     },
+    "./sonoff-logo": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/sonoff-logo.svelte"
+    },
     "./sonos": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/sonos.svelte"
@@ -6313,6 +6361,10 @@
     "./tap-dial": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/tap-dial.svelte"
+    },
+    "./tapo-logo": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/tapo-logo.svelte"
     },
     "./target": {
       "types": "./types/gfwqskkx.d.ts",
