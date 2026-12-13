@@ -1,11 +1,11 @@
 <script>
 import Icon from '@iconify/css-svelte';
-import '../../css/o/o3bji0brm.css';
+import '../../css/o/o1e-bgb5k.css';
 
 /** @type {{width?: string; height?: string;}} */
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="o3bji0brm"/>`;
+const content = `<path class="o1e-bgb5k"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="simple-icons:apache" {...props}></Icon>
