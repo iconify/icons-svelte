@@ -1,0 +1,17 @@
+<script>
+import Icon from '@iconify/css-svelte';
+import '../../css/d/dt0cm9dhy.css';
+import '../../css/k/kbmt9ybyj.css';
+import '../../css/c/csdh7p18a.css';
+import '../../css/x/xh6-lya6b.css';
+import '../../css/q/qscmn_b2z.css';
+import '../../css/w/wzzm2ubfn.css';
+import '../../css/d/d8dznzbyw.css';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="dt0cm9dhy"><path class="kbmt9ybyj"/><path class="csdh7p18a"/><path class="xh6-lya6b"/><path class="qscmn_b2z"/><path class="wzzm2ubfn"/><path class="d8dznzbyw"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="iconaut:openai" {...props}></Icon>
