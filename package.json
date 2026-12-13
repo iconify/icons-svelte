@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/thesvg",
   "type": "module",
-  "version": "1.0.23",
+  "version": "1.0.24",
   "homepage": "https://icon-sets.iconify.design/thesvg/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "MIT",
@@ -3533,6 +3533,10 @@
     "./docker": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/d/docker.svelte"
+    },
+    "./docker-new": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/docker-new.svelte"
     },
     "./docsdotrs": {
       "types": "./types/gfwqskkx.d.ts",
