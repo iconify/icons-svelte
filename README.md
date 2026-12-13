@@ -1,6 +1,5 @@
 # @iconify-svelte/meteor-icons
 
-⚠️ This is an alternative repository. Main repository has moved to [GitLab](https://gitlab.com/iconify-icons/svelte/-/tree/meteor-icons).
 **Meteor Icons**
 
 Author: [zkreations](https://github.com/zkreations/icons)
