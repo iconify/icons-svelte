@@ -1,10 +1,10 @@
 {
   "name": "@iconify-svelte/cbi",
   "type": "module",
-  "version": "1.0.61",
+  "version": "1.0.62",
   "homepage": "https://icon-sets.iconify.design/cbi/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
-  "license": "CC-BY-NC-SA-4.0",
+  "license": "MIT",
   "exports": {
     "./02tv": {
       "types": "./types/gfwqskkx.d.ts",
@@ -1934,6 +1934,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/e/echo-dot-gen-4-clock.svelte"
     },
+    "./echo-dot-max": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/e/echo-dot-max.svelte"
+    },
     "./echo-flex": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/e/echo-flex.svelte"
@@ -1954,6 +1958,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/e/echo-show-10.svelte"
     },
+    "./echo-show-11": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/e/echo-show-11.svelte"
+    },
     "./echo-show-15": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/e/echo-show-15.svelte"
@@ -1970,6 +1978,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/e/echo-show-8-gen-2.svelte"
     },
+    "./echo-show-8-gen-4": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/e/echo-show-8-gen-4.svelte"
+    },
     "./echo-show-8-group": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/e/echo-show-8-group.svelte"
@@ -1981,6 +1993,10 @@
     "./echo-studio-2nd": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/e/echo-studio-2nd.svelte"
+    },
+    "./echo-studio-gen-3": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/e/echo-studio-gen-3.svelte"
     },
     "./econt": {
       "types": "./types/gfwqskkx.d.ts",
@@ -2905,6 +2921,26 @@
     "./ikea-5-spot": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/i/ikea-5-spot.svelte"
+    },
+    "./ikea-alpstuga-air-quality": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/i/ikea-alpstuga-air-quality.svelte"
+    },
+    "./ikea-alpstuga-co2": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/i/ikea-alpstuga-co2.svelte"
+    },
+    "./ikea-alpstuga-humidity": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/i/ikea-alpstuga-humidity.svelte"
+    },
+    "./ikea-alpstuga-pm25": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/i/ikea-alpstuga-pm25.svelte"
+    },
+    "./ikea-alpstuga-temperature": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/i/ikea-alpstuga-temperature.svelte"
     },
     "./ikea-bilresa-dual-button": {
       "types": "./types/gfwqskkx.d.ts",
