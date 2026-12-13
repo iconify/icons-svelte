@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":32,"height":32};
-const content = `<g class="ft5dv1b6b"><g class="z6cgjeu-u"><path fill="url(#SVGHN0Ppbkr)" class="n1wonwbmf"/><path fill="url(#SVGCRx8QdSa)" class="nzcy74b6g"/><path fill="url(#SVGAue8Qc5U)" class="vbmw2qb3m"/><path fill="url(#SVGC9reIeQM)" class="ieq5mhbns"/><path fill="url(#SVGdalRFbBc)" class="u5ys6kbge"/></g><path stroke="url(#SVG7zfGEems)" class="gt10veb6i"/><path fill="url(#SVG2vJ0lezZ)" class="p513vwbpa"/><rect class="ujgh83b7j"/><defs><linearGradient id="SVGHN0Ppbkr" x1="60" x2="56" y1="52.5" y2="52.5" gradientTransform="matrix(.5 0 0 .5 -3 -2)" gradientUnits="userSpaceOnUse"><stop offset="0" class="jkq1btb-j"/><stop offset="1" class="cacgzbcsq"/></linearGradient><linearGradient id="SVGCRx8QdSa" x1="60" x2="56" y1="41" y2="41" gradientTransform="matrix(.5 0 0 .5 -3 -2)" gradientUnits="userSpaceOnUse"><stop offset="0" class="u2udrybdu"/><stop offset="1" class="c_8dpkbph"/></linearGradient><linearGradient id="SVGAue8Qc5U" x1="60" x2="56" y1="28.5" y2="28.5" gradientTransform="matrix(.5 0 0 .5 -3 -2)" gradientUnits="userSpaceOnUse"><stop offset="0" class="fysz_t9nj"/><stop offset="1" class="iqnkk5ibg"/></linearGradient><linearGradient id="SVGC9reIeQM" x1="60" x2="56" y1="17" y2="17" gradientTransform="matrix(.5 0 0 .5 -3 -2)" gradientUnits="userSpaceOnUse"><stop offset="0" class="hcgy82wgb"/><stop offset=".728" class="vit4ppblh"/></linearGradient><linearGradient id="SVGdalRFbBc" x1="48" x2="41.37" y1="48" y2="51.04" gradientTransform="matrix(.5 0 0 .5 -3 -2)" gradientUnits="userSpaceOnUse"><stop offset="0" class="vfnrs7--n"/><stop offset="1" class="y1k4yzy2d"/></linearGradient><linearGradient id="SVG7zfGEems" x1="36" x2="36" y1="48" y2="64" gradientTransform="matrix(.5 0 0 .5 -3 -2)" gradientUnits="userSpaceOnUse"><stop offset="0" class="tgpiixb9l"/><stop offset="1" class="p_qts-b_r"/></linearGradient><linearGradient id="SVG2vJ0lezZ" x1="14" x2="58" y1="3.5" y2="65" gradientTransform="matrix(.5 0 0 .5 -3 -2)" gradientUnits="userSpaceOnUse"><stop offset="0" class="fer5l6ykp"/><stop offset="1" class="uaqhvo7ei"/></linearGradient></defs></g>`;
+const content = `<defs><linearGradient id="SVGFhSk7cWL" x1="27" x2="25" gradientUnits="userSpaceOnUse"><stop class="jkq1btb-j"/><stop offset="1" class="cacgzbcsq"/></linearGradient><linearGradient id="SVGWUmsEeCx" href="#SVGFhSk7cWL"><stop class="u2udrybdu"/><stop offset="1" class="c_8dpkbph"/></linearGradient><linearGradient id="SVGx4X5Zcps" href="#SVGFhSk7cWL"><stop class="fysz_t9nj"/><stop offset="1" class="iqnkk5ibg"/></linearGradient><linearGradient id="SVGcXUjZdAL" href="#SVGFhSk7cWL"><stop class="hcgy82wgb"/><stop offset=".73" class="vit4ppblh"/></linearGradient><linearGradient id="SVGD4kAFcao" x1="21" x2="18" y1="22" y2="24" href="#SVGFhSk7cWL"><stop class="vfnrs7--n"/><stop offset="1" class="y1k4yzy2d"/></linearGradient><linearGradient id="SVG0GMw9cqf" x2="27" y1="22" y2="30" href="#SVGFhSk7cWL"><stop class="tgpiixb9l"/><stop offset="1" class="p_qts-b_r"/></linearGradient><linearGradient id="SVG2NmwCbUx" x1="4" x2="26" y2="30" href="#SVGFhSk7cWL"><stop class="fer5l6ykp"/><stop offset="1" class="uaqhvo7ei"/></linearGradient></defs><g fill="url(#SVGcXUjZdAL)"><path id="SVGEL8nodPG" class="ieq5mhbns"/></g><use y="6" fill="url(#SVGx4X5Zcps)" href="#SVGEL8nodPG"/><use y="12" fill="url(#SVGWUmsEeCx)" href="#SVGEL8nodPG"/><use y="18" fill="url(#SVGFhSk7cWL)" href="#SVGEL8nodPG"/><path fill="url(#SVGD4kAFcao)" class="f0b5ugb_g"/><path stroke="url(#SVG0GMw9cqf)" class="g8blxtbqk"/><path fill="url(#SVG2NmwCbUx)" class="myz5webmr"/><rect class="ujgh83b7j"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="vscode-icons:file-type-polyglot" {...props}></Icon>
 <style>
@@ -17,20 +17,21 @@ const content = `<g class="ft5dv1b6b"><g class="z6cgjeu-u"><path fill="url(#SVGH
   stop-color: var(--svg-color--0050ac, #0050ac);
 }
 
-:global(.fer5l6ykp) {
-  stop-color: var(--svg-color--a35cff, #a35cff);
+:global(.f0b5ugb_g) {
+  d: path("M4 22v6c0 1.1.9 2 2 2h18a2 2 0 0 0 2-2v-6z");
 }
 
-:global(.ft5dv1b6b) {
-  fill: none;
+:global(.fer5l6ykp) {
+  stop-color: var(--svg-color--a35cff, #a35cff);
 }
 
 :global(.fysz_t9nj) {
   stop-color: var(--svg-color--e25a01, #e25a01);
 }
 
-:global(.gt10veb6i) {
-  d: path("M4.5 28v-5.5h21V28c0 .824-.676 1.5-1.5 1.5H6c-.824 0-1.5-.676-1.5-1.5z");
+:global(.g8blxtbqk) {
+  fill: none;
+  d: path("M4.5 28v-5.5h21V28c0 .82-.68 1.5-1.5 1.5H6A1.5 1.5 0 0 1 4.5 28z");
 }
 
 :global(.hcgy82wgb) {
@@ -49,20 +50,12 @@ const content = `<g class="ft5dv1b6b"><g class="z6cgjeu-u"><path fill="url(#SVGH
   stop-color: var(--svg-color--0078d4, #0078d4);
 }
 
-:global(.n1wonwbmf) {
-  d: path("M25 22h2a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-2z");
-}
-
-:global(.nzcy74b6g) {
-  d: path("M25 16h2a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-2z");
+:global(.myz5webmr) {
+  d: path("M26 5v19a2 2 0 0 1-2 2H6a2 2 0 0 0-2 2V5a3 3 0 0 1 3-3h16a3 3 0 0 1 3 3");
 }
 
 :global(.p_qts-b_r) {
   stop-opacity: 0.3;
-}
-
-:global(.p513vwbpa) {
-  d: path("M26 5v19c0 1.1-.9 2-2 2H6c-1.1 0-2 .9-2 2V5c0-1.66 1.34-3 3-3h16c1.66 0 3 1.34 3 3");
 }
 
 :global(.tgpiixb9l) {
@@ -71,10 +64,6 @@ const content = `<g class="ft5dv1b6b"><g class="z6cgjeu-u"><path fill="url(#SVGH
 
 :global(.u2udrybdu) {
   stop-color: var(--svg-color--107c10, #107c10);
-}
-
-:global(.u5ys6kbge) {
-  d: path("M4 22v6c0 1.1.9 2 2 2h18c1.1 0 2-.9 2-2v-6z");
 }
 
 :global(.uaqhvo7ei) {
@@ -90,10 +79,6 @@ const content = `<g class="ft5dv1b6b"><g class="z6cgjeu-u"><path fill="url(#SVGH
   rx: 1px;
 }
 
-:global(.vbmw2qb3m) {
-  d: path("M25 10h2a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-2z");
-}
-
 :global(.vfnrs7--n) {
   stop-color: var(--svg-color--d7d4d4, #d7d4d4);
 }
@@ -104,10 +89,6 @@ const content = `<g class="ft5dv1b6b"><g class="z6cgjeu-u"><path fill="url(#SVGH
 
 :global(.y1k4yzy2d) {
   stop-color: var(--svg-color--eae8e8, #eae8e8);
-}
-
-:global(.z6cgjeu-u) {
-  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
 }
 
 </style>

@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/vscode-icons",
   "type": "module",
-  "version": "1.0.79",
+  "version": "1.0.80",
   "homepage": "https://icon-sets.iconify.design/vscode-icons/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "MIT",
@@ -49,6 +49,10 @@
     "./file-type-ada": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-ada.svelte"
+    },
+    "./file-type-adonisjs": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-adonisjs.svelte"
     },
     "./file-type-advpl": {
       "types": "./types/gfwqskkx.d.ts",
@@ -585,6 +589,10 @@
     "./file-type-claude": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-claude.svelte"
+    },
+    "./file-type-cline": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-cline.svelte"
     },
     "./file-type-clojure": {
       "types": "./types/gfwqskkx.d.ts",
@@ -1289,6 +1297,14 @@
     "./file-type-frontcommerce": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-frontcommerce.svelte"
+    },
+    "./file-type-frontlang": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-frontlang.svelte"
+    },
+    "./file-type-frontlangconfig": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-frontlangconfig.svelte"
     },
     "./file-type-fsharp": {
       "types": "./types/gfwqskkx.d.ts",
@@ -2102,6 +2118,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-light-circleci.svelte"
     },
+    "./file-type-light-cline": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-light-cline.svelte"
+    },
     "./file-type-light-cloudfoundry": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-light-cloudfoundry.svelte"
@@ -2386,6 +2406,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-light-noir.svelte"
     },
+    "./file-type-light-npmpackagejsonlint": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-light-npmpackagejsonlint.svelte"
+    },
     "./file-type-light-nx": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-light-nx.svelte"
@@ -2417,6 +2441,10 @@
     "./file-type-light-pcl": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-light-pcl.svelte"
+    },
+    "./file-type-light-phraseapp": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-light-phraseapp.svelte"
     },
     "./file-type-light-platformatic": {
       "types": "./types/gfwqskkx.d.ts",
@@ -3673,6 +3701,10 @@
     "./file-type-plsql-package-spec": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-plsql-package-spec.svelte"
+    },
+    "./file-type-plumber": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-plumber.svelte"
     },
     "./file-type-pm2": {
       "types": "./types/gfwqskkx.d.ts",
@@ -5206,6 +5238,14 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-zsh.svelte"
     },
+    "./folder-type-adonisjs": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-adonisjs.svelte"
+    },
+    "./folder-type-adonisjs-opened": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-adonisjs-opened.svelte"
+    },
     "./folder-type-alpine": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-type-alpine.svelte"
@@ -5461,6 +5501,14 @@
     "./folder-type-client-opened": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-type-client-opened.svelte"
+    },
+    "./folder-type-cline": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-cline.svelte"
+    },
+    "./folder-type-cline-opened": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-cline-opened.svelte"
     },
     "./folder-type-cloudflare": {
       "types": "./types/gfwqskkx.d.ts",
@@ -6086,6 +6134,14 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-type-light-alpine-opened.svelte"
     },
+    "./folder-type-light-cline": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-light-cline.svelte"
+    },
+    "./folder-type-light-cline-opened": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-light-cline-opened.svelte"
+    },
     "./folder-type-light-cursor": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-type-light-cursor.svelte"
@@ -6206,6 +6262,14 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-type-light-ocx-opened.svelte"
     },
+    "./folder-type-light-opencode": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-light-opencode.svelte"
+    },
+    "./folder-type-light-opencode-opened": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-light-opencode-opened.svelte"
+    },
     "./folder-type-light-redux": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-type-light-redux.svelte"
@@ -6237,6 +6301,22 @@
     "./folder-type-light-tanstack-opened": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-type-light-tanstack-opened.svelte"
+    },
+    "./folder-type-light-viteplus": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-light-viteplus.svelte"
+    },
+    "./folder-type-light-viteplus-opened": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-light-viteplus-opened.svelte"
+    },
+    "./folder-type-light-vitest": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-light-vitest.svelte"
+    },
+    "./folder-type-light-vitest-opened": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-light-vitest-opened.svelte"
     },
     "./folder-type-light-zed": {
       "types": "./types/gfwqskkx.d.ts",
@@ -6525,6 +6605,14 @@
     "./folder-type-ohpm-opened": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-type-ohpm-opened.svelte"
+    },
+    "./folder-type-opencode": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-opencode.svelte"
+    },
+    "./folder-type-opencode-opened": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-opencode-opened.svelte"
     },
     "./folder-type-package": {
       "types": "./types/gfwqskkx.d.ts",
@@ -6966,6 +7054,14 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-type-view-opened.svelte"
     },
+    "./folder-type-viteplus": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-viteplus.svelte"
+    },
+    "./folder-type-viteplus-opened": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-viteplus-opened.svelte"
+    },
     "./folder-type-vitepress": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-type-vitepress.svelte"
@@ -6973,6 +7069,14 @@
     "./folder-type-vitepress-opened": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-type-vitepress-opened.svelte"
+    },
+    "./folder-type-vitest": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-vitest.svelte"
+    },
+    "./folder-type-vitest-opened": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-vitest-opened.svelte"
     },
     "./folder-type-void": {
       "types": "./types/gfwqskkx.d.ts",
