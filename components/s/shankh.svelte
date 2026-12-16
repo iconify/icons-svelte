@@ -1,13 +1,13 @@
 <script>
 import Icon from '@iconify/css-svelte';
-import '../../css/d/d2kvgvbvc.css';
-import '../../css/z/zig6tvcnc.css';
-import '../../css/f/fxvau7b5w.css';
+import '../../css/o/odl6l4jby.css';
+import '../../css/u/usqemoblp.css';
+import '../../css/s/spl7-x-pm.css';
 
 /** @type {{width?: string; height?: string;}} */
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="d2kvgvbvc"><path class="zig6tvcnc"/><path class="fxvau7b5w"/></g>`;
+const content = `<path class="odl6l4jby wm-k"/><path class="usqemoblp wm-a"/><path class="spl7-x-pm wm-a"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="withicons-bauhaus:shankh" {...props}></Icon>
