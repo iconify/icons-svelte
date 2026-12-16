@@ -1,0 +1,16 @@
+<script>
+import Icon from '@iconify/css-svelte';
+import '../../css/d/dkv48acbf.css';
+import '../../css/o/okqm3caos.css';
+import '../../css/b/bjs4clbia.css';
+import '../../css/e/e_i2s8b7k.css';
+import '../../css/f/fkvcb4ekb.css';
+import '../../css/w/wnveq1bjc.css';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="dkv48acbf"><path class="okqm3caos"/><path class="bjs4clbia wm-shine"/><path class="e_i2s8b7k wm-k"/><path class="fkvcb4ekb wm-a"/><path class="wm-deco wnveq1bjc"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="withicons-kawaii:folder-input" {...props}></Icon>

@@ -2,18 +2,18 @@
 import Icon from '@iconify/css-svelte';
 import '../../css/d/dkv48acbf.css';
 import '../../css/m/mglokh3cg.css';
-import '../../css/d/dp41-fbtn.css';
-import '../../css/d/d4joj8bef.css';
-import '../../css/p/pfunrccay.css';
-import '../../css/k/kfb2hf1uo.css';
-import '../../css/c/c1oayhb9w.css';
-import '../../css/b/bc38exb8j.css';
-import '../../css/v/v63czxbae.css';
+import '../../css/o/ozp5qpblt.css';
+import '../../css/m/myqlafnuw.css';
+import '../../css/a/ai8bkcbdw.css';
+import '../../css/f/fhafkrbpx.css';
+import '../../css/s/s3ns-rb6s.css';
+import '../../css/y/yux7m3jkz.css';
+import '../../css/p/pqfh-4b3k.css';
 
 /** @type {{width?: string; height?: string;}} */
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="dkv48acbf"><path class="mglokh3cg"/><path class="dp41-fbtn"/><path class="d4joj8bef wm-shine"/><path class="pfunrccay wm-k"/><path class="kfb2hf1uo wm-a"/><path class="c1oayhb9w"/><path class="bc38exb8j"/><path class="v63czxbae wm-shine"/></g>`;
+const content = `<g class="dkv48acbf"><path class="mglokh3cg"/><path class="ozp5qpblt"/><path class="myqlafnuw wm-shine"/><path class="ai8bkcbdw wm-k"/><path class="fhafkrbpx wm-a"/><path class="s3ns-rb6s"/><path class="yux7m3jkz"/><path class="pqfh-4b3k wm-shine"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="withicons-kawaii:water-balloon" {...props}></Icon>

@@ -1,15 +1,16 @@
 <script>
 import Icon from '@iconify/css-svelte';
 import '../../css/d/dkv48acbf.css';
-import '../../css/v/vki7dtbal.css';
-import '../../css/h/hjx5qrdsr.css';
-import '../../css/w/wabd8kb8q.css';
-import '../../css/w/w49ngccqq.css';
+import '../../css/x/xnbmjr31m.css';
+import '../../css/u/u167hdbuz.css';
+import '../../css/f/fc8iuvbyz.css';
+import '../../css/p/puvjwgodk.css';
+import '../../css/r/rh9qoibkn.css';
 
 /** @type {{width?: string; height?: string;}} */
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="dkv48acbf"><path class="vki7dtbal"/><path class="hjx5qrdsr wm-k"/><path class="wabd8kb8q wm-a"/><path class="w49ngccqq wm-deco"/></g>`;
+const content = `<g class="dkv48acbf"><path class="xnbmjr31m"/><path class="u167hdbuz"/><path class="fc8iuvbyz wm-k"/><path class="puvjwgodk wm-a"/><path class="rh9qoibkn wm-deco"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="withicons-kawaii:citrus" {...props}></Icon>

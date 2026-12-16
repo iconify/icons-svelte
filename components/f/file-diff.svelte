@@ -2,15 +2,15 @@
 import Icon from '@iconify/css-svelte';
 import '../../css/d/dkv48acbf.css';
 import '../../css/d/d3_kq194u.css';
-import '../../css/x/xd0veabmf.css';
-import '../../css/n/n3jvmegul.css';
-import '../../css/l/lthu3me8e.css';
-import '../../css/a/a0o9nky4v.css';
+import '../../css/j/j0pz0qboe.css';
+import '../../css/r/rbm41o1un.css';
+import '../../css/j/j-g8oxbbs.css';
+import '../../css/e/e78k15v9f.css';
 
 /** @type {{width?: string; height?: string;}} */
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="dkv48acbf"><path class="d3_kq194u"/><path class="wm-shine xd0veabmf"/><path class="n3jvmegul wm-k"/><path class="lthu3me8e wm-a"/><path class="a0o9nky4v wm-deco"/></g>`;
+const content = `<g class="dkv48acbf"><path class="d3_kq194u"/><path class="j0pz0qboe wm-shine"/><path class="rbm41o1un wm-k"/><path class="j-g8oxbbs wm-a"/><path class="e78k15v9f wm-deco"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="withicons-kawaii:file-diff" {...props}></Icon>
