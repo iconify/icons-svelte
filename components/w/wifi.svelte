@@ -1,11 +1,11 @@
 <script>
 import Icon from '@iconify/css-svelte';
-import '../../css/x/x3dwk-zwv.css';
+import '../../css/s/s37iqejet.css';
 
 /** @type {{width?: string; height?: string;}} */
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="x3dwk-zwv"/>`;
+const content = `<path class="s37iqejet"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="meteor-icons:wifi" {...props}></Icon>

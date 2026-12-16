@@ -1,11 +1,11 @@
 <script>
 import Icon from '@iconify/css-svelte';
-import '../../css/b/bg7z6eq8h.css';
+import '../../css/g/g09jbjdnw.css';
 
 /** @type {{width?: string; height?: string;}} */
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="bg7z6eq8h"/>`;
+const content = `<path class="g09jbjdnw"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="meteor-icons:deviantart" {...props}></Icon>

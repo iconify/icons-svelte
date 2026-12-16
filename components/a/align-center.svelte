@@ -1,11 +1,11 @@
 <script>
 import Icon from '@iconify/css-svelte';
-import '../../css/t/tpnw-rbon.css';
+import '../../css/w/wvj20uwab.css';
 
 /** @type {{width?: string; height?: string;}} */
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="tpnw-rbon"/>`;
+const content = `<path class="wvj20uwab"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="meteor-icons:align-center" {...props}></Icon>

@@ -2,12 +2,12 @@
 import Icon from '@iconify/css-svelte';
 import '../../css/n/nrj6p8qat.css';
 import '../../css/o/o_onwfy1m.css';
-import '../../css/y/y7_uj3b9e.css';
+import '../../css/z/z9qwu54ky.css';
 
 /** @type {{width?: string; height?: string;}} */
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><circle class="o_onwfy1m"/><path class="y7_uj3b9e"/></g>`;
+const content = `<g class="nrj6p8qat"><circle class="o_onwfy1m"/><path class="z9qwu54ky"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="meteor-icons:user-plus" {...props}></Icon>
