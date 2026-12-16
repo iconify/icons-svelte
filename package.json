@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/devicon-plain",
   "type": "module",
-  "version": "1.0.44",
+  "version": "1.0.45",
   "homepage": "https://icon-sets.iconify.design/devicon-plain/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "MIT",
@@ -2218,6 +2218,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/o/objectivec.svelte"
     },
+    "./obsidian": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/o/obsidian.svelte"
+    },
     "./ocaml": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/o/ocaml.svelte"
@@ -2273,6 +2277,14 @@
     "./opengl": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/o/opengl.svelte"
+    },
+    "./openshift": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/o/openshift.svelte"
+    },
+    "./openshift-wordmark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/o/openshift-wordmark.svelte"
     },
     "./openstack-wordmark": {
       "types": "./types/gfwqskkx.d.ts",
