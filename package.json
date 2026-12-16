@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/gcp",
   "type": "module",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "homepage": "https://icon-sets.iconify.design/gcp/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "Apache-2.0",
@@ -30,6 +30,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/a/ai-hub.svelte"
     },
+    "./ai-hypercomputer": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/a/ai-hypercomputer.svelte"
+    },
     "./ai-platform": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/a/ai-platform.svelte"
@@ -37,6 +41,10 @@
     "./ai-platform-unified": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/a/ai-platform-unified.svelte"
+    },
+    "./alloydb": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/a/alloydb.svelte"
     },
     "./analytics-hub": {
       "types": "./types/gfwqskkx.d.ts",
@@ -490,6 +498,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/d/dialogflow-insights.svelte"
     },
+    "./distributed-cloud": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/distributed-cloud.svelte"
+    },
     "./document-ai": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/d/document-ai.svelte"
@@ -562,6 +574,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/h/home.svelte"
     },
+    "./hyperdisk": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/h/hyperdisk.svelte"
+    },
     "./identity-and-access-management": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/i/identity-and-access-management.svelte"
@@ -605,6 +621,10 @@
     "./managed-service-for-microsoft-active-directory": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/managed-service-for-microsoft-active-directory.svelte"
+    },
+    "./mandiant": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/mandiant.svelte"
     },
     "./media-translation-api": {
       "types": "./types/gfwqskkx.d.ts",
@@ -770,6 +790,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/security-key-enforcement.svelte"
     },
+    "./security-operations": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/security-operations.svelte"
+    },
     "./service-discovery": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/service-discovery.svelte"
@@ -801,6 +825,10 @@
     "./text-to-speech": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/text-to-speech.svelte"
+    },
+    "./threat-intelligence": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/threat-intelligence.svelte"
     },
     "./tools-for-powershell": {
       "types": "./types/gfwqskkx.d.ts",
