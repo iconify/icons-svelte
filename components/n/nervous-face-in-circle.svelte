@@ -1,11 +1,11 @@
 <script>
 import Icon from '@iconify/css-svelte';
-import '../../css/f/fcn09ub7j.css';
+import '../../css/e/eeyw70bnt.css';
 
 /** @type {{width?: string; height?: string;}} */
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":15,"height":15};
-const content = `<path class="fcn09ub7j"/>`;
+const content = `<path class="eeyw70bnt"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="pinhead:nervous-face-in-circle" {...props}></Icon>
