@@ -1,0 +1,17 @@
+<script>
+import Icon from '@iconify/css-svelte';
+import '../../css/t/t_2lkqbxb.css';
+import '../../css/c/coynxabas.css';
+import '../../css/j/jooboubak.css';
+import '../../css/f/fx40-wbtn.css';
+import '../../css/w/wcoslrj5d.css';
+import '../../css/m/mlxoisbzp.css';
+import '../../css/s/sjgcrcdjv.css';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="t_2lkqbxb"><path class="coynxabas wm-shadow"/><path class="jooboubak"/><path class="fx40-wbtn"/><path class="wcoslrj5d"/><path class="mlxoisbzp wm-shine"/><path class="sjgcrcdjv wm-deco"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="withicons-sticker:badge-minus" {...props}></Icon>
