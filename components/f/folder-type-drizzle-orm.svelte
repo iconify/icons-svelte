@@ -5,12 +5,12 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":32,"height":32};
-const content = `<path class="g2eodupny"/><path class="qe2sipwwq"/>`;
+const content = `<path class="gcwyzdklx"/><path class="qe2sipwwq"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="vscode-icons:folder-type-drizzle-orm" {...props}></Icon>
 <style>
-:global(.g2eodupny) {
-  fill: var(--svg-color--89ad33, #89ad33);
+:global(.gcwyzdklx) {
+  fill: var(--svg-color--647c2c, #647c2c);
   d: path("M27.5 5.5h-9.3l-2.1 4.2H4.4v16.8h25.2v-21Zm0 4.2h-8.2l1.1-2.1h7.1Z");
 }
 
