@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/lucide",
   "type": "module",
-  "version": "1.0.99",
+  "version": "1.0.100",
   "homepage": "https://icon-sets.iconify.design/lucide/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "ISC",
@@ -1930,6 +1930,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/circle-dollar-sign.svelte"
     },
+    "./circle-dollar-sign-off": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circle-dollar-sign-off.svelte"
+    },
     "./circle-dot": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/circle-dot.svelte"
@@ -2146,6 +2150,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/circle-small.svelte"
     },
+    "./circle-small-off": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circle-small-off.svelte"
+    },
     "./circle-speed-lines": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/circle-speed-lines.svelte"
@@ -2169,6 +2177,10 @@
     "./circle-x": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/circle-x.svelte"
+    },
+    "./circles-small": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circles-small.svelte"
     },
     "./circuit-board": {
       "types": "./types/gfwqskkx.d.ts",
@@ -2325,6 +2337,10 @@
     "./clock-plus": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/clock-plus.svelte"
+    },
+    "./clock-x": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/clock-x.svelte"
     },
     "./closed-caption": {
       "types": "./types/gfwqskkx.d.ts",
@@ -2925,6 +2941,10 @@
     "./drumstick": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/d/drumstick.svelte"
+    },
+    "./duck": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/duck.svelte"
     },
     "./dumbbell": {
       "types": "./types/gfwqskkx.d.ts",
@@ -3554,6 +3574,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-bookmark.svelte"
     },
+    "./folder-box": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-box.svelte"
+    },
     "./folder-check": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-check.svelte"
@@ -4057,6 +4081,10 @@
     "./hammer": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/h/hammer.svelte"
+    },
+    "./hammer-ball-peen": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/h/hammer-ball-peen.svelte"
     },
     "./hand": {
       "types": "./types/gfwqskkx.d.ts",
@@ -4637,6 +4665,10 @@
     "./leafy-green": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/l/leafy-green.svelte"
+    },
+    "./leather": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/l/leather.svelte"
     },
     "./lectern": {
       "types": "./types/gfwqskkx.d.ts",
@@ -6938,6 +6970,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/shield.svelte"
     },
+    "./shield-arrow-right-enter": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/shield-arrow-right-enter.svelte"
+    },
     "./shield-ban": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/shield-ban.svelte"
@@ -8086,6 +8122,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/table-columns-split.svelte"
     },
+    "./table-dictionary": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/table-dictionary.svelte"
+    },
     "./table-of-contents": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/table-of-contents.svelte"
@@ -8490,6 +8530,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/trophy.svelte"
     },
+    "./trowel": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/trowel.svelte"
+    },
     "./truck": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/truck.svelte"
@@ -8642,6 +8686,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/u/user-plus.svelte"
     },
+    "./user-question-mark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/u/user-question-mark.svelte"
+    },
     "./user-round": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/u/user-round.svelte"
@@ -8685,6 +8733,10 @@
     "./user-round-plus": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/u/user-round-plus.svelte"
+    },
+    "./user-round-question-mark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/u/user-round-question-mark.svelte"
     },
     "./user-round-search": {
       "types": "./types/gfwqskkx.d.ts",
@@ -8877,6 +8929,10 @@
     "./wand-sparkles": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/w/wand-sparkles.svelte"
+    },
+    "./wardrobe": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/w/wardrobe.svelte"
     },
     "./warehouse": {
       "types": "./types/gfwqskkx.d.ts",
