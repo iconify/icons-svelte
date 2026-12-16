@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/k8s",
   "type": "module",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "homepage": "https://icon-sets.iconify.design/k8s/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "Apache-2.0",
@@ -14,6 +14,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/cloud-controller-manager.svelte"
     },
+    "./cluster-autoscaler": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/cluster-autoscaler.svelte"
+    },
     "./clusterrole": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/clusterrole.svelte"
@@ -25,6 +29,10 @@
     "./configmap": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/configmap.svelte"
+    },
+    "./control-plane-node": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/control-plane-node.svelte"
     },
     "./controller-manager": {
       "types": "./types/gfwqskkx.d.ts",
@@ -149,6 +157,10 @@
     "./user": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/u/user.svelte"
+    },
+    "./vertical-pod-autoscaler": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/v/vertical-pod-autoscaler.svelte"
     },
     "./volume": {
       "types": "./types/gfwqskkx.d.ts",
