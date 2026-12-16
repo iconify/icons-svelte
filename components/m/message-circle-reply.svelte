@@ -1,0 +1,19 @@
+<script>
+import Icon from '@iconify/css-svelte';
+import '../../css/f/ft5dv1b6b.css';
+import '../../css/v/vus79c36x.css';
+import '../../css/g/g4t-y62zs.css';
+import '../../css/u/u63keib5q.css';
+import '../../css/e/enp0k9_9l.css';
+import '../../css/l/lsj0i3ytr.css';
+import '../../css/w/wyhstr60e.css';
+import '../../css/m/m9gmrk2eq.css';
+import '../../css/d/d3l27qb2w.css';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="ft5dv1b6b"><path class="vus79c36x wm-k"/><path class="g4t-y62zs wm-deco"/><path class="u63keib5q wm-k"/><path class="enp0k9_9l wm-k"/><path class="lsj0i3ytr wm-shadow"/><path class="wm-shine wyhstr60e"/><path class="m9gmrk2eq wm-shine"/><path class="d3l27qb2w wm-shine"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="withicons-valentine:message-circle-reply" {...props}></Icon>
