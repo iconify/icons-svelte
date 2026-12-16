@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/kubai-line",
   "type": "module",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "homepage": "https://icon-sets.iconify.design/kubai-line/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "MIT",
@@ -1462,6 +1462,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/comb.svelte"
     },
+    "./combination-lock": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/combination-lock.svelte"
+    },
     "./command": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/command.svelte"
@@ -2830,6 +2834,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/i/italic.svelte"
     },
+    "./item-tracker": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/i/item-tracker.svelte"
+    },
     "./iteration-ccw": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/i/iteration-ccw.svelte"
@@ -3742,6 +3750,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/panorama.svelte"
     },
+    "./paper-shredder": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/paper-shredder.svelte"
+    },
     "./paperclip": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/paperclip.svelte"
@@ -4302,6 +4314,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/scan-face.svelte"
     },
+    "./scan-fingerprint": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/scan-fingerprint.svelte"
+    },
     "./scan-line": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/scan-line.svelte"
@@ -4385,6 +4401,10 @@
     "./section": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/section.svelte"
+    },
+    "./security-key": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/security-key.svelte"
     },
     "./semicircle": {
       "types": "./types/gfwqskkx.d.ts",
@@ -4649,6 +4669,10 @@
     "./slideshow": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/slideshow.svelte"
+    },
+    "./smart-lock": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/smart-lock.svelte"
     },
     "./smart-speaker": {
       "types": "./types/gfwqskkx.d.ts",
