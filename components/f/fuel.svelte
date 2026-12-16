@@ -1,16 +1,17 @@
 <script>
 import Icon from '@iconify/css-svelte';
 import '../../css/s/sv7ay2bxn.css';
-import '../../css/n/n6scesb8l.css';
-import '../../css/q/qw263ib7p.css';
-import '../../css/q/qwd_m61jb.css';
+import '../../css/r/rxy_gubid.css';
+import '../../css/m/mc0c1dbmi.css';
+import '../../css/n/nqxk4q07a.css';
+import '../../css/j/ja-h-cm2o.css';
 import '../../css/m/mvv-vwplq.css';
-import '../../css/j/jkxkvzmrl.css';
+import '../../css/u/u50zuab8n.css';
 
 /** @type {{width?: string; height?: string;}} */
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="sv7ay2bxn"><path class="n6scesb8l wm-shadow"/><path class="qw263ib7p wm-shadow"/><path class="qwd_m61jb"/><path class="mvv-vwplq"/><path class="jkxkvzmrl"/></g>`;
+const content = `<g class="sv7ay2bxn"><path class="rxy_gubid wm-shadow"/><path class="mc0c1dbmi wm-shadow"/><path class="nqxk4q07a"/><path class="ja-h-cm2o"/><path class="mvv-vwplq"/><path class="u50zuab8n"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="withicons-brutal:fuel" {...props}></Icon>
