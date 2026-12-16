@@ -1,11 +1,11 @@
 <script>
 import Icon from '@iconify/css-svelte';
-import '../../css/h/h9nqtjykb.css';
+import '../../css/m/mt8va1b9g.css';
 
 /** @type {{width?: string; height?: string;}} */
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="h9nqtjykb"/>`;
+const content = `<path class="mt8va1b9g"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="hugeicons:panel-right-dashed" {...props}></Icon>

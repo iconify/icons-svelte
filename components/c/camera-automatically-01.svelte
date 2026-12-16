@@ -1,14 +1,13 @@
 <script>
 import Icon from '@iconify/css-svelte';
-import '../../css/y/y9tr6bcfx.css';
-import '../../css/p/p4uj-gy_g.css';
-import '../../css/f/fwl6ucbbe.css';
-import '../../css/y/y4mfbjt5e.css';
+import '../../css/h/hntgybcog.css';
+import '../../css/f/f9o63wkuk.css';
+import '../../css/v/vb53fh55c.css';
 
 /** @type {{width?: string; height?: string;}} */
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="y9tr6bcfx"><path class="p4uj-gy_g"/><path class="fwl6ucbbe"/><path class="y4mfbjt5e"/></g>`;
+const content = `<g class="hntgybcog"><path class="f9o63wkuk"/><path class="vb53fh55c"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="hugeicons:camera-automatically-01" {...props}></Icon>
