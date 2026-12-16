@@ -1,11 +1,11 @@
 <script>
 import Icon from '@iconify/css-svelte';
-import '../../css/o/o1yjti6ts.css';
+import '../../css/f/fmq30xb4y.css';
 
 /** @type {{width?: string; height?: string;}} */
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="o1yjti6ts"/>`;
+const content = `<path class="fmq30xb4y"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="uit:social-media-logo" {...props}></Icon>
