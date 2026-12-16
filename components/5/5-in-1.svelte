@@ -5,10 +5,17 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":48,"height":48};
-const content = `<path class="i9clfwm2k"/><path class="h9varacrd"/><circle class="ucfhvmv0g"/><path class="zulc1bb5k"/><path class="ql_ah2bwg"/>`;
+const content = `<path class="i9clfwm2k"/><path class="h9varacrd"/><circle class="bhhjiccrh"/><path class="zulc1bb5k"/><path class="ql_ah2bwg"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="arcticons:5-in-1" {...props}></Icon>
 <style>
+:global(.bhhjiccrh) {
+  cx: 23.565px;
+  cy: 21.399px;
+  r: 0.75px;
+  fill: currentColor;
+}
+
 :global(.h9varacrd) {
   fill: none;
   stroke: currentColor;
@@ -31,13 +38,6 @@ const content = `<path class="i9clfwm2k"/><path class="h9varacrd"/><circle class
   stroke-linecap: round;
   stroke-linejoin: round;
   d: path("m19.513 20.09l11.956-1.452l1.126 9.272l-11.956 1.452z");
-}
-
-:global(.ucfhvmv0g) {
-  cx: 23.565px;
-  cy: 21.399px;
-  r: 0.8px;
-  fill: currentColor;
 }
 
 :global(.zulc1bb5k) {
