@@ -1,15 +1,15 @@
 <script>
 import Icon from '@iconify/css-svelte';
 import '../../css/d/dt0cm9dhy.css';
-import '../../css/l/luw39ft7l.css';
-import '../../css/x/xh1b6ubxr.css';
-import '../../css/t/ti18yabmh.css';
-import '../../css/t/t0axcbk6e.css';
+import '../../css/q/q4lcxgbpz.css';
+import '../../css/r/ru8ey_ffl.css';
+import '../../css/q/q6tkc0bjx.css';
+import '../../css/s/sv2ge1bov.css';
 
 /** @type {{width?: string; height?: string;}} */
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="dt0cm9dhy"><path class="luw39ft7l"/><path class="wm-a xh1b6ubxr"/><path class="ti18yabmh"/><path class="t0axcbk6e wm-a"/></g>`;
+const content = `<g class="dt0cm9dhy"><path class="q4lcxgbpz"/><path class="ru8ey_ffl wm-a"/><path class="q6tkc0bjx"/><path class="sv2ge1bov wm-a"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="withicons:sleigh-duo" {...props}></Icon>

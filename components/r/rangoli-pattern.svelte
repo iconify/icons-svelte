@@ -1,13 +1,14 @@
 <script>
 import Icon from '@iconify/css-svelte';
 import '../../css/d/dt0cm9dhy.css';
-import '../../css/x/xa2hfrbrx.css';
-import '../../css/w/wbjyenbnm.css';
+import '../../css/s/shu3xdl9q.css';
+import '../../css/e/eecknhb8h.css';
+import '../../css/c/cg9dk0bbx.css';
 
 /** @type {{width?: string; height?: string;}} */
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="dt0cm9dhy"><path class="xa2hfrbrx"/><path class="wbjyenbnm wm-a"/></g>`;
+const content = `<g class="dt0cm9dhy"><circle class="shu3xdl9q"/><path class="eecknhb8h"/><circle class="cg9dk0bbx wm-a"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="withicons:rangoli-pattern" {...props}></Icon>

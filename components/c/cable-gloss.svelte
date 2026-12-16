@@ -1,11 +1,13 @@
 <script>
 import Icon from '@iconify/css-svelte';
-import '../../css/f/f1jkbbbtk.css';
+import '../../css/n/n1lsf0bnc.css';
+import '../../css/d/dnb8kfbdh.css';
+import '../../css/h/hwn2rhb2b.css';
 
 /** @type {{width?: string; height?: string;}} */
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="f1jkbbbtk"/>`;
+const content = `<g class="n1lsf0bnc"><path class="dnb8kfbdh wm-k"/><path class="hwn2rhb2b wm-a"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="withicons:cable-gloss" {...props}></Icon>

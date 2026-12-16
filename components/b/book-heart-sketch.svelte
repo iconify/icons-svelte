@@ -1,0 +1,16 @@
+<script>
+import Icon from '@iconify/css-svelte';
+import '../../css/t/tczw_hbsg.css';
+import '../../css/c/ckwgx03lv.css';
+import '../../css/d/dn2om_bmr.css';
+import '../../css/v/vcccjbbkf.css';
+import '../../css/g/g1nd8zbcw.css';
+import '../../css/g/g7a7subew.css';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="tczw_hbsg"><path class="ckwgx03lv"/><path class="dn2om_bmr wm-k"/><path class="vcccjbbkf wm-a"/><path class="g1nd8zbcw wm-k"/><path class="g7a7subew wm-a"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="withicons:book-heart-sketch" {...props}></Icon>
