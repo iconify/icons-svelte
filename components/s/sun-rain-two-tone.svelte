@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="be26bybkf"/><path class="vxj3-2dlm"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="td12ntd-u"/><path class="be26bybkf"/><path class="vxj3-2dlm"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="keyline-icons:sun-rain-two-tone" {...props}></Icon>
 <style>
@@ -20,6 +20,13 @@ const content = `<g class="nrj6p8qat"><path class="be26bybkf"/><path class="vxj3
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+:global(.td12ntd-u) {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M12 6.5C15.0376 6.5 17.5 8.9628 17.5 12C17.5 12.5523 17.0523 13 16.5 13L7.5 13C6.9477 13 6.5 12.5523 6.5 12C6.5 8.9628 8.9624 6.5 12 6.5Z");
+  stroke: none;
 }
 
 :global(.vxj3-2dlm) {

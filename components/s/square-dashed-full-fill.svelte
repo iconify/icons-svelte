@@ -5,12 +5,14 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="smliiibgb"/><path class="f4sfcklhv"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="smliiibgb"/><path class="gtsg3ccob"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="keyline-icons:square-dashed-full-fill" {...props}></Icon>
 <style>
-:global(.f4sfcklhv) {
-  d: path("M8.5 7H15.5C16.3284 7 17 7.67157 17 8.5V15.5C17 16.3284 16.3284 17 15.5 17H8.5C7.67157 17 7 16.3284 7 15.5V8.5C7 7.67157 7.67157 7 8.5 7Z");
+:global(.gtsg3ccob) {
+  fill: currentColor;
+  d: path("M8.5 6L15.5 6C16.8807 6 18 7.1193 18 8.5L18 15.5C18 16.8807 16.8807 18 15.5 18L8.5 18C7.1193 18 6 16.8807 6 15.5L6 8.5C6 7.1193 7.1193 6 8.5 6Z");
+  stroke: none;
 }
 
 :global(.nrj6p8qat) {

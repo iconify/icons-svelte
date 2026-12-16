@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="gp_8x1bzb"><path class="a-vre4c1x"/><path clip-rule="evenodd" class="zfkxj3qxu"/></g>`;
+const content = `<g class="gp_8x1bzb"><path class="pgi3om03s"/><path class="a-vre4c1x"/><path clip-rule="evenodd" class="zfkxj3qxu"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="keyline-icons:keyboard-lock-sharp-two-tone" {...props}></Icon>
 <style>
@@ -18,6 +18,13 @@ const content = `<g class="gp_8x1bzb"><path class="a-vre4c1x"/><path clip-rule="
   stroke: currentColor;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+:global(.pgi3om03s) {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M15 15H22V20H15V15Z");
+  stroke: none;
 }
 
 :global(.zfkxj3qxu) {

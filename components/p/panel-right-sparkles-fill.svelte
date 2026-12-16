@@ -5,10 +5,16 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="h2avube4v"/><path clip-rule="evenodd" class="p_uip0b4a"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="cfuo3ubuf"/><path class="h2avube4v"/><path clip-rule="evenodd" class="p_uip0b4a"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="keyline-icons:panel-right-sparkles-fill" {...props}></Icon>
 <style>
+:global(.cfuo3ubuf) {
+  fill: currentColor;
+  d: path("M16 4H19C20.657 4 22 5.343 22 7V19C22 20.657 20.657 22 19 22H16Z");
+  stroke: none;
+}
+
 :global(.h2avube4v) {
   d: path("M4 12V19C4 20.657 5.343 22 7 22H19C20.657 22 22 20.657 22 19V7C22 5.343 20.657 4 19 4H12M16 4V22");
 }

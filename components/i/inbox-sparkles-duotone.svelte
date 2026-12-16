@@ -5,10 +5,16 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="xuavuhbkk"/><path class="lxr-c948j"/><path class="fumgbtb-p"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="fs25c622d"/><path class="xuavuhbkk"/><path class="lxr-c948j"/><path class="fumgbtb-p"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="keyline-icons:inbox-sparkles-duotone" {...props}></Icon>
 <style>
+:global(.fs25c622d) {
+  fill: currentColor;
+  d: path("M2 15L8 15L10 18L14 18L16 15L22 15L22 19C22 20.6569 20.6569 22 19 22L5 22C3.3431 22 2 20.6569 2 19Z");
+  stroke: none;
+}
+
 :global(.fumgbtb-p) {
   fill: currentColor;
   fill-opacity: var(--svg-fill-opacity--0-4, 0.4);

@@ -5,10 +5,16 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="gp_8x1bzb"><path class="jdnpnfbih"/><path class="smhxg-b7v"/><path class="fmu2vzbby"/></g>`;
+const content = `<g class="gp_8x1bzb"><path class="dfy02fwsb"/><path class="jdnpnfbih"/><path class="smhxg-b7v"/><path class="fmu2vzbby"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="keyline-icons:video-sparkles-sharp-duotone" {...props}></Icon>
 <style>
+:global(.dfy02fwsb) {
+  fill: currentColor;
+  d: path("M8 6.5C8 7.8807 6.8807 9 5.5 9C4.1193 9 3 7.8807 3 6.5C3 5.1193 4.1193 4 5.5 4C6.8807 4 8 5.1193 8 6.5ZM16 16L22 13L22 22L16 19Z");
+  stroke: none;
+}
+
 :global(.fmu2vzbby) {
   fill: currentColor;
   fill-opacity: var(--svg-fill-opacity--0-4, 0.4);

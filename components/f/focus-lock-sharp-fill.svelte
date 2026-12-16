@@ -1,0 +1,33 @@
+<script>
+import Icon from '@iconify/css-svelte';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="gp_8x1bzb"><path class="r81iret_p"/><path class="bva1_yyba"/><path class="urg1bur5n"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="keyline-icons:focus-lock-sharp-fill" {...props}></Icon>
+<style>
+:global(.bva1_yyba) {
+  fill: currentColor;
+  d: path("M12 10L16 10C16.5523 10 17 10.4477 17 11L17 17C17 17.5523 16.5523 18 16 18L8 18C7.4477 18 7 17.5523 7 17L7 11C7 10.4477 7.4477 10 8 10L12 10Z");
+  stroke: none;
+}
+
+:global(.gp_8x1bzb) {
+  fill: none;
+  stroke: currentColor;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+:global(.r81iret_p) {
+  d: path("M3 9L3 3L9 3M15 3L21 3L21 9M21 15L21 21L15 21M9 21L3 21L3 15");
+}
+
+:global(.urg1bur5n) {
+  d: path("M9.5 11L9.5 9.5C9.5 8.1193 10.6193 7 12 7C13.3807 7 14.5 8.1193 14.5 9.5L14.5 11");
+}
+
+</style>

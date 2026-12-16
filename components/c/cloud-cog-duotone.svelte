@@ -5,12 +5,19 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="s2crr3qqu"/><path class="hztwicecj"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="s2crr3qqu"/><path clip-rule="evenodd" class="jftsv248u"/><path class="hztwicecj"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="keyline-icons:cloud-cog-duotone" {...props}></Icon>
 <style>
 :global(.hztwicecj) {
   d: path("M14.6667 17C14.6667 18.4728 13.4728 19.6667 12 19.6667C10.5272 19.6667 9.3333 18.4728 9.3333 17C9.3333 15.5272 10.5272 14.3333 12 14.3333C13.4728 14.3333 14.6667 15.5272 14.6667 17ZM15.5417 17L16 17M14.5043 19.5043L14.8284 19.8284M12 20.5417L12 21M9.4957 19.5043L9.1716 19.8284M8.4583 17L8 17M9.4957 14.4957L9.1716 14.1716M12 13.4583L12 13M14.5043 14.4957L14.8284 14.1716");
+}
+
+:global(.jftsv248u) {
+  fill: currentColor;
+  fill-rule: evenodd;
+  d: path("M14.6667 17C14.6667 18.4728 13.4728 19.6667 12 19.6667C10.5272 19.6667 9.3333 18.4728 9.3333 17C9.3333 15.5272 10.5272 14.3333 12 14.3333C13.4728 14.3333 14.6667 15.5272 14.6667 17Z");
+  stroke: none;
 }
 
 :global(.nrj6p8qat) {

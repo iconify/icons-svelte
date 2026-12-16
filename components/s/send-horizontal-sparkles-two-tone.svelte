@@ -5,12 +5,19 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="gif58rbjy"/><path class="zr4-guboc"/><path class="nsch9pbtc"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="je-oz5bgr"/><path class="gif58rbjy"/><path class="zr4-guboc"/><path class="nsch9pbtc"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="keyline-icons:send-horizontal-sparkles-two-tone" {...props}></Icon>
 <style>
 :global(.gif58rbjy) {
   d: path("M16 15.1994L22 12L3.4714 2.12C2.7309 1.7251 1.8627 2.363 2.0182 3.1877L3.575 11.4441C3.6443 11.8115 3.6443 12.1885 3.575 12.5559L2.0182 20.8123C1.8627 21.637 2.7309 22.2749 3.4714 21.88L5 21.0649M22 12H3.6799");
+}
+
+:global(.je-oz5bgr) {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M22 12L3.4714 2.12C2.7309 1.7251 1.8627 2.363 2.0182 3.1877L3.575 11.4441C3.6097 11.6278 3.627 11.8139 3.627 12Z");
+  stroke: none;
 }
 
 :global(.nrj6p8qat) {

@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="gp_8x1bzb"><path class="mrwdvvw0o"/><path class="wwm_-isax"/></g>`;
+const content = `<g class="gp_8x1bzb"><path class="i149f9bto"/><path class="mrwdvvw0o"/><path class="wwm_-isax"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="keyline-icons:send-sparkles-sharp-fill" {...props}></Icon>
 <style>
@@ -14,6 +14,12 @@ const content = `<g class="gp_8x1bzb"><path class="mrwdvvw0o"/><path class="wwm_
   stroke: currentColor;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+:global(.i149f9bto) {
+  fill: currentColor;
+  d: path("M22 2L2 7.9174L10.369 13.631Z");
+  stroke: none;
 }
 
 :global(.mrwdvvw0o) {

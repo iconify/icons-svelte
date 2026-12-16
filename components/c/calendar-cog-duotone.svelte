@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="i6_2n17nm"/><path class="f28yfvb1j"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="i6_2n17nm"/><path clip-rule="evenodd" class="s66hf3b3m"/><path class="f28yfvb1j"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="keyline-icons:calendar-cog-duotone" {...props}></Icon>
 <style>
@@ -24,6 +24,13 @@ const content = `<g class="nrj6p8qat"><path class="i6_2n17nm"/><path class="f28y
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+:global(.s66hf3b3m) {
+  fill: currentColor;
+  fill-rule: evenodd;
+  d: path("M19.6667 17C19.6667 18.4728 18.4728 19.6667 17 19.6667C15.5272 19.6667 14.3333 18.4728 14.3333 17C14.3333 15.5272 15.5272 14.3333 17 14.3333C18.4728 14.3333 19.6667 15.5272 19.6667 17Z");
+  stroke: none;
 }
 
 </style>

@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="gp_8x1bzb"><path class="w3_k3tbdd"/><path class="zh_v__b0g"/></g>`;
+const content = `<g class="gp_8x1bzb"><path class="w3_k3tbdd"/><path clip-rule="evenodd" class="t497d604r"/><path class="zh_v__b0g"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="keyline-icons:cloud-play-sharp-duotone" {...props}></Icon>
 <style>
@@ -14,6 +14,13 @@ const content = `<g class="gp_8x1bzb"><path class="w3_k3tbdd"/><path class="zh_v
   stroke: currentColor;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+:global(.t497d604r) {
+  fill: currentColor;
+  fill-rule: evenodd;
+  d: path("M9 13.0025L14.9999 17L9 20.9975Z");
+  stroke: none;
 }
 
 :global(.w3_k3tbdd) {

@@ -5,12 +5,18 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="ykkghxb_u"/><path class="f2gire3nu"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="ykkghxb_u"/><path class="f2gire3nu"/><path class="nnxdjzbbf"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="keyline-icons:mail-forward-duotone" {...props}></Icon>
 <style>
 :global(.f2gire3nu) {
   d: path("M19 13L22 16L19 19M22 16L17 16C15.8954 16 15 16.8954 15 18L15 20");
+}
+
+:global(.nnxdjzbbf) {
+  fill: currentColor;
+  d: path("M19 3C21.2092 3 23 4.7909 23 7C23 7.3995 22.7624 7.761 22.3955 7.9189L13.1611 11.8926C12.4492 12.3149 11.5497 12.3152 10.8379 11.8926L1.6045 7.9189C1.2376 7.761 1 7.3995 1 7C1 4.7909 2.7909 3 5 3L19 3Z");
+  stroke: none;
 }
 
 :global(.nrj6p8qat) {

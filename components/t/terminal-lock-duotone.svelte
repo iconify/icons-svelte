@@ -5,13 +5,14 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="yecjk6bmo"/><path class="mbnsw0b8c"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="vpbn52o1t"/><path class="jj2uermfn"/><path class="r381e850y"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="keyline-icons:terminal-lock-duotone" {...props}></Icon>
 <style>
-:global(.mbnsw0b8c) {
-  stroke-opacity: 0.4;
-  d: path("M18 19L11 19");
+:global(.jj2uermfn) {
+  fill: currentColor;
+  d: path("M16 9L21 9C21.5523 9 22 9.4477 22 10L22 13C22 13.5523 21.5523 14 21 14L16 14C15.4477 14 15 13.5523 15 13L15 10C15 9.4477 15.4477 9 16 9Z");
+  stroke: none;
 }
 
 :global(.nrj6p8qat) {
@@ -22,8 +23,13 @@ const content = `<g class="nrj6p8qat"><path class="yecjk6bmo"/><path class="mbns
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-:global(.yecjk6bmo) {
-  d: path("M2 5L8.5571 10.6204C8.7899 10.8199 8.7899 11.1801 8.5571 11.3796L2 17M16 9L21 9C21.5523 9 22 9.4477 22 10L22 13C22 13.5523 21.5523 14 21 14L16 14C15.4477 14 15 13.5523 15 13L15 10C15 9.4477 15.4477 9 16 9ZM16.5 9L16.5 7C16.5 5.8954 17.3954 5 18.5 5C19.6046 5 20.5 5.8954 20.5 7L20.5 9");
+:global(.r381e850y) {
+  d: path("M16 9L21 9C21.5523 9 22 9.4477 22 10L22 13C22 13.5523 21.5523 14 21 14L16 14C15.4477 14 15 13.5523 15 13L15 10C15 9.4477 15.4477 9 16 9ZM16.5 9L16.5 7C16.5 5.8954 17.3954 5 18.5 5C19.6046 5 20.5 5.8954 20.5 7L20.5 9");
+}
+
+:global(.vpbn52o1t) {
+  stroke-opacity: 0.4;
+  d: path("M2 5L8.5571 10.6204C8.7899 10.8199 8.7899 11.1801 8.5571 11.3796L2 17M18 19L11 19");
 }
 
 </style>
