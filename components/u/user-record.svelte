@@ -1,0 +1,15 @@
+<script>
+import Icon from '@iconify/css-svelte';
+import '../../css/d/dt0cm9dhy.css';
+import '../../css/p/pa8yh859y.css';
+import '../../css/d/dwnkyxbif.css';
+import '../../css/i/i0k_qebez.css';
+import '../../css/p/p5wrtcb1s.css';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="dt0cm9dhy"><path class="pa8yh859y"/><path class="dwnkyxbif"/><path class="i0k_qebez"/><path class="p5wrtcb1s"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="iconaut:user-record" {...props}></Icon>
