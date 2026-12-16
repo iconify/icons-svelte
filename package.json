@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/thesvg-color",
   "type": "module",
-  "version": "1.0.37",
+  "version": "1.0.38",
   "homepage": "https://icon-sets.iconify.design/thesvg-color/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "MIT",
@@ -421,6 +421,10 @@
     "./agent-qa": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/a/agent-qa.svelte"
+    },
+    "./agent-skills": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/a/agent-skills.svelte"
     },
     "./agentz": {
       "types": "./types/gfwqskkx.d.ts",
@@ -1270,6 +1274,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/a/appwrite.svelte"
     },
+    "./appwrite-legacy": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/a/appwrite-legacy.svelte"
+    },
     "./aqua": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/a/aqua.svelte"
@@ -1517,6 +1525,10 @@
     "./atom": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/a/atom.svelte"
+    },
+    "./atomgit": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/a/atomgit.svelte"
     },
     "./atproto": {
       "types": "./types/gfwqskkx.d.ts",
@@ -2321,6 +2333,14 @@
     "./blockchaindotcom": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/blockchaindotcom.svelte"
+    },
+    "./blockstream-dark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/blockstream-dark.svelte"
+    },
+    "./blockstream-light": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/blockstream-light.svelte"
     },
     "./blogent": {
       "types": "./types/gfwqskkx.d.ts",
@@ -4922,9 +4942,17 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/d/doc2x.svelte"
     },
-    "./docker": {
+    "./docker-dark": {
       "types": "./types/gfwqskkx.d.ts",
-      "svelte": "./components/d/docker.svelte"
+      "svelte": "./components/d/docker-dark.svelte"
+    },
+    "./docker-legacy": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/docker-legacy.svelte"
+    },
+    "./docker-light": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/docker-light.svelte"
     },
     "./docker-new-dark": {
       "types": "./types/gfwqskkx.d.ts",
@@ -7581,6 +7609,10 @@
     "./google-translate": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/g/google-translate.svelte"
+    },
+    "./google-translate-2026": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/g/google-translate-2026.svelte"
     },
     "./google-tv": {
       "types": "./types/gfwqskkx.d.ts",
@@ -12578,9 +12610,17 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/n/netim.svelte"
     },
-    "./netlify": {
+    "./netlify-dark": {
       "types": "./types/gfwqskkx.d.ts",
-      "svelte": "./components/n/netlify.svelte"
+      "svelte": "./components/n/netlify-dark.svelte"
+    },
+    "./netlify-legacy": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/n/netlify-legacy.svelte"
+    },
+    "./netlify-light": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/n/netlify-light.svelte"
     },
     "./nette": {
       "types": "./types/gfwqskkx.d.ts",
@@ -13693,6 +13733,10 @@
     "./optimism": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/o/optimism.svelte"
+    },
+    "./optimizely": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/o/optimizely.svelte"
     },
     "./optionos": {
       "types": "./types/gfwqskkx.d.ts",
@@ -15010,13 +15054,17 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/printables.svelte"
     },
-    "./prisma-dark": {
+    "./prisma": {
       "types": "./types/gfwqskkx.d.ts",
-      "svelte": "./components/p/prisma-dark.svelte"
+      "svelte": "./components/p/prisma.svelte"
     },
-    "./prisma-light": {
+    "./prisma-legacy-dark": {
       "types": "./types/gfwqskkx.d.ts",
-      "svelte": "./components/p/prisma-light.svelte"
+      "svelte": "./components/p/prisma-legacy-dark.svelte"
+    },
+    "./prisma-legacy-light": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/prisma-legacy-light.svelte"
     },
     "./prismic": {
       "types": "./types/gfwqskkx.d.ts",
@@ -15285,6 +15333,10 @@
     "./pydantic": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/pydantic.svelte"
+    },
+    "./pydantic-legacy": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pydantic-legacy.svelte"
     },
     "./pydanticai": {
       "types": "./types/gfwqskkx.d.ts",
@@ -16450,6 +16502,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/rustfs.svelte"
     },
+    "./rutube": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/rutube.svelte"
+    },
     "./rwkv": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/rwkv.svelte"
@@ -17521,6 +17577,14 @@
     "./spacex": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/spacex.svelte"
+    },
+    "./spacexai-dark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/spacexai-dark.svelte"
+    },
+    "./spacexai-light": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/spacexai-light.svelte"
     },
     "./spack": {
       "types": "./types/gfwqskkx.d.ts",
@@ -19029,6 +19093,14 @@
     "./together-ai-dark": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/together-ai-dark.svelte"
+    },
+    "./together-ai-legacy-dark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/together-ai-legacy-dark.svelte"
+    },
+    "./together-ai-legacy-light": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/together-ai-legacy-light.svelte"
     },
     "./together-ai-light": {
       "types": "./types/gfwqskkx.d.ts",
@@ -20926,6 +20998,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/w/wix.svelte"
     },
+    "./wizebot": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/w/wizebot.svelte"
+    },
     "./wizz-air": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/w/wizz-air.svelte"
@@ -21194,6 +21270,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/y/yabai.svelte"
     },
+    "./yadisk": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/y/yadisk.svelte"
+    },
     "./yale": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/y/yale.svelte"
@@ -21414,6 +21494,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/z/zebra-technologies.svelte"
     },
+    "./zectrix": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/z/zectrix.svelte"
+    },
     "./zed-dark": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/z/zed-dark.svelte"
@@ -21594,6 +21678,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/z/zulip.svelte"
     },
+    "./zx": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/z/zx.svelte"
+    },
     "./zyft": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/z/zyft.svelte"
@@ -21609,6 +21697,10 @@
     "./customtkinter": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/customtkinter.svelte"
+    },
+    "./docker": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/docker.svelte"
     },
     "./fans": {
       "types": "./types/gfwqskkx.d.ts",
@@ -21629,6 +21721,18 @@
     "./n8n": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/n/n8n.svelte"
+    },
+    "./netlify": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/n/netlify.svelte"
+    },
+    "./prisma-dark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/prisma-dark.svelte"
+    },
+    "./prisma-light": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/prisma-light.svelte"
     },
     "./*": "./*"
   },
