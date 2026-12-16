@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/thesvg",
   "type": "module",
-  "version": "1.0.24",
+  "version": "1.0.25",
   "homepage": "https://icon-sets.iconify.design/thesvg/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "MIT",
@@ -942,9 +942,9 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/a/appveyor.svelte"
     },
-    "./appwrite": {
+    "./appwrite-legacy": {
       "types": "./types/gfwqskkx.d.ts",
-      "svelte": "./components/a/appwrite.svelte"
+      "svelte": "./components/a/appwrite-legacy.svelte"
     },
     "./aqua": {
       "types": "./types/gfwqskkx.d.ts",
@@ -2998,6 +2998,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/csdn.svelte"
     },
+    "./csharp": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/csharp.svelte"
+    },
     "./css": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/css.svelte"
@@ -3533,6 +3537,10 @@
     "./docker": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/d/docker.svelte"
+    },
+    "./docker-legacy": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/docker-legacy.svelte"
     },
     "./docker-new": {
       "types": "./types/gfwqskkx.d.ts",
@@ -8878,9 +8886,9 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/n/netim.svelte"
     },
-    "./netlify": {
+    "./netlify-legacy": {
       "types": "./types/gfwqskkx.d.ts",
-      "svelte": "./components/n/netlify.svelte"
+      "svelte": "./components/n/netlify-legacy.svelte"
     },
     "./nette": {
       "types": "./types/gfwqskkx.d.ts",
@@ -10574,9 +10582,9 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/printables.svelte"
     },
-    "./prisma": {
+    "./prisma-legacy": {
       "types": "./types/gfwqskkx.d.ts",
-      "svelte": "./components/p/prisma.svelte"
+      "svelte": "./components/p/prisma-legacy.svelte"
     },
     "./prismic": {
       "types": "./types/gfwqskkx.d.ts",
@@ -10766,9 +10774,9 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/pycqa.svelte"
     },
-    "./pydantic": {
+    "./pydantic-legacy": {
       "types": "./types/gfwqskkx.d.ts",
-      "svelte": "./components/p/pydantic.svelte"
+      "svelte": "./components/p/pydantic-legacy.svelte"
     },
     "./pydanticai": {
       "types": "./types/gfwqskkx.d.ts",
@@ -15090,6 +15098,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/y/yabai.svelte"
     },
+    "./yadisk": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/y/yadisk.svelte"
+    },
     "./yale": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/y/yale.svelte"
@@ -15410,6 +15422,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/z/zyte.svelte"
     },
+    "./appwrite": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/a/appwrite.svelte"
+    },
     "./confluence": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/confluence.svelte"
@@ -15417,6 +15433,18 @@
     "./glincker": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/g/glincker.svelte"
+    },
+    "./netlify": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/n/netlify.svelte"
+    },
+    "./prisma": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/prisma.svelte"
+    },
+    "./pydantic": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pydantic.svelte"
     },
     "./*": "./*"
   },
