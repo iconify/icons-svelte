@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/tabler",
   "type": "module",
-  "version": "1.0.31",
+  "version": "1.0.32",
   "homepage": "https://icon-sets.iconify.design/tabler/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "MIT",
@@ -8058,13 +8058,25 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/circuit-ammeter.svelte"
     },
+    "./circuit-antenna": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circuit-antenna.svelte"
+    },
     "./circuit-battery": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/circuit-battery.svelte"
     },
+    "./circuit-breaker": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circuit-breaker.svelte"
+    },
     "./circuit-bulb": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/circuit-bulb.svelte"
+    },
+    "./circuit-buzzer": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circuit-buzzer.svelte"
     },
     "./circuit-capacitor": {
       "types": "./types/gfwqskkx.d.ts",
@@ -8073,6 +8085,10 @@
     "./circuit-capacitor-polarized": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/circuit-capacitor-polarized.svelte"
+    },
+    "./circuit-capacitor-variable": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circuit-capacitor-variable.svelte"
     },
     "./circuit-cell": {
       "types": "./types/gfwqskkx.d.ts",
@@ -8086,33 +8102,117 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/circuit-changeover.svelte"
     },
+    "./circuit-crystal": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circuit-crystal.svelte"
+    },
     "./circuit-diode": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/circuit-diode.svelte"
+    },
+    "./circuit-diode-schottky": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circuit-diode-schottky.svelte"
     },
     "./circuit-diode-zener": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/circuit-diode-zener.svelte"
     },
+    "./circuit-fuse": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circuit-fuse.svelte"
+    },
+    "./circuit-galvanometer": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circuit-galvanometer.svelte"
+    },
+    "./circuit-generator": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circuit-generator.svelte"
+    },
     "./circuit-ground": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/circuit-ground.svelte"
+    },
+    "./circuit-ground-chassis": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circuit-ground-chassis.svelte"
     },
     "./circuit-ground-digital": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/circuit-ground-digital.svelte"
     },
+    "./circuit-heater": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circuit-heater.svelte"
+    },
     "./circuit-inductor": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/circuit-inductor.svelte"
+    },
+    "./circuit-inductor-core": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circuit-inductor-core.svelte"
+    },
+    "./circuit-junction": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circuit-junction.svelte"
+    },
+    "./circuit-led": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circuit-led.svelte"
+    },
+    "./circuit-microphone": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circuit-microphone.svelte"
+    },
+    "./circuit-mosfet-n": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circuit-mosfet-n.svelte"
+    },
+    "./circuit-mosfet-p": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circuit-mosfet-p.svelte"
     },
     "./circuit-motor": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/circuit-motor.svelte"
     },
+    "./circuit-ohmmeter": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circuit-ohmmeter.svelte"
+    },
+    "./circuit-opamp": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circuit-opamp.svelte"
+    },
+    "./circuit-oscilloscope": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circuit-oscilloscope.svelte"
+    },
+    "./circuit-photodiode": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circuit-photodiode.svelte"
+    },
+    "./circuit-photoresistor": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circuit-photoresistor.svelte"
+    },
+    "./circuit-potentiometer": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circuit-potentiometer.svelte"
+    },
     "./circuit-pushbutton": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/circuit-pushbutton.svelte"
+    },
+    "./circuit-pushbutton-nc": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circuit-pushbutton-nc.svelte"
+    },
+    "./circuit-relay": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circuit-relay.svelte"
     },
     "./circuit-resistor": {
       "types": "./types/gfwqskkx.d.ts",
@@ -8122,17 +8222,77 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/circuit-resistor-iec.svelte"
     },
+    "./circuit-resistor-variable": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circuit-resistor-variable.svelte"
+    },
+    "./circuit-source-ac": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circuit-source-ac.svelte"
+    },
+    "./circuit-source-current": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circuit-source-current.svelte"
+    },
+    "./circuit-source-dc": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circuit-source-dc.svelte"
+    },
+    "./circuit-speaker": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circuit-speaker.svelte"
+    },
     "./circuit-switch-closed": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/circuit-switch-closed.svelte"
+    },
+    "./circuit-switch-dpst": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circuit-switch-dpst.svelte"
     },
     "./circuit-switch-open": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/circuit-switch-open.svelte"
     },
+    "./circuit-terminal": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circuit-terminal.svelte"
+    },
+    "./circuit-thermistor": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circuit-thermistor.svelte"
+    },
+    "./circuit-thyristor": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circuit-thyristor.svelte"
+    },
+    "./circuit-transformer": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circuit-transformer.svelte"
+    },
+    "./circuit-transistor-npn": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circuit-transistor-npn.svelte"
+    },
+    "./circuit-transistor-pnp": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circuit-transistor-pnp.svelte"
+    },
+    "./circuit-triac": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circuit-triac.svelte"
+    },
     "./circuit-voltmeter": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/circuit-voltmeter.svelte"
+    },
+    "./circuit-wattmeter": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circuit-wattmeter.svelte"
+    },
+    "./circuit-wire-crossing": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circuit-wire-crossing.svelte"
     },
     "./clear-all": {
       "types": "./types/gfwqskkx.d.ts",
