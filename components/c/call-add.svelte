@@ -1,0 +1,14 @@
+<script>
+import Icon from '@iconify/css-svelte';
+import '../../css/h/hntgybcog.css';
+import '../../css/i/ia8-hnlkc.css';
+import '../../css/r/rxi7iwbfw.css';
+import '../../css/n/n97d7xeyd.css';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="hntgybcog"><path class="ia8-hnlkc"/><path class="rxi7iwbfw"/><path class="n97d7xeyd"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="biskit:call-add" {...props}></Icon>

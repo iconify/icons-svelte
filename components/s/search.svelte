@@ -1,0 +1,13 @@
+<script>
+import Icon from '@iconify/css-svelte';
+import '../../css/h/hntgybcog.css';
+import '../../css/g/gp3x-m3xi.css';
+import '../../css/s/s4yydeyec.css';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="hntgybcog"><path class="gp3x-m3xi"/><path class="s4yydeyec"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="biskit:search" {...props}></Icon>
