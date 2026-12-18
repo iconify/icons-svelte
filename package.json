@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/devicon",
   "type": "module",
-  "version": "1.0.49",
+  "version": "1.0.50",
   "homepage": "https://icon-sets.iconify.design/devicon/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "MIT",
@@ -621,6 +621,14 @@
     "./chrome-wordmark": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/chrome-wordmark.svelte"
+    },
+    "./circle": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circle.svelte"
+    },
+    "./circle-wordmark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circle-wordmark.svelte"
     },
     "./clarity": {
       "types": "./types/gfwqskkx.d.ts",
@@ -1658,6 +1666,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/g/goravel-wordmark.svelte"
     },
+    "./gorm": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/g/gorm.svelte"
+    },
     "./gradle": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/g/gradle.svelte"
@@ -2206,6 +2218,14 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/k/kate.svelte"
     },
+    "./kcl": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/k/kcl.svelte"
+    },
+    "./kcl-wordmark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/k/kcl-wordmark.svelte"
+    },
     "./kdeneon": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/k/kdeneon.svelte"
@@ -2529,6 +2549,10 @@
     "./metabase": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/metabase.svelte"
+    },
+    "./metasploit": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/metasploit.svelte"
     },
     "./meteor": {
       "types": "./types/gfwqskkx.d.ts",
@@ -4173,6 +4197,10 @@
     "./surrealdb-wordmark": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/surrealdb-wordmark.svelte"
+    },
+    "./surveymonkey": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/surveymonkey.svelte"
     },
     "./svelte": {
       "types": "./types/gfwqskkx.d.ts",
