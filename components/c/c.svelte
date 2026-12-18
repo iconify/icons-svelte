@@ -1,11 +1,11 @@
 <script>
 import Icon from '@iconify/css-svelte';
-import '../../css/k/ktlatobbd.css';
+import '../../css/c/cmypgqbcq.css';
 
 /** @type {{width?: string; height?: string;}} */
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":128,"height":128};
-const content = `<path class="ktlatobbd"/>`;
+const content = `<path class="cmypgqbcq"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="devicon-plain:c" {...props}></Icon>

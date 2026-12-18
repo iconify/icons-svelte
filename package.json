@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/devicon-plain",
   "type": "module",
-  "version": "1.0.45",
+  "version": "1.0.46",
   "homepage": "https://icon-sets.iconify.design/devicon-plain/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "MIT",
@@ -449,6 +449,14 @@
     "./chrome-wordmark": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/chrome-wordmark.svelte"
+    },
+    "./circle": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circle.svelte"
+    },
+    "./circle-wordmark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/circle-wordmark.svelte"
     },
     "./circleci": {
       "types": "./types/gfwqskkx.d.ts",
@@ -1206,6 +1214,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/g/goravel-wordmark.svelte"
     },
+    "./gorm": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/g/gorm.svelte"
+    },
     "./gradle": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/g/gradle.svelte"
@@ -1650,6 +1662,14 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/k/kate.svelte"
     },
+    "./kcl": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/k/kcl.svelte"
+    },
+    "./kcl-wordmark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/k/kcl-wordmark.svelte"
+    },
     "./kdeneon": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/k/kdeneon.svelte"
@@ -1917,6 +1937,10 @@
     "./metabase": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/metabase.svelte"
+    },
+    "./metasploit": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/metasploit.svelte"
     },
     "./meteor": {
       "types": "./types/gfwqskkx.d.ts",
