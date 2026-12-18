@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/lucide",
   "type": "module",
-  "version": "1.0.100",
+  "version": "1.0.101",
   "homepage": "https://icon-sets.iconify.design/lucide/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "ISC",
@@ -2981,6 +2981,10 @@
     "./egg": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/e/egg.svelte"
+    },
+    "./egg-crack": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/e/egg-crack.svelte"
     },
     "./egg-fried": {
       "types": "./types/gfwqskkx.d.ts",
