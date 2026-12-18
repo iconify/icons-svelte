@@ -5,19 +5,19 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="gp_8x1bzb"><path class="w5c8y-14a"/><path class="a3gukrbki"/></g>`;
+const content = `<g class="gp_8x1bzb"><path class="w5c8y-14a"/><path class="rught5bfp"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="keyline-icons:file-check-sharp-two-tone" {...props}></Icon>
 <style>
-:global(.a3gukrbki) {
-  d: path("M14 2L4 2L4 22L11 22M14 2L20 8L20 13M14 2L14 8L20 8M13.7071 18.7071L16 21L20.2929 16.7071");
-}
-
 :global(.gp_8x1bzb) {
   fill: none;
   stroke: currentColor;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+:global(.rught5bfp) {
+  d: path("M11 22L4 22L4 2L14 2L20 8L20 13M14 2L14 8L20 8M13.7071 18.7071L16 21L20.2929 16.7071");
 }
 
 :global(.w5c8y-14a) {
