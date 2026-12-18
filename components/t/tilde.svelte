@@ -1,0 +1,11 @@
+<script>
+import Icon from '@iconify/css-svelte';
+import '../../css/b/b98vfe88h.css';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<path class="b98vfe88h"/>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="nodo:tilde" {...props}></Icon>

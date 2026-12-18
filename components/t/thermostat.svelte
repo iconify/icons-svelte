@@ -1,0 +1,14 @@
+<script>
+import Icon from '@iconify/css-svelte';
+import '../../css/h/hntgybcog.css';
+import '../../css/q/q4n6qd29o.css';
+import '../../css/b/b9x_nebfe.css';
+import '../../css/c/cvk--017m.css';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="hntgybcog"><rect class="q4n6qd29o"/><path class="b9x_nebfe"/><circle class="cvk--017m"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="nodo:thermostat" {...props}></Icon>

@@ -1,0 +1,15 @@
+<script>
+import Icon from '@iconify/css-svelte';
+import '../../css/h/hntgybcog.css';
+import '../../css/u/uru0ifjob.css';
+import '../../css/p/prvj5fb8d.css';
+import '../../css/s/s1zc9ibxu.css';
+import '../../css/z/zbhj79-av.css';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="hntgybcog"><path class="uru0ifjob"/><path class="prvj5fb8d"/><circle class="s1zc9ibxu"/><path class="zbhj79-av"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="nodo:image-info" {...props}></Icon>

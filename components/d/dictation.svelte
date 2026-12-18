@@ -1,0 +1,13 @@
+<script>
+import Icon from '@iconify/css-svelte';
+import '../../css/h/hntgybcog.css';
+import '../../css/a/avi6c_b-q.css';
+import '../../css/o/og905pbke.css';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="hntgybcog"><rect class="avi6c_b-q"/><path class="og905pbke"/><line x1="7.25" x2="7.25" y1="14.5" y2="16"/><line x1="15" x2="20.5" y1="8" y2="8"/><line x1="15" x2="20.5" y1="12.5" y2="12.5"/><line x1="3.5" x2="20.5" y1="19.5" y2="19.5"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="nodo:dictation" {...props}></Icon>

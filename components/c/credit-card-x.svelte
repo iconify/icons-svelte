@@ -1,0 +1,13 @@
+<script>
+import Icon from '@iconify/css-svelte';
+import '../../css/h/hntgybcog.css';
+import '../../css/q/q7fi6eb_o.css';
+import '../../css/r/rzpg6dbgo.css';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="hntgybcog"><path class="q7fi6eb_o"/><line x1="2.5" x2="21.5" y1="9.5" y2="9.5"/><line x1="6" x2="9" y1="15" y2="15"/><path class="rzpg6dbgo"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="nodo:credit-card-x" {...props}></Icon>

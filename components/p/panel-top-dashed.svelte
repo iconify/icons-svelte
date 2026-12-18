@@ -1,0 +1,12 @@
+<script>
+import Icon from '@iconify/css-svelte';
+import '../../css/h/hntgybcog.css';
+import '../../css/j/jgjjp7t-j.css';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="hntgybcog"><rect class="jgjjp7t-j"/><line x1="6.25" x2="8.25" y1="9.5" y2="9.5"/><line x1="11" x2="13" y1="9.5" y2="9.5"/><line x1="15.75" x2="17.75" y1="9.5" y2="9.5"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="nodo:panel-top-dashed" {...props}></Icon>
