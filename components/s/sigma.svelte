@@ -1,11 +1,11 @@
 <script>
 import Icon from '@iconify/css-svelte';
-import '../../css/u/u7lgnbytj.css';
+import '../../css/c/c7_gp4bpg.css';
 
 /** @type {{width?: string; height?: string;}} */
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="u7lgnbytj"/>`;
+const content = `<path class="c7_gp4bpg"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="kubai-line:sigma" {...props}></Icon>

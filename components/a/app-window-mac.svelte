@@ -1,15 +1,15 @@
 <script>
 import Icon from '@iconify/css-svelte';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/y/yht_00byp.css';
-import '../../css/y/y-gir2b-k.css';
-import '../../css/z/z64bq-7bi.css';
-import '../../css/n/nj06kq9la.css';
+import '../../css/s/s41ygmbfn.css';
+import '../../css/k/kfwqk-kfe.css';
+import '../../css/f/fa4776znb.css';
+import '../../css/m/mx7hcujqt.css';
 
 /** @type {{width?: string; height?: string;}} */
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path class="yht_00byp"/><path class="y-gir2b-k"/><path class="z64bq-7bi"/><path class="nj06kq9la"/></g>`;
+const content = `<g class="ft5dv1b6b"><path class="s41ygmbfn"/><path class="kfwqk-kfe"/><path class="fa4776znb"/><path class="mx7hcujqt"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="kubai-line:app-window-mac" {...props}></Icon>

@@ -2,15 +2,15 @@
 import Icon from '@iconify/css-svelte';
 import '../../css/f/ft5dv1b6b.css';
 import '../../css/q/qsc5b6jii.css';
-import '../../css/o/o2fmq3-ao.css';
-import '../../css/e/eozz8yb6f.css';
-import '../../css/z/znnv0rb5q.css';
-import '../../css/j/j5tjbj7qv.css';
+import '../../css/q/qovquachp.css';
+import '../../css/e/e6bi-eb6z.css';
+import '../../css/h/hk15m1bzh.css';
+import '../../css/q/qem-ynb0b.css';
 
 /** @type {{width?: string; height?: string;}} */
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><defs><mask id="SVGNpD6cblW" width="36" height="36" x="-6" y="-6" maskUnits="userSpaceOnUse"><rect class="qsc5b6jii"/><path class="o2fmq3-ao"/></mask></defs><g mask="url(#SVGNpD6cblW)"><path class="eozz8yb6f"/></g><g mask="url(#SVGNpD6cblW)"><path class="znnv0rb5q"/></g><path class="j5tjbj7qv"/></g>`;
+const content = `<g class="ft5dv1b6b"><defs><mask id="SVGXyQ7ccma" width="36" height="36" x="-6" y="-6" maskUnits="userSpaceOnUse"><rect class="qsc5b6jii"/><path class="qovquachp"/></mask></defs><g mask="url(#SVGXyQ7ccma)"><path class="e6bi-eb6z"/></g><g mask="url(#SVGXyQ7ccma)"><path class="hk15m1bzh"/></g><path class="qem-ynb0b"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="kubai-line:parking-off" {...props}></Icon>

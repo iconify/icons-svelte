@@ -1,13 +1,13 @@
 <script>
 import Icon from '@iconify/css-svelte';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/d/dlnju_b8u.css';
-import '../../css/s/seliexbap.css';
+import '../../css/y/y3hasjvxz.css';
+import '../../css/x/x10f06bta.css';
 
 /** @type {{width?: string; height?: string;}} */
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="dlnju_b8u"/><path class="seliexbap"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="y3hasjvxz"/><path class="x10f06bta"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="kubai-line:lambda" {...props}></Icon>

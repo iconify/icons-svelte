@@ -1,17 +1,17 @@
 <script>
 import Icon from '@iconify/css-svelte';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/b/bzve9wkrb.css';
-import '../../css/o/ovsg-obdz.css';
-import '../../css/n/nb8okd9re.css';
-import '../../css/w/wp9whxxzc.css';
-import '../../css/r/raw2ertgc.css';
+import '../../css/r/r1xlcabjf.css';
+import '../../css/v/v0p_1-wqk.css';
+import '../../css/j/j2tp07sfp.css';
+import '../../css/n/nj0bl2b6j.css';
+import '../../css/o/o0sps0b5j.css';
 import '../../css/y/yjrmktboi.css';
 
 /** @type {{width?: string; height?: string;}} */
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="bzve9wkrb"/><path class="ovsg-obdz"/><path class="nb8okd9re"/><path class="wp9whxxzc"/><path class="raw2ertgc"/><path class="yjrmktboi"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="r1xlcabjf"/><path class="v0p_1-wqk"/><path class="j2tp07sfp"/><path class="nj0bl2b6j"/><path class="o0sps0b5j"/><path class="yjrmktboi"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="kubai-line:alarm-clock-check" {...props}></Icon>
