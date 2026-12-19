@@ -1,0 +1,16 @@
+<script>
+import Icon from '@iconify/css-svelte';
+import '../../css/h/hntgybcog.css';
+import '../../css/s/sz0kxzb4t.css';
+import '../../css/w/wibkd91cj.css';
+import '../../css/x/xee-89gou.css';
+import '../../css/p/pqgz2ubon.css';
+import '../../css/w/w4lm3kgxu.css';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="hntgybcog"><path class="sz0kxzb4t"/><path class="wibkd91cj"/><path class="xee-89gou"/><path class="pqgz2ubon"/><path class="w4lm3kgxu"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="fmicon:wallet-4" {...props}></Icon>

@@ -1,0 +1,18 @@
+<script>
+import Icon from '@iconify/css-svelte';
+import '../../css/j/j7fmnlb4r.css';
+import '../../css/g/gd3lfnb9j.css';
+import '../../css/k/kiun1kz0k.css';
+import '../../css/q/q-4956bdg.css';
+import '../../css/u/u-ib8bn3k.css';
+import '../../css/g/g32cpeh8z.css';
+import '../../css/p/p-dyv1bqv.css';
+import '../../css/d/dbgg5m2vq.css';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="j7fmnlb4r"><path class="gd3lfnb9j"/><path class="kiun1kz0k"/><path class="q-4956bdg"/><path class="u-ib8bn3k"/><path class="g32cpeh8z"/><path class="p-dyv1bqv"/><path class="dbgg5m2vq"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="fmicon:cloud-drizzle" {...props}></Icon>

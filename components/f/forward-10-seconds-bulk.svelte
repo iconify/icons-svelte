@@ -1,0 +1,14 @@
+<script>
+import Icon from '@iconify/css-svelte';
+import '../../css/c/cuyn6tgcc.css';
+import '../../css/f/f7ljfmiev.css';
+import '../../css/k/kf861cbkw.css';
+import '../../css/x/xfb3r5usd.css';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="cuyn6tgcc"><path class="f7ljfmiev"/><path class="kf861cbkw"/><path class="xfb3r5usd"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="fmicon:forward-10-seconds-bulk" {...props}></Icon>

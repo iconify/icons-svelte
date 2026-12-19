@@ -1,0 +1,19 @@
+<script>
+import Icon from '@iconify/css-svelte';
+import '../../css/c/cuyn6tgcc.css';
+import '../../css/p/p6ru9_b2b.css';
+import '../../css/r/rj3j-2bma.css';
+import '../../css/x/xp5pg-0dj.css';
+import '../../css/r/rr3h96jqi.css';
+import '../../css/d/dzgf4npmn.css';
+import '../../css/a/aaxlngbid.css';
+import '../../css/g/g26z39b8u.css';
+import '../../css/h/hadjcxjrr.css';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="cuyn6tgcc"><path class="p6ru9_b2b"/><path class="rj3j-2bma"/><path class="xp5pg-0dj"/><path class="rr3h96jqi"/><path class="dzgf4npmn"/><path class="aaxlngbid"/><path class="g26z39b8u"/><path class="hadjcxjrr"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="fmicon:barcode-bulk" {...props}></Icon>

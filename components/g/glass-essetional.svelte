@@ -1,0 +1,16 @@
+<script>
+import Icon from '@iconify/css-svelte';
+import '../../css/h/hntgybcog.css';
+import '../../css/u/un1qn-u-v.css';
+import '../../css/m/m41ivi4zj.css';
+import '../../css/x/xxdacgbug.css';
+import '../../css/l/l4k-0zbce.css';
+import '../../css/d/d2ct2m38i.css';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="hntgybcog"><path class="un1qn-u-v"/><path class="m41ivi4zj"/><path class="xxdacgbug"/><path class="l4k-0zbce"/><path class="d2ct2m38i"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="fmicon:glass-essetional" {...props}></Icon>

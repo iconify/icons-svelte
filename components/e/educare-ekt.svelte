@@ -1,0 +1,15 @@
+<script>
+import Icon from '@iconify/css-svelte';
+import '../../css/j/j7fmnlb4r.css';
+import '../../css/w/w_vrswb6g.css';
+import '../../css/r/rp5mo95us.css';
+import '../../css/z/z-k9xkoty.css';
+import '../../css/a/av2w3nbrx.css';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="j7fmnlb4r"><path class="w_vrswb6g"/><path class="rp5mo95us"/><path class="z-k9xkoty"/><path class="av2w3nbrx"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="fmicon:educare-ekt" {...props}></Icon>

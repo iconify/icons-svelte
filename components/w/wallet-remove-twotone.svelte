@@ -1,0 +1,17 @@
+<script>
+import Icon from '@iconify/css-svelte';
+import '../../css/h/hntgybcog.css';
+import '../../css/l/l3tfl8wit.css';
+import '../../css/a/a5vjyt5_e.css';
+import '../../css/r/r-7vfe2by.css';
+import '../../css/v/v6gj7fbjk.css';
+import '../../css/w/w2kxx7bko.css';
+import '../../css/o/o4_5-ju6b.css';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="hntgybcog"><path class="l3tfl8wit"/><path class="a5vjyt5_e"/><path class="r-7vfe2by"/><path class="v6gj7fbjk"/><path class="w2kxx7bko"/><path class="o4_5-ju6b"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="fmicon:wallet-remove-twotone" {...props}></Icon>

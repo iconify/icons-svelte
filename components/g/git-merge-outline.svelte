@@ -1,0 +1,16 @@
+<script>
+import Icon from '@iconify/css-svelte';
+import '../../css/h/hntgybcog.css';
+import '../../css/i/ipzejuxrp.css';
+import '../../css/k/k7zt25_qs.css';
+import '../../css/v/vgem8xb2j.css';
+import '../../css/q/qd5uemblr.css';
+import '../../css/l/l6os_-gwt.css';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="hntgybcog"><path class="ipzejuxrp"/><path class="k7zt25_qs"/><path class="vgem8xb2j"/><path class="qd5uemblr"/><path class="l6os_-gwt"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="fmicon:git-merge-outline" {...props}></Icon>

@@ -1,0 +1,18 @@
+<script>
+import Icon from '@iconify/css-svelte';
+import '../../css/c/cuyn6tgcc.css';
+import '../../css/t/ti7b5xfox.css';
+import '../../css/a/agsqn_b8s.css';
+import '../../css/s/saga-gbhu.css';
+import '../../css/o/o0_jbabtw.css';
+import '../../css/r/rbc8ghblj.css';
+import '../../css/k/k5iw2dbbe.css';
+import '../../css/k/khnik-b3k.css';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="cuyn6tgcc"><path class="ti7b5xfox"/><path class="agsqn_b8s"/><path class="saga-gbhu"/><path class="o0_jbabtw"/><path class="rbc8ghblj"/><path class="k5iw2dbbe"/><path class="khnik-b3k"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="fmicon:empty-wallet-add-outline" {...props}></Icon>

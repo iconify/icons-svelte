@@ -1,0 +1,15 @@
+<script>
+import Icon from '@iconify/css-svelte';
+import '../../css/h/hntgybcog.css';
+import '../../css/k/kpecp7b3s.css';
+import '../../css/v/v7te26qbu.css';
+import '../../css/f/f1_za2bem.css';
+import '../../css/w/w3x_sebja.css';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="hntgybcog"><path class="kpecp7b3s"/><path class="v7te26qbu"/><path class="f1_za2bem"/><path class="w3x_sebja"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="fmicon:mirroring-screen" {...props}></Icon>

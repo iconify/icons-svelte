@@ -1,0 +1,18 @@
+<script>
+import Icon from '@iconify/css-svelte';
+import '../../css/f/ft5dv1b6b.css';
+import '../../css/j/juun-ro-h.css';
+import '../../css/k/k50witevk.css';
+import '../../css/q/q9_m3jb2i.css';
+import '../../css/o/o1-anbv4i.css';
+import '../../css/v/v-2svxfsz.css';
+import '../../css/b/boxwgqbzm.css';
+import '../../css/t/tbgjqzbbm.css';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="ft5dv1b6b"><g class="juun-ro-h"><path class="k50witevk"/><path class="q9_m3jb2i"/><path class="o1-anbv4i"/></g><path class="v-2svxfsz"/><path class="boxwgqbzm"/><path class="tbgjqzbbm"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="fmicon:battery-empty-2-duotone" {...props}></Icon>

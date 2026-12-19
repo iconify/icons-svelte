@@ -1,0 +1,18 @@
+<script>
+import Icon from '@iconify/css-svelte';
+import '../../css/f/ft5dv1b6b.css';
+import '../../css/j/juun-ro-h.css';
+import '../../css/c/cfqzc2bra.css';
+import '../../css/w/w7yr7nbkq.css';
+import '../../css/d/dvyv_nuso.css';
+import '../../css/r/rupg820cs.css';
+import '../../css/e/ekdrvhbgb.css';
+import '../../css/j/jplfrab6e.css';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="ft5dv1b6b"><g class="juun-ro-h"><path class="cfqzc2bra"/><path class="w7yr7nbkq"/><path class="dvyv_nuso"/></g><path class="rupg820cs"/><path class="ekdrvhbgb"/><path class="jplfrab6e"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="fmicon:document-favorite-duotone" {...props}></Icon>

@@ -1,0 +1,20 @@
+<script>
+import Icon from '@iconify/css-svelte';
+import '../../css/f/ft5dv1b6b.css';
+import '../../css/j/juun-ro-h.css';
+import '../../css/i/i-e6h1bup.css';
+import '../../css/m/mkrn8lbjm.css';
+import '../../css/y/y8koknbkr.css';
+import '../../css/i/is8r5ibtx.css';
+import '../../css/n/n8_cgwb7z.css';
+import '../../css/n/ntanb0bfh.css';
+import '../../css/t/tfhl3vbcj.css';
+import '../../css/g/g5elltb_x.css';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="ft5dv1b6b"><g class="juun-ro-h"><path class="i-e6h1bup"/><path class="mkrn8lbjm"/><path class="y8koknbkr"/><path class="is8r5ibtx"/></g><path class="n8_cgwb7z"/><path class="ntanb0bfh"/><path class="tfhl3vbcj"/><path class="g5elltb_x"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="fmicon:card-duotone" {...props}></Icon>
