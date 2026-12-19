@@ -1,0 +1,11 @@
+<script>
+import Icon from '@iconify/css-svelte';
+import '../../css/v/vvf0lwk9c.css';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<path class="vvf0lwk9c"/>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="qingicon:char-circle-number-angular-1" {...props}></Icon>
