@@ -1,0 +1,627 @@
+{
+  "name": "@iconify-svelte/siunta",
+  "type": "module",
+  "version": "1.0.0",
+  "homepage": "https://icon-sets.iconify.design/siunta/",
+  "bugs": "https://github.com/iconify/icons-svelte/issues",
+  "license": "MIT",
+  "exports": {
+    "./bag": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/bag.svelte"
+    },
+    "./bag-check": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/bag-check.svelte"
+    },
+    "./bag-clock": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/bag-clock.svelte"
+    },
+    "./bag-euro": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/bag-euro.svelte"
+    },
+    "./bag-heart": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/bag-heart.svelte"
+    },
+    "./bag-minus": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/bag-minus.svelte"
+    },
+    "./bag-percent": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/bag-percent.svelte"
+    },
+    "./bag-plus": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/bag-plus.svelte"
+    },
+    "./bag-x": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/bag-x.svelte"
+    },
+    "./bank-transfer": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/bank-transfer.svelte"
+    },
+    "./box-open": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/box-open.svelte"
+    },
+    "./boxes": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/boxes.svelte"
+    },
+    "./buyer-protection": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/buyer-protection.svelte"
+    },
+    "./card": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/card.svelte"
+    },
+    "./card-alert": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/card-alert.svelte"
+    },
+    "./card-check": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/card-check.svelte"
+    },
+    "./card-clock": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/card-clock.svelte"
+    },
+    "./card-lock": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/card-lock.svelte"
+    },
+    "./card-plus": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/card-plus.svelte"
+    },
+    "./card-refresh": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/card-refresh.svelte"
+    },
+    "./card-return": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/card-return.svelte"
+    },
+    "./card-terminal": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/card-terminal.svelte"
+    },
+    "./card-x": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/card-x.svelte"
+    },
+    "./cargo-bike": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/cargo-bike.svelte"
+    },
+    "./cart": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/cart.svelte"
+    },
+    "./cart-check": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/cart-check.svelte"
+    },
+    "./cart-heart": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/cart-heart.svelte"
+    },
+    "./cart-minus": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/cart-minus.svelte"
+    },
+    "./cart-percent": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/cart-percent.svelte"
+    },
+    "./cart-plus": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/cart-plus.svelte"
+    },
+    "./cart-x": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/cart-x.svelte"
+    },
+    "./cash-on-delivery": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/cash-on-delivery.svelte"
+    },
+    "./cold-chain": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/cold-chain.svelte"
+    },
+    "./compare": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/compare.svelte"
+    },
+    "./compartment-l": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/compartment-l.svelte"
+    },
+    "./compartment-m": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/compartment-m.svelte"
+    },
+    "./compartment-s": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/compartment-s.svelte"
+    },
+    "./contactless": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/contactless.svelte"
+    },
+    "./coupon": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/coupon.svelte"
+    },
+    "./coupon-check": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/coupon-check.svelte"
+    },
+    "./coupon-euro": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/coupon-euro.svelte"
+    },
+    "./coupon-heart": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/coupon-heart.svelte"
+    },
+    "./coupon-percent": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/coupon-percent.svelte"
+    },
+    "./courier": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/courier.svelte"
+    },
+    "./delivery-24h": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/delivery-24h.svelte"
+    },
+    "./delivery-date": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/delivery-date.svelte"
+    },
+    "./delivery-home": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/delivery-home.svelte"
+    },
+    "./delivery-office": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/delivery-office.svelte"
+    },
+    "./dimensions": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/dimensions.svelte"
+    },
+    "./easy-returns": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/e/easy-returns.svelte"
+    },
+    "./eco-packaging": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/e/eco-packaging.svelte"
+    },
+    "./filters": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/filters.svelte"
+    },
+    "./fragile": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/fragile.svelte"
+    },
+    "./gift-card": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/g/gift-card.svelte"
+    },
+    "./gift-wrap": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/g/gift-wrap.svelte"
+    },
+    "./installments": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/i/installments.svelte"
+    },
+    "./keep-dry": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/k/keep-dry.svelte"
+    },
+    "./loyalty": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/l/loyalty.svelte"
+    },
+    "./mobile-check": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/mobile-check.svelte"
+    },
+    "./mobile-down": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/mobile-down.svelte"
+    },
+    "./mobile-euro": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/mobile-euro.svelte"
+    },
+    "./mobile-heart": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/mobile-heart.svelte"
+    },
+    "./mobile-lock": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/mobile-lock.svelte"
+    },
+    "./mobile-store": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/mobile-store.svelte"
+    },
+    "./mobile-x": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/mobile-x.svelte"
+    },
+    "./money-back": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/money-back.svelte"
+    },
+    "./online-store": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/o/online-store.svelte"
+    },
+    "./order-check": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/o/order-check.svelte"
+    },
+    "./order-list": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/o/order-list.svelte"
+    },
+    "./package": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/package.svelte"
+    },
+    "./package-alert": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/package-alert.svelte"
+    },
+    "./package-check": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/package-check.svelte"
+    },
+    "./package-clock": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/package-clock.svelte"
+    },
+    "./package-euro": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/package-euro.svelte"
+    },
+    "./package-heart": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/package-heart.svelte"
+    },
+    "./package-lock": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/package-lock.svelte"
+    },
+    "./package-minus": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/package-minus.svelte"
+    },
+    "./package-pin": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/package-pin.svelte"
+    },
+    "./package-plus": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/package-plus.svelte"
+    },
+    "./package-refresh": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/package-refresh.svelte"
+    },
+    "./package-return": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/package-return.svelte"
+    },
+    "./package-search": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/package-search.svelte"
+    },
+    "./package-send": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/package-send.svelte"
+    },
+    "./package-x": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/package-x.svelte"
+    },
+    "./packing-tape": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/packing-tape.svelte"
+    },
+    "./pallet": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pallet.svelte"
+    },
+    "./parcel-locker": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/parcel-locker.svelte"
+    },
+    "./parcel-locker-alert": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/parcel-locker-alert.svelte"
+    },
+    "./parcel-locker-check": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/parcel-locker-check.svelte"
+    },
+    "./parcel-locker-clock": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/parcel-locker-clock.svelte"
+    },
+    "./parcel-locker-down": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/parcel-locker-down.svelte"
+    },
+    "./parcel-locker-euro": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/parcel-locker-euro.svelte"
+    },
+    "./parcel-locker-lock": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/parcel-locker-lock.svelte"
+    },
+    "./parcel-locker-open": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/parcel-locker-open.svelte"
+    },
+    "./parcel-locker-pin": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/parcel-locker-pin.svelte"
+    },
+    "./parcel-locker-search": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/parcel-locker-search.svelte"
+    },
+    "./parcel-locker-up": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/parcel-locker-up.svelte"
+    },
+    "./parcel-locker-x": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/parcel-locker-x.svelte"
+    },
+    "./pickup-check": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pickup-check.svelte"
+    },
+    "./pickup-clock": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pickup-clock.svelte"
+    },
+    "./pickup-code": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pickup-code.svelte"
+    },
+    "./pickup-code-mobile": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pickup-code-mobile.svelte"
+    },
+    "./pickup-heart": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pickup-heart.svelte"
+    },
+    "./pickup-plus": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pickup-plus.svelte"
+    },
+    "./pickup-point": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pickup-point.svelte"
+    },
+    "./pickup-store": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pickup-store.svelte"
+    },
+    "./pickup-x": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pickup-x.svelte"
+    },
+    "./plane-delivery": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/plane-delivery.svelte"
+    },
+    "./price-tag": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/price-tag.svelte"
+    },
+    "./price-tag-check": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/price-tag-check.svelte"
+    },
+    "./price-tag-euro": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/price-tag-euro.svelte"
+    },
+    "./price-tag-percent": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/price-tag-percent.svelte"
+    },
+    "./price-tag-plus": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/price-tag-plus.svelte"
+    },
+    "./printer-label": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/printer-label.svelte"
+    },
+    "./proof-of-delivery": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/proof-of-delivery.svelte"
+    },
+    "./receipt": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/receipt.svelte"
+    },
+    "./receipt-check": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/receipt-check.svelte"
+    },
+    "./receipt-euro": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/receipt-euro.svelte"
+    },
+    "./receipt-percent": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/receipt-percent.svelte"
+    },
+    "./receipt-return": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/receipt-return.svelte"
+    },
+    "./receipt-x": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/receipt-x.svelte"
+    },
+    "./restock": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/restock.svelte"
+    },
+    "./return-label": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/return-label.svelte"
+    },
+    "./return-policy": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/return-policy.svelte"
+    },
+    "./review": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/review.svelte"
+    },
+    "./scan-barcode": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/scan-barcode.svelte"
+    },
+    "./scan-package": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/scan-package.svelte"
+    },
+    "./scan-qr": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/scan-qr.svelte"
+    },
+    "./secure-checkout": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/secure-checkout.svelte"
+    },
+    "./ship-delivery": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/ship-delivery.svelte"
+    },
+    "./shipping-label": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/shipping-label.svelte"
+    },
+    "./size-guide": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/size-guide.svelte"
+    },
+    "./split-payment": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/split-payment.svelte"
+    },
+    "./store": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/store.svelte"
+    },
+    "./support": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/support.svelte"
+    },
+    "./this-side-up": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/this-side-up.svelte"
+    },
+    "./tracking": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/tracking.svelte"
+    },
+    "./tracking-steps": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/tracking-steps.svelte"
+    },
+    "./truck": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/truck.svelte"
+    },
+    "./truck-alert": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/truck-alert.svelte"
+    },
+    "./truck-check": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/truck-check.svelte"
+    },
+    "./truck-clock": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/truck-clock.svelte"
+    },
+    "./truck-fast": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/truck-fast.svelte"
+    },
+    "./truck-heart": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/truck-heart.svelte"
+    },
+    "./truck-lock": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/truck-lock.svelte"
+    },
+    "./truck-percent": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/truck-percent.svelte"
+    },
+    "./truck-plus": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/truck-plus.svelte"
+    },
+    "./truck-return": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/truck-return.svelte"
+    },
+    "./truck-x": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/truck-x.svelte"
+    },
+    "./wallet": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/w/wallet.svelte"
+    },
+    "./warehouse": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/w/warehouse.svelte"
+    },
+    "./weight": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/w/weight.svelte"
+    },
+    "./wishlist": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/w/wishlist.svelte"
+    },
+    "./*": "./*"
+  },
+  "dependencies": {
+    "@iconify/css-svelte": "^1.0.0"
+  },
+  "repository": "github:iconify/icons-svelte#siunta"
+}
