@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/devicon",
   "type": "module",
-  "version": "1.0.50",
+  "version": "1.0.51",
   "homepage": "https://icon-sets.iconify.design/devicon/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "MIT",
@@ -225,6 +225,14 @@
     "./apify-wordmark": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/a/apify-wordmark.svelte"
+    },
+    "./apiplatform": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/a/apiplatform.svelte"
+    },
+    "./apiplatform-wordmark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/a/apiplatform-wordmark.svelte"
     },
     "./apl": {
       "types": "./types/gfwqskkx.d.ts",
@@ -622,6 +630,14 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/chrome-wordmark.svelte"
     },
+    "./cilium": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/cilium.svelte"
+    },
+    "./cilium-wordmark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/cilium-wordmark.svelte"
+    },
     "./circle": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/circle.svelte"
@@ -765,6 +781,14 @@
     "./consul-wordmark": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/consul-wordmark.svelte"
+    },
+    "./containerd": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/containerd.svelte"
+    },
+    "./containerd-wordmark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/containerd-wordmark.svelte"
     },
     "./contao": {
       "types": "./types/gfwqskkx.d.ts",
@@ -1230,6 +1254,14 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/e/eslint-wordmark.svelte"
     },
+    "./etcd": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/e/etcd.svelte"
+    },
+    "./etcd-wordmark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/e/etcd-wordmark.svelte"
+    },
     "./excalidraw": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/e/excalidraw.svelte"
@@ -1253,6 +1285,14 @@
     "./facebook": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/facebook.svelte"
+    },
+    "./falco": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/falco.svelte"
+    },
+    "./falco-wordmark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/falco-wordmark.svelte"
     },
     "./fastapi": {
       "types": "./types/gfwqskkx.d.ts",
@@ -2346,6 +2386,14 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/l/latex.svelte"
     },
+    "./leaflet": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/l/leaflet.svelte"
+    },
+    "./leaflet-wordmark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/l/leaflet-wordmark.svelte"
+    },
     "./lean4-wordmark": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/l/lean4-wordmark.svelte"
@@ -2377,6 +2425,14 @@
     "./linkedin-wordmark": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/l/linkedin-wordmark.svelte"
+    },
+    "./linkerd": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/l/linkerd.svelte"
+    },
+    "./linkerd-wordmark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/l/linkerd-wordmark.svelte"
     },
     "./linux": {
       "types": "./types/gfwqskkx.d.ts",
@@ -2485,6 +2541,14 @@
     "./markdown": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/markdown.svelte"
+    },
+    "./mastodon": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/mastodon.svelte"
+    },
+    "./mastodon-wordmark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/mastodon-wordmark.svelte"
     },
     "./materializecss": {
       "types": "./types/gfwqskkx.d.ts",
@@ -3118,6 +3182,14 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/payloadcms-wordmark.svelte"
     },
+    "./penpot": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/penpot.svelte"
+    },
+    "./penpot-wordmark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/penpot-wordmark.svelte"
+    },
     "./perl": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/perl.svelte"
@@ -3349,6 +3421,10 @@
     "./processwire-wordmark": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/processwire-wordmark.svelte"
+    },
+    "./projectidx": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/projectidx.svelte"
     },
     "./prolog": {
       "types": "./types/gfwqskkx.d.ts",
@@ -4374,6 +4450,14 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/tex.svelte"
     },
+    "./thanos": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/thanos.svelte"
+    },
+    "./thanos-wordmark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/thanos-wordmark.svelte"
+    },
     "./thealgorithms": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/thealgorithms.svelte"
@@ -4557,6 +4641,10 @@
     "./ubuntu-wordmark": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/u/ubuntu-wordmark.svelte"
+    },
+    "./umami": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/u/umami.svelte"
     },
     "./unifiedmodelinglanguage": {
       "types": "./types/gfwqskkx.d.ts",
