@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/thesvg",
   "type": "module",
-  "version": "1.0.25",
+  "version": "1.0.26",
   "homepage": "https://icon-sets.iconify.design/thesvg/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "MIT",
@@ -6197,6 +6197,10 @@
     "./ideogram": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/i/ideogram.svelte"
+    },
+    "./ideogram-legacy": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/i/ideogram-legacy.svelte"
     },
     "./ieee": {
       "types": "./types/gfwqskkx.d.ts",
