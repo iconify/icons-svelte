@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/thesvg-color",
   "type": "module",
-  "version": "1.0.39",
+  "version": "1.0.40",
   "homepage": "https://icon-sets.iconify.design/thesvg-color/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "MIT",
@@ -8614,9 +8614,17 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/i/icq.svelte"
     },
-    "./ideogram": {
+    "./ideogram-dark": {
       "types": "./types/gfwqskkx.d.ts",
-      "svelte": "./components/i/ideogram.svelte"
+      "svelte": "./components/i/ideogram-dark.svelte"
+    },
+    "./ideogram-legacy": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/i/ideogram-legacy.svelte"
+    },
+    "./ideogram-light": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/i/ideogram-light.svelte"
     },
     "./idira": {
       "types": "./types/gfwqskkx.d.ts",
@@ -18210,6 +18218,14 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/sure.svelte"
     },
+    "./surething-dark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/surething-dark.svelte"
+    },
+    "./surething-light": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/surething-light.svelte"
+    },
     "./surfshark": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/surfshark.svelte"
@@ -21166,6 +21182,14 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/x/xbox.svelte"
     },
+    "./xcircle-dark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/x/xcircle-dark.svelte"
+    },
+    "./xcircle-light": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/x/xcircle-light.svelte"
+    },
     "./xcode": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/x/xcode.svelte"
@@ -21717,6 +21741,10 @@
     "./glincker-light": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/g/glincker-light.svelte"
+    },
+    "./ideogram": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/i/ideogram.svelte"
     },
     "./mastra": {
       "types": "./types/gfwqskkx.d.ts",
