@@ -1,0 +1,17 @@
+<script>
+import Icon from '@iconify/css-svelte';
+import '../../css/d/dt0cm9dhy.css';
+import '../../css/x/x7f8rwjla.css';
+import '../../css/d/dikj348wq.css';
+import '../../css/v/vrznc97gk.css';
+import '../../css/s/s84fmxu4z.css';
+import '../../css/e/edfovtbvg.css';
+import '../../css/a/ais5cr3rh.css';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="dt0cm9dhy"><path class="x7f8rwjla"/><path class="dikj348wq"/><path class="vrznc97gk"/><path class="s84fmxu4z"/><path class="edfovtbvg"/><path class="ais5cr3rh"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="iconaut:table-dictionary" {...props}></Icon>

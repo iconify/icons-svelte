@@ -1,0 +1,15 @@
+<script>
+import Icon from '@iconify/css-svelte';
+import '../../css/d/dt0cm9dhy.css';
+import '../../css/i/iudsowf_a.css';
+import '../../css/n/nneg-1bsh.css';
+import '../../css/r/rzs_qcc-b.css';
+import '../../css/d/dob9apdat.css';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="dt0cm9dhy"><path class="iudsowf_a"/><path class="nneg-1bsh"/><path class="rzs_qcc-b"/><path class="dob9apdat"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="iconaut:decimal-decrease" {...props}></Icon>

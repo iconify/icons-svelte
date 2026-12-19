@@ -1,0 +1,15 @@
+<script>
+import Icon from '@iconify/css-svelte';
+import '../../css/d/dt0cm9dhy.css';
+import '../../css/o/oqf8l1t2k.css';
+import '../../css/l/lyobr0b6f.css';
+import '../../css/r/roniaxb7d.css';
+import '../../css/x/xkwmx0bja.css';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="dt0cm9dhy"><path class="oqf8l1t2k"/><path class="lyobr0b6f"/><path class="roniaxb7d"/><path class="xkwmx0bja"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="iconaut:circle-dollar-sign-off" {...props}></Icon>
