@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/tabler",
   "type": "module",
-  "version": "1.0.32",
+  "version": "1.0.33",
   "homepage": "https://icon-sets.iconify.design/tabler/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "MIT",
@@ -2238,6 +2238,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/barcode.svelte"
     },
+    "./barcode-bars": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/barcode-bars.svelte"
+    },
     "./barcode-off": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/barcode-off.svelte"
@@ -2961,6 +2965,10 @@
     "./book-2-filled": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/book-2-filled.svelte"
+    },
+    "./book-ai": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/book-ai.svelte"
     },
     "./book-clone": {
       "types": "./types/gfwqskkx.d.ts",
@@ -5753,6 +5761,10 @@
     "./calendar": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/calendar.svelte"
+    },
+    "./calendar-ai": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/calendar-ai.svelte"
     },
     "./calendar-bolt": {
       "types": "./types/gfwqskkx.d.ts",
@@ -9938,6 +9950,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/d/database.svelte"
     },
+    "./database-ai": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/database-ai.svelte"
+    },
     "./database-bolt": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/d/database-bolt.svelte"
@@ -12038,6 +12054,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/e/eye-exclamation.svelte"
     },
+    "./eye-file": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/e/eye-file.svelte"
+    },
     "./eye-filled": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/e/eye-filled.svelte"
@@ -12393,6 +12413,10 @@
     "./file-export": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-export.svelte"
+    },
+    "./file-eye": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-eye.svelte"
     },
     "./file-filled": {
       "types": "./types/gfwqskkx.d.ts",
@@ -16702,6 +16726,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/l/list.svelte"
     },
+    "./list-ai": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/l/list-ai.svelte"
+    },
     "./list-check": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/l/list-check.svelte"
@@ -18934,6 +18962,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/multiplier-2x.svelte"
     },
+    "./muscle-bicep": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/muscle-bicep.svelte"
+    },
     "./mushroom": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/mushroom.svelte"
@@ -18949,6 +18981,10 @@
     "./music": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/music.svelte"
+    },
+    "./music-ai": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/music-ai.svelte"
     },
     "./music-bolt": {
       "types": "./types/gfwqskkx.d.ts",
@@ -19277,6 +19313,10 @@
     "./notes": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/n/notes.svelte"
+    },
+    "./notes-ai": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/n/notes-ai.svelte"
     },
     "./notes-filled": {
       "types": "./types/gfwqskkx.d.ts",
@@ -21618,6 +21658,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/pyramid-plus.svelte"
     },
+    "./qr-code-frame": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/q/qr-code-frame.svelte"
+    },
     "./qrcode": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/q/qrcode.svelte"
@@ -22177,6 +22221,10 @@
     "./robot": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/robot.svelte"
+    },
+    "./robot-ai": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/robot-ai.svelte"
     },
     "./robot-face": {
       "types": "./types/gfwqskkx.d.ts",
@@ -22801,6 +22849,10 @@
     "./selector": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/selector.svelte"
+    },
+    "./selector-off": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/selector-off.svelte"
     },
     "./self-hosting": {
       "types": "./types/gfwqskkx.d.ts",
@@ -25490,6 +25542,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/table.svelte"
     },
+    "./table-ai": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/table-ai.svelte"
+    },
     "./table-alias": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/table-alias.svelte"
@@ -25925,6 +25981,10 @@
     "./terminal-2-filled": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/terminal-2-filled.svelte"
+    },
+    "./terminal-ai": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/terminal-ai.svelte"
     },
     "./test": {
       "types": "./types/gfwqskkx.d.ts",
@@ -26846,6 +26906,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/u/user.svelte"
     },
+    "./user-ai": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/u/user-ai.svelte"
+    },
     "./user-bitcoin": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/u/user-bitcoin.svelte"
@@ -26997,6 +27061,10 @@
     "./users": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/u/users.svelte"
+    },
+    "./users-ai": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/u/users-ai.svelte"
     },
     "./users-bolt": {
       "types": "./types/gfwqskkx.d.ts",
@@ -27741,6 +27809,10 @@
     "./world": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/w/world.svelte"
+    },
+    "./world-ai": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/w/world-ai.svelte"
     },
     "./world-bolt": {
       "types": "./types/gfwqskkx.d.ts",
