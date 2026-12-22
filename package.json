@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/vscode-icons",
   "type": "module",
-  "version": "1.0.83",
+  "version": "1.0.84",
   "homepage": "https://icon-sets.iconify.design/vscode-icons/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "MIT",
@@ -121,6 +121,10 @@
     "./file-type-allure": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-allure.svelte"
+    },
+    "./file-type-amplify": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-amplify.svelte"
     },
     "./file-type-android": {
       "types": "./types/gfwqskkx.d.ts",
@@ -357,6 +361,10 @@
     "./file-type-binary": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-binary.svelte"
+    },
+    "./file-type-binary-ninja": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-binary-ninja.svelte"
     },
     "./file-type-biome": {
       "types": "./types/gfwqskkx.d.ts",
@@ -2642,6 +2650,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-light-toon.svelte"
     },
+    "./file-type-light-travis": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-light-travis.svelte"
+    },
     "./file-type-light-tree": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-light-tree.svelte"
@@ -3033,6 +3045,10 @@
     "./file-type-neon": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-neon.svelte"
+    },
+    "./file-type-nes": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-nes.svelte"
     },
     "./file-type-nest-adapter-js": {
       "types": "./types/gfwqskkx.d.ts",
@@ -5250,6 +5266,14 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-type-adonisjs-opened.svelte"
     },
+    "./folder-type-agents": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-agents.svelte"
+    },
+    "./folder-type-agents-opened": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-agents-opened.svelte"
+    },
     "./folder-type-alpine": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-type-alpine.svelte"
@@ -5257,6 +5281,14 @@
     "./folder-type-alpine-opened": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-type-alpine-opened.svelte"
+    },
+    "./folder-type-amplify": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-amplify.svelte"
+    },
+    "./folder-type-amplify-opened": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-amplify-opened.svelte"
     },
     "./folder-type-android": {
       "types": "./types/gfwqskkx.d.ts",
@@ -6130,6 +6162,14 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-type-library-opened.svelte"
     },
+    "./folder-type-light-agents": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-light-agents.svelte"
+    },
+    "./folder-type-light-agents-opened": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-light-agents-opened.svelte"
+    },
     "./folder-type-light-alpine": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-type-light-alpine.svelte"
@@ -6305,6 +6345,14 @@
     "./folder-type-light-tanstack-opened": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-type-light-tanstack-opened.svelte"
+    },
+    "./folder-type-light-travis": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-light-travis.svelte"
+    },
+    "./folder-type-light-travis-opened": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-light-travis-opened.svelte"
     },
     "./folder-type-light-viteplus": {
       "types": "./types/gfwqskkx.d.ts",
