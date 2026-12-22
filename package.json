@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/lucide",
   "type": "module",
-  "version": "1.0.101",
+  "version": "1.0.102",
   "homepage": "https://icon-sets.iconify.design/lucide/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "ISC",
@@ -4566,6 +4566,14 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/l/laptop-minimal-check.svelte"
     },
+    "./laptop-minimal-off": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/l/laptop-minimal-off.svelte"
+    },
+    "./laptop-minimal-x": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/l/laptop-minimal-x.svelte"
+    },
     "./laser": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/l/laser.svelte"
@@ -4673,6 +4681,10 @@
     "./leather": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/l/leather.svelte"
+    },
+    "./leather-off": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/l/leather-off.svelte"
     },
     "./lectern": {
       "types": "./types/gfwqskkx.d.ts",
@@ -5986,6 +5998,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/paperclip.svelte"
     },
+    "./parallelogram": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/parallelogram.svelte"
+    },
     "./parasol": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/parasol.svelte"
@@ -6877,6 +6893,10 @@
     "./search-large": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/search-large.svelte"
+    },
+    "./search-plus": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/search-plus.svelte"
     },
     "./search-slash": {
       "types": "./types/gfwqskkx.d.ts",
