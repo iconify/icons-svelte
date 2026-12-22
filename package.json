@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/thesvg-color",
   "type": "module",
-  "version": "1.0.40",
+  "version": "1.0.41",
   "homepage": "https://icon-sets.iconify.design/thesvg-color/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "MIT",
@@ -710,6 +710,14 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/a/alltrails.svelte"
     },
+    "./ally-bank-dark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/a/ally-bank-dark.svelte"
+    },
+    "./ally-bank-light": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/a/ally-bank-light.svelte"
+    },
     "./almalinux": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/a/almalinux.svelte"
@@ -758,17 +766,29 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/a/alwaysdata.svelte"
     },
-    "./amazon": {
+    "./amazon-dark": {
       "types": "./types/gfwqskkx.d.ts",
-      "svelte": "./components/a/amazon.svelte"
+      "svelte": "./components/a/amazon-dark.svelte"
     },
     "./amazon-fire-tv": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/a/amazon-fire-tv.svelte"
     },
-    "./amazon-kindle": {
+    "./amazon-icon": {
       "types": "./types/gfwqskkx.d.ts",
-      "svelte": "./components/a/amazon-kindle.svelte"
+      "svelte": "./components/a/amazon-icon.svelte"
+    },
+    "./amazon-kindle-dark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/a/amazon-kindle-dark.svelte"
+    },
+    "./amazon-kindle-light": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/a/amazon-kindle-light.svelte"
+    },
+    "./amazon-light": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/a/amazon-light.svelte"
     },
     "./amazon-music": {
       "types": "./types/gfwqskkx.d.ts",
@@ -9161,6 +9181,10 @@
     "./jaguar-legacy-light": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/j/jaguar-legacy-light.svelte"
+    },
+    "./jaldilo": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/j/jaldilo.svelte"
     },
     "./jameson": {
       "types": "./types/gfwqskkx.d.ts",
@@ -21717,6 +21741,14 @@
     "./zyte": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/z/zyte.svelte"
+    },
+    "./amazon": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/a/amazon.svelte"
+    },
+    "./amazon-kindle": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/a/amazon-kindle.svelte"
     },
     "./circleci": {
       "types": "./types/gfwqskkx.d.ts",
