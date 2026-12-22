@@ -1,11 +1,23 @@
 {
   "name": "@iconify-svelte/selfhst",
   "type": "module",
-  "version": "1.0.43",
+  "version": "1.0.44",
   "homepage": "https://icon-sets.iconify.design/selfhst/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "CC-BY-4.0",
   "exports": {
+    "./1337x": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/1/1337x.svelte"
+    },
+    "./1337x-dark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/1/1337x-dark.svelte"
+    },
+    "./1337x-light": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/1/1337x-light.svelte"
+    },
     "./1panel": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/1/1panel.svelte"
@@ -605,6 +617,18 @@
     "./alexandrie-light": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/a/alexandrie-light.svelte"
+    },
+    "./algosec": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/a/algosec.svelte"
+    },
+    "./algosec-dark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/a/algosec-dark.svelte"
+    },
+    "./algosec-light": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/a/algosec-light.svelte"
     },
     "./aliasvault": {
       "types": "./types/gfwqskkx.d.ts",
@@ -2621,6 +2645,18 @@
     "./bludit-light": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/bludit-light.svelte"
+    },
+    "./bluecat-networks": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/bluecat-networks.svelte"
+    },
+    "./bluecat-networks-dark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/bluecat-networks-dark.svelte"
+    },
+    "./bluecat-networks-light": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/bluecat-networks-light.svelte"
     },
     "./bluesky": {
       "types": "./types/gfwqskkx.d.ts",
@@ -14114,6 +14150,18 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/l/lunasea-light.svelte"
     },
+    "./lychee": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/l/lychee.svelte"
+    },
+    "./lychee-dark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/l/lychee-dark.svelte"
+    },
+    "./lychee-light": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/l/lychee-light.svelte"
+    },
     "./lyft": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/l/lyft.svelte"
@@ -14853,6 +14901,18 @@
     "./medusa-light": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/medusa-light.svelte"
+    },
+    "./meduzavpn": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/meduzavpn.svelte"
+    },
+    "./meduzavpn-dark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/meduzavpn-dark.svelte"
+    },
+    "./meduzavpn-light": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/meduzavpn-light.svelte"
     },
     "./meelo": {
       "types": "./types/gfwqskkx.d.ts",
@@ -16406,6 +16466,18 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/mxroute-light.svelte"
     },
+    "./myanonamouse": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/myanonamouse.svelte"
+    },
+    "./myanonamouse-dark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/myanonamouse-dark.svelte"
+    },
+    "./myanonamouse-light": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/myanonamouse-light.svelte"
+    },
     "./mydrive": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/mydrive.svelte"
@@ -17253,6 +17325,18 @@
     "./nezha-light": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/n/nezha-light.svelte"
+    },
+    "./nference": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/n/nference.svelte"
+    },
+    "./nference-dark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/n/nference-dark.svelte"
+    },
+    "./nference-light": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/n/nference-light.svelte"
     },
     "./nforwardauth": {
       "types": "./types/gfwqskkx.d.ts",
