@@ -5,10 +5,14 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="qxb1eforw"/><path class="x_os-4btz"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="qxb1eforw"/><path class="kmvpjgqdq"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:university-duocolor" {...props}></Icon>
 <style>
+:global(.kmvpjgqdq) {
+  d: path("m20 6l-7.649 2.868a1 1 0 0 1-.702 0L4 6l7.649-2.868a1 1 0 0 1 .702 0zM3 21h18M20 6v3");
+}
+
 :global(.nrj6p8qat) {
   fill: none;
   stroke: currentColor;
@@ -20,10 +24,6 @@ const content = `<g class="nrj6p8qat"><path class="qxb1eforw"/><path class="x_os
 :global(.qxb1eforw) {
   stroke-opacity: 0.4;
   d: path("M6 12v5m4-5v5m4-5v5m4-5v5");
-}
-
-:global(.x_os-4btz) {
-  d: path("m20 6l-8 3l-8-3l8-3zM3 21h18M20 6v3");
 }
 
 </style>

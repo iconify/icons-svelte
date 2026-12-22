@@ -5,10 +5,14 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="rrgtqqgqc"/><path class="v2agifbex"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="rrgtqqgqc"/><path class="eoiktbb9d"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:graduation-cap-duocolor" {...props}></Icon>
 <style>
+:global(.eoiktbb9d) {
+  d: path("m20 10l-7.553 3.776a1 1 0 0 1-.894 0L4 10l7.553-3.776a1 1 0 0 1 .894 0zM8 12v4c0 1.105 1.79 2 4 2s4-.895 4-2v-4");
+}
+
 :global(.nrj6p8qat) {
   fill: none;
   stroke: currentColor;
@@ -20,10 +24,6 @@ const content = `<g class="nrj6p8qat"><path class="rrgtqqgqc"/><path class="v2ag
 :global(.rrgtqqgqc) {
   stroke-opacity: 0.4;
   d: path("M20 10v5");
-}
-
-:global(.v2agifbex) {
-  d: path("m20 10l-8 4l-8-4l8-4zM8 12v4c0 1.105 1.79 2 4 2s4-.895 4-2v-4");
 }
 
 </style>

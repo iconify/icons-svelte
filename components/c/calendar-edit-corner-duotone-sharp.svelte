@@ -5,26 +5,26 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path class="rczhf1b7h"/><path class="lun46mbvz"/></g>`;
+const content = `<g class="ft5dv1b6b"><path class="f9e989bvz"/><path class="ehhpxubbp"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:calendar-edit-corner-duotone-sharp" {...props}></Icon>
 <style>
-:global(.ft5dv1b6b) {
-  fill: none;
-}
-
-:global(.lun46mbvz) {
+:global(.ehhpxubbp) {
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M9 21H4V5h16v4M8 3v2m8-2v2M4 9h16m-7 12v-3l5-5l3 3l-5 5Z");
+  d: path("M10 21H4V5h16v4M4 9h16M8 3v2m8-2v2m-2 16v-3l4-4l3 3l-4 4Z");
 }
 
-:global(.rczhf1b7h) {
+:global(.f9e989bvz) {
   fill: currentColor;
   fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
-  d: path("M9 9v12H4V9Zm4 9l5-5l3 3l-5 5h-3Z");
+  d: path("M20 5v4l-1 .015l-2.739 1.375a4 4 0 0 0-1.093.778l-4 4A4 4 0 0 0 10 18v3H4V5Zm-6 13l4-4l3 3l-4 4h-3Z");
+}
+
+:global(.ft5dv1b6b) {
+  fill: none;
 }
 
 </style>

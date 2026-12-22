@@ -5,15 +5,10 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="e906b4bdd"/><path class="qravvf8eg"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="phl1oub2d"/><path class="p9b7pobgk"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:folder-warning-corner-duocolor-round" {...props}></Icon>
 <style>
-:global(.e906b4bdd) {
-  stroke-opacity: 0.4;
-  d: path("M17 14v4m0 3h.01");
-}
-
 :global(.nrj6p8qat) {
   fill: none;
   stroke: currentColor;
@@ -22,8 +17,13 @@ const content = `<g class="nrj6p8qat"><path class="e906b4bdd"/><path class="qrav
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-:global(.qravvf8eg) {
-  d: path("M12 6h7a2 2 0 0 1 2 2M8 20H7a4 4 0 0 1-4-4V6a2 2 0 0 1 2-2h5l2 2");
+:global(.p9b7pobgk) {
+  d: path("M14 20H7a4 4 0 0 1-4-4V6a2 2 0 0 1 2-2h5l2 2h5a4 4 0 0 1 4 4v1.535");
+}
+
+:global(.phl1oub2d) {
+  stroke-opacity: 0.4;
+  d: path("M18 15v3m0 3h.01");
 }
 
 </style>

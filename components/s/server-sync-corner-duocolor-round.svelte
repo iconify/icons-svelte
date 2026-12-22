@@ -5,17 +5,13 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="bl-x8sbwt"/><path class="hx04j0k6h"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="c4-1049wg"/><path class="uy8r24b9s"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:server-sync-corner-duocolor-round" {...props}></Icon>
 <style>
-:global(.bl-x8sbwt) {
+:global(.c4-1049wg) {
   stroke-opacity: 0.4;
-  d: path("M21 19a4.472 4.472 0 0 1-8 0m3 0h-3v3m0-6a4.472 4.472 0 0 1 8 0m-3 0h3v-3");
-}
-
-:global(.hx04j0k6h) {
-  d: path("M3 7a3 3 0 0 1 3-3h12a3 3 0 0 1 0 6H6a3 3 0 0 1-3-3m6 13H6a3 3 0 0 1 0-6h3M7 7h.01M7 17h.01");
+  d: path("M21 20a3.605 3.605 0 0 1-6 0m2 0h-2v2m0-6a3.605 3.605 0 0 1 6 0m-2 0h2v-2");
 }
 
 :global(.nrj6p8qat) {
@@ -24,6 +20,10 @@ const content = `<g class="nrj6p8qat"><path class="bl-x8sbwt"/><path class="hx04
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+:global(.uy8r24b9s) {
+  d: path("M12 4h6a3 3 0 1 1 0 6H6a3 3 0 1 1 0-6zm-1 16H6a3 3 0 1 1 0-6h5.128M7 7zm0 10z");
 }
 
 </style>

@@ -5,14 +5,10 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="nvyn6ibbt"/><path class="ggg8arb0z"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="nvyn6ibbt"/><path class="osklnwbcc"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:house-thermometer-corner-duocolor" {...props}></Icon>
 <style>
-:global(.ggg8arb0z) {
-  d: path("M8 21H6a2 2 0 0 1-2-2v-8.092a2 2 0 0 1 .683-1.506l6-5.25a2 2 0 0 1 2.634 0L17.714 8");
-}
-
 :global(.nrj6p8qat) {
   fill: none;
   stroke: currentColor;
@@ -24,6 +20,10 @@ const content = `<g class="nrj6p8qat"><path class="nvyn6ibbt"/><path class="ggg8
 :global(.nvyn6ibbt) {
   stroke-opacity: 0.4;
   d: path("M17 12a1.5 1.5 0 0 1 1.5 1.5v3.373A2.25 2.25 0 0 1 17 20.8m0-8.8a1.5 1.5 0 0 0-1.5 1.5v3.373A2.25 2.25 0 0 0 17 20.8");
+}
+
+:global(.osklnwbcc) {
+  d: path("M10.918 21H6a2 2 0 0 1-2-2v-8.092c0-.577.249-1.126.683-1.506l6-5.25a2 2 0 0 1 2.634 0l3.593 3.144");
 }
 
 </style>

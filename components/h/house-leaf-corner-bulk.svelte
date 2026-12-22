@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="cuyn6tgcc"><path class="fx2-nmbdp"/><path class="u6guqe5hw"/></g>`;
+const content = `<g class="cuyn6tgcc"><path class="pq4lqyxou"/><path class="u6guqe5hw"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:house-leaf-corner-bulk" {...props}></Icon>
 <style>
@@ -13,9 +13,9 @@ const content = `<g class="cuyn6tgcc"><path class="fx2-nmbdp"/><path class="u6gu
   fill: currentColor;
 }
 
-:global(.fx2-nmbdp) {
+:global(.pq4lqyxou) {
   fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
-  d: path("M17.714 9H10a.997.997 0 0 0-1 1v11a1 1 0 0 1-1 1H6a3 3 0 0 1-3-3v-8.092c0-.866.373-1.689 1.024-2.258l6-5.25a3 3 0 0 1 3.952 0l4.397 3.847A1.001 1.001 0 0 1 17.714 9");
+  d: path("m10.322 17.301l-.311 3.389C10 20.793 10 20.897 10 21a1 1 0 0 1-1 1H6a3 3 0 0 1-3-3v-8.092c0-.865.374-1.689 1.024-2.258l6-5.251a3.004 3.004 0 0 1 3.951 0l6.001 5.25c.273.24.501.527.672.848a1 1 0 0 1-.94 1.468c-1.368-.077-2.759.006-4.082.383c-2.081.579-3.908 1.833-4.794 3.844a6.1 6.1 0 0 0-.508 2.081z");
 }
 
 :global(.u6guqe5hw) {

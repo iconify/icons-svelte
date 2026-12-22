@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path class="wg-b82bmf"/><path class="hub8-p0qv"/></g>`;
+const content = `<g class="ft5dv1b6b"><path class="wg-b82bmf"/><path class="xoshmmb3x"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:window-check-corner-duotone" {...props}></Icon>
 <style>
@@ -13,18 +13,18 @@ const content = `<g class="ft5dv1b6b"><path class="wg-b82bmf"/><path class="hub8
   fill: none;
 }
 
-:global(.hub8-p0qv) {
-  stroke: currentColor;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M3 8V6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2M8 20H5a2 2 0 0 1-2-2V8m0 0h18m-8 9l3 3l5-6");
-}
-
 :global(.wg-b82bmf) {
   fill: currentColor;
   fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
   d: path("M3 8V6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2Z");
+}
+
+:global(.xoshmmb3x) {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M11.127 20H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6M3 8h18m-6 10l2 2l4-4");
 }
 
 </style>

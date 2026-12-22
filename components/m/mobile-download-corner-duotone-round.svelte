@@ -5,26 +5,26 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path class="om_v6ns4f"/><path class="e7utdls-x"/></g>`;
+const content = `<g class="ft5dv1b6b"><path class="pd4f32_9n"/><path class="wwj0ixbvw"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:mobile-download-corner-duotone-round" {...props}></Icon>
 <style>
-:global(.e7utdls-x) {
-  stroke: currentColor;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M3 12V7a4 4 0 0 1 4-4h2a4 4 0 0 1 4 4v3m-3 11H7a4 4 0 0 1-4-4v-5m11 6l3 3l3-3m-3 3v-8");
-}
-
 :global(.ft5dv1b6b) {
   fill: none;
 }
 
-:global(.om_v6ns4f) {
+:global(.pd4f32_9n) {
   fill: currentColor;
   fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
-  d: path("M13 10a3 3 0 0 0-3 3v8H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4h2a4 4 0 0 1 4 4Z");
+  d: path("m12.014 13.344l-.014.005l-.773 3.302a4.01 4.01 0 0 0 .341 3.416A3.98 3.98 0 0 1 9 21H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4h2a4 4 0 0 1 4 4v6.344Z");
+}
+
+:global(.wwj0ixbvw) {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M11.541 20.09A4 4 0 0 1 9 21H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4h2a4 4 0 0 1 4 4v6.344M15 18l3 3l3-3m-3 3v-6");
 }
 
 </style>

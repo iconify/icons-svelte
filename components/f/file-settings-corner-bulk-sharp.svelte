@@ -5,17 +5,17 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="cuyn6tgcc"><path class="bjexm-byy"/><path class="w41bzibqw"/></g>`;
+const content = `<g class="cuyn6tgcc"><path class="r1s0e5bmb"/><path class="w41bzibqw"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:file-settings-corner-bulk-sharp" {...props}></Icon>
 <style>
-:global(.bjexm-byy) {
-  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
-  d: path("M13 2c.265 0 .52.105.707.293l6 6A1 1 0 0 1 19 10h-9v11a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1Zm0 6h4l-4-4Z");
-}
-
 :global(.cuyn6tgcc) {
   fill: currentColor;
+}
+
+:global(.r1s0e5bmb) {
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M13 2c.265 0 .52.105.707.293l6 6A1 1 0 0 1 19 10h-1.785c-.122 0-.244-.007-.366-.002a3.05 3.05 0 0 0-1.376.413a2.96 2.96 0 0 0-1.017.989c-.089.142-.212.26-.358.342c-.232.129-.389.247-.677.257a3 3 0 0 0-1.885.758a3 3 0 0 0-.96 1.72l-.045 4.505V19a2.95 2.95 0 0 0 .401 1.5a.998.998 0 0 1-.866 1.5H5a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1Zm4 6l-4-4v4Z");
 }
 
 :global(.w41bzibqw) {

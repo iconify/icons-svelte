@@ -5,17 +5,17 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="mx73lcb8b"/><path class="kskc15b9j"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="baocbuc3c"/><path class="kskc15b9j"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:lock-search-duocolor-sharp" {...props}></Icon>
 <style>
-:global(.kskc15b9j) {
-  d: path("M4 9h16v12H4Zm4 0V7a4 4 0 1 1 8 0v2");
+:global(.baocbuc3c) {
+  stroke-opacity: 0.4;
+  d: path("M9 14.5a2.5 2.5 0 1 0 5 0a2.5 2.5 0 0 0-5 0m4.268 1.768L15 18");
 }
 
-:global(.mx73lcb8b) {
-  stroke-opacity: 0.4;
-  d: path("M9 14a2 2 0 1 0 4 0a2 2 0 0 0-4 0m4 2l2 2");
+:global(.kskc15b9j) {
+  d: path("M4 9h16v12H4Zm4 0V7a4 4 0 1 1 8 0v2");
 }
 
 :global(.nrj6p8qat) {

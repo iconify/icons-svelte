@@ -5,12 +5,12 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="yv0shlb-w"/><path class="ftt-5_b7x"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="tk5lf8bih"/><path class="c0dxonbij"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:package-minus-corner-duocolor" {...props}></Icon>
 <style>
-:global(.ftt-5_b7x) {
-  d: path("M4 8v10a2 2 0 0 0 2 2h2M4 8l1-2c.613-1.226 1.387-2 2-2h10c.613 0 1.387.774 2 2l1 2M4 8h16");
+:global(.c0dxonbij) {
+  d: path("M4 8v10a2 2 0 0 0 2 2h5.535M20 13V8M4 8l1-2c.613-1.226 1.387-2 2-2h10c.613 0 1.387.774 2 2l1 2M4 8h16");
 }
 
 :global(.nrj6p8qat) {
@@ -21,9 +21,9 @@ const content = `<g class="nrj6p8qat"><path class="yv0shlb-w"/><path class="ftt-
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-:global(.yv0shlb-w) {
+:global(.tk5lf8bih) {
   stroke-opacity: 0.4;
-  d: path("M13 16h8");
+  d: path("M15 17h6");
 }
 
 </style>

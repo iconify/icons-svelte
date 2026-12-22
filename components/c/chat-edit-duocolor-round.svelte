@@ -5,17 +5,17 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="ie-2moblz"/><path class="kp3dedlav"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="mo7sa9bkc"/><path class="kp3dedlav"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:chat-edit-duocolor-round" {...props}></Icon>
 <style>
-:global(.ie-2moblz) {
-  stroke-opacity: 0.4;
-  d: path("M9 13v-2l4-4l2 2l-4 4Z");
-}
-
 :global(.kp3dedlav) {
   d: path("M12 17H9c-1.28 0-2.36.36-3 1l-1 1c-.738.738-2-.524-2-2V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4v6a4 4 0 0 1-4 4z");
+}
+
+:global(.mo7sa9bkc) {
+  stroke-opacity: 0.4;
+  d: path("M9 13v-2l3.293-3.293a1 1 0 0 1 1.414 0l.586.586a1 1 0 0 1 0 1.414L11 13z");
 }
 
 :global(.nrj6p8qat) {

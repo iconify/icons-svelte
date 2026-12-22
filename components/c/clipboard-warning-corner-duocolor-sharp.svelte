@@ -5,25 +5,25 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="e906b4bdd"/><path class="l9hk-5x4f"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="phl1oub2d"/><path class="ycu4p460g"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:clipboard-warning-corner-duocolor-sharp" {...props}></Icon>
 <style>
-:global(.e906b4bdd) {
-  stroke-opacity: 0.4;
-  d: path("M17 14v4m0 3h.01");
-}
-
-:global(.l9hk-5x4f) {
-  d: path("M9 5H5v16h4M19 9V5h-4M9 5V3h6v2M9 5v2h6V5");
-}
-
 :global(.nrj6p8qat) {
   fill: none;
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+:global(.phl1oub2d) {
+  stroke-opacity: 0.4;
+  d: path("M18 15v3m0 3h.01");
+}
+
+:global(.ycu4p460g) {
+  d: path("M9 5H5v16h9m5-10V5h-4M9 5V3h6v2M9 5v2h6V5");
 }
 
 </style>

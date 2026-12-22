@@ -5,12 +5,13 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="wug0h-ben"/><path class="ijvtaobwr"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="a1mbuxbpb"/><path class="yenjffbsp"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:note-pin-corner-duocolor" {...props}></Icon>
 <style>
-:global(.ijvtaobwr) {
-  d: path("M8 20H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2");
+:global(.a1mbuxbpb) {
+  stroke-opacity: 0.4;
+  d: path("M17 21c-1.5-1-3-3-3-5a3 3 0 0 1 6 0c0 2-1.5 4-3 5m0-5h.01");
 }
 
 :global(.nrj6p8qat) {
@@ -21,9 +22,8 @@ const content = `<g class="nrj6p8qat"><path class="wug0h-ben"/><path class="ijvt
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-:global(.wug0h-ben) {
-  stroke-opacity: 0.4;
-  d: path("M15 13h4v3l1 1c.369.369.369 1 0 1h-6c-.369 0-.369-.631 0-1l1-1zm-1 0h6m-3 5v3");
+:global(.yenjffbsp) {
+  d: path("M10.552 20H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3.291");
 }
 
 </style>

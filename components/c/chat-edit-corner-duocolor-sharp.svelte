@@ -5,12 +5,12 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="vniq9i6ae"/><path class="n--a33byg"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="nx4e6--5o"/><path class="gyvy_5l_x"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:chat-edit-corner-duocolor-sharp" {...props}></Icon>
 <style>
-:global(.n--a33byg) {
-  d: path("M9 17H7l-4 4V3h18v6");
+:global(.gyvy_5l_x) {
+  d: path("M10 17H7l-4 4V3h18v7.535");
 }
 
 :global(.nrj6p8qat) {
@@ -21,9 +21,9 @@ const content = `<g class="nrj6p8qat"><path class="vniq9i6ae"/><path class="n--a
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-:global(.vniq9i6ae) {
+:global(.nx4e6--5o) {
   stroke-opacity: 0.4;
-  d: path("M13 21v-3l5-5l3 3l-5 5Z");
+  d: path("M14 21v-3l4-4l3 3l-4 4Z");
 }
 
 </style>

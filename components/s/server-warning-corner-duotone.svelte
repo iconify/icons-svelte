@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path class="y3t8k7w2v"/><path class="k0fivobyi"/></g>`;
+const content = `<g class="ft5dv1b6b"><path class="knxuqaczw"/><path class="us93lzmqh"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:server-warning-corner-duotone" {...props}></Icon>
 <style>
@@ -13,18 +13,18 @@ const content = `<g class="ft5dv1b6b"><path class="y3t8k7w2v"/><path class="k0fi
   fill: none;
 }
 
-:global(.k0fivobyi) {
+:global(.knxuqaczw) {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
+  d: path("M21 6v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2m-7 9v5H5a2 2 0 0 1-2-2v-2a2 2 0 0 1 2-2h9.12a4 4 0 0 0-.12 1");
+}
+
+:global(.us93lzmqh) {
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M3 6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Zm6 14H5a2 2 0 0 1-2-2v-2a2 2 0 0 1 2-2h4M7 7h.01M7 17h.01M17 14v4m0 3h.01");
-}
-
-:global(.y3t8k7w2v) {
-  fill: currentColor;
-  fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
-  d: path("M3 6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Zm6 8v6H5a2 2 0 0 1-2-2v-2a2 2 0 0 1 2-2Z");
+  d: path("M12 4h7a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm2 16H5a2 2 0 0 1-2-2v-2a2 2 0 0 1 2-2h9M7 7zm0 10zm11-2v3m0 3h.01");
 }
 
 </style>

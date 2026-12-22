@@ -5,17 +5,17 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="pm08xrb-a"/>`;
+const content = `<path class="yfg95mbwe"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:note-close-corner-sharp" {...props}></Icon>
 <style>
-:global(.pm08xrb-a) {
+:global(.yfg95mbwe) {
   fill: none;
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M8 20H4V4h16v4m-6 6l6 6m0-6l-6 6");
+  d: path("M12 20H4V4h16v8m-4 4l4 4m0-4l-4 4");
 }
 
 </style>

@@ -5,14 +5,10 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="wx9p5uqgi"/><path class="kgw43-t1y"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="v4l8xqbvq"/><path class="yeb1tlb8q"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:credit-card-clock-corner-duocolor" {...props}></Icon>
 <style>
-:global(.kgw43-t1y) {
-  d: path("M21 9V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h4M3 9h18");
-}
-
 :global(.nrj6p8qat) {
   fill: none;
   stroke: currentColor;
@@ -21,9 +17,13 @@ const content = `<g class="nrj6p8qat"><path class="wx9p5uqgi"/><path class="kgw4
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-:global(.wx9p5uqgi) {
+:global(.v4l8xqbvq) {
   stroke-opacity: 0.4;
-  d: path("M12 17a5 5 0 1 0 10 0a5 5 0 0 0-10 0m5-2v2h2");
+  d: path("M14 18a4 4 0 1 0 8 0a4 4 0 0 0-8 0m4-1v1h1");
+}
+
+:global(.yeb1tlb8q) {
+  d: path("M10 19H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2.016M3 9h18M7 15h3.25");
 }
 
 </style>

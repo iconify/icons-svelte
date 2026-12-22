@@ -5,12 +5,12 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="il6bgobqb"/><path class="cg70mx2mz"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="il6bgobqb"/><path class="adv4gqbng"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:party-popper-duocolor" {...props}></Icon>
 <style>
-:global(.cg70mx2mz) {
-  d: path("M7 9L3 21l12-4c-2 2-10-6-8-8m0 0c2-2 10 6 8 8S5 11 7 9");
+:global(.adv4gqbng) {
+  d: path("M7 9L3.316 20.051a.5.5 0 0 0 .633.633L15 17c-2 2-10-6-8-8m0 0c2-2 10 6 8 8S5 11 7 9");
 }
 
 :global(.il6bgobqb) {

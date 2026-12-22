@@ -5,14 +5,21 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="yd-1klc9r"/>`;
+const content = `<g class="cuyn6tgcc"><path class="g2ye-wb1r"/><path class="x-pjbt76i"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:pencil-alt-bulk-round" {...props}></Icon>
 <style>
-:global(.yd-1klc9r) {
+:global(.cuyn6tgcc) {
   fill: currentColor;
+}
+
+:global(.g2ye-wb1r) {
   fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
   d: path("M3 20v-4c0-.265.105-.52.293-.707l10-10a3.828 3.828 0 0 1 5.414 5.414l-10 10A1 1 0 0 1 8 21H4a1 1 0 0 1-1-1");
+}
+
+:global(.x-pjbt76i) {
+  d: path("m3.293 15.293l10-10a3.828 3.828 0 0 1 5.414 5.414l-10 10A1 1 0 0 1 8 21H4a1 1 0 0 1-1-1v-4c0-.265.105-.52.293-.707M5 19h2.586l9.707-9.707a1.829 1.829 0 0 0-2.586-2.586L5 16.414Z");
 }
 
 </style>

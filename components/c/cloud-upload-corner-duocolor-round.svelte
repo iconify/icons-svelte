@@ -5,12 +5,12 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="nv473kb_y"/><path class="cjcrnhgsj"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="uvg5t9-zi"/><path class="agvs28uua"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:cloud-upload-corner-duocolor-round" {...props}></Icon>
 <style>
-:global(.cjcrnhgsj) {
-  d: path("M7 19A5 5 0 0 1 7 9c1.819-6.366 9.428-6.115 10.79 0");
+:global(.agvs28uua) {
+  d: path("M11 19H7A5 5 0 0 1 7 9c2-7 11-6 11 2");
 }
 
 :global(.nrj6p8qat) {
@@ -21,9 +21,9 @@ const content = `<g class="nrj6p8qat"><path class="nv473kb_y"/><path class="cjcr
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-:global(.nv473kb_y) {
+:global(.uvg5t9-zi) {
   stroke-opacity: 0.4;
-  d: path("m20 16l-3-3l-3 3m3-3v8");
+  d: path("m21 18l-3-3l-3 3m3-3v6");
 }
 
 </style>

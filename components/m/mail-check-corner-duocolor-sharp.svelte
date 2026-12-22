@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="dax2p4b0u"/><path class="epbcczbdi"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="dax2p4b0u"/><path class="fvgfn1hfw"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:mail-check-corner-duocolor-sharp" {...props}></Icon>
 <style>
@@ -14,8 +14,8 @@ const content = `<g class="nrj6p8qat"><path class="dax2p4b0u"/><path class="epbc
   d: path("m15 18l2 2l4-4");
 }
 
-:global(.epbcczbdi) {
-  d: path("M11 19H3V5h18v6M3 5l6 6h6l6-6");
+:global(.fvgfn1hfw) {
+  d: path("M11 19H3V5h18v7M3 5l6 6h6l6-6");
 }
 
 :global(.nrj6p8qat) {

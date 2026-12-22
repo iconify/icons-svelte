@@ -5,17 +5,17 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="h5kb_ojsk"/>`;
+const content = `<path class="tpbb82bpi"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:package-check-corner" {...props}></Icon>
 <style>
-:global(.h5kb_ojsk) {
+:global(.tpbb82bpi) {
   fill: none;
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M4 8v10a2 2 0 0 0 2 2h2M4 8l1-2c.613-1.226 1.387-2 2-2h10c.613 0 1.387.774 2 2l1 2M4 8h16m-7 9l3 3l5-6");
+  d: path("M4 8v10a2 2 0 0 0 2 2h5.127M20 12V8M4 8l1-2c.613-1.226 1.387-2 2-2h10c.613 0 1.387.774 2 2l1 2M4 8h16m-5 10l2 2l4-4");
 }
 
 </style>

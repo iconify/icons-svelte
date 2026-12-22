@@ -5,18 +5,10 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path class="glx2tvjnt"/><path class="d9riiobmy"/></g>`;
+const content = `<g class="ft5dv1b6b"><path class="glx2tvjnt"/><path class="i8jyfxbye"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:window-settings-corner-duotone-sharp" {...props}></Icon>
 <style>
-:global(.d9riiobmy) {
-  stroke: currentColor;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M3 8V4h18v4M8 20H3V8m0 0h18m-7 9a3 3 0 1 0 6 0a3 3 0 0 0-6 0m3-3v-1m2.598 2.5l.866-.5m-.866 3.5l.866.5M17 20v1m-2.598-2.5l-.866.5m.866-3.5l-.866-.5");
-}
-
 :global(.ft5dv1b6b) {
   fill: none;
 }
@@ -25,6 +17,14 @@ const content = `<g class="ft5dv1b6b"><path class="glx2tvjnt"/><path class="d9ri
   fill: currentColor;
   fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
   d: path("M21 4v4H3V4Z");
+}
+
+:global(.i8jyfxbye) {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9.537 20H3V4h18v6.114M3 8h18m-7 9a3 3 0 1 0 6 0a3 3 0 0 0-6 0m3-3v-1m2.598 2.5l.866-.5m-.866 3.5l.866.5M17 20v1m-2.598-2.5l-.866.5m.866-3.5l-.866-.5");
 }
 
 </style>

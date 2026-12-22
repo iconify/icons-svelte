@@ -5,17 +5,17 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="nh-hqubdd"/>`;
+const content = `<path class="u3w1pwbxs"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:chat-check-corner-sharp" {...props}></Icon>
 <style>
-:global(.nh-hqubdd) {
+:global(.u3w1pwbxs) {
   fill: none;
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M9 17H7l-4 4V3h18v6m-8 8l3 3l5-6");
+  d: path("M11 17H7l-4 4V3h18v9m-6 6l2 2l4-4");
 }
 
 </style>

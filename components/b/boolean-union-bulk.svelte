@@ -5,14 +5,21 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="bmpb23bgi"/>`;
+const content = `<g class="cuyn6tgcc"><path class="ek1eos2at"/><path class="gr85el46v"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:boolean-union-bulk" {...props}></Icon>
 <style>
-:global(.bmpb23bgi) {
+:global(.cuyn6tgcc) {
   fill: currentColor;
+}
+
+:global(.ek1eos2at) {
   fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
   d: path("M4 2h10a2 2 0 0 1 2 2v4h4a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2v-4H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2");
+}
+
+:global(.gr85el46v) {
+  d: path("M14 2a2 2 0 0 1 2 2v4h4a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2v-4H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2ZM4 4v10h4a2 2 0 0 1 2 2v4h10V10h-4a2 2 0 0 1-2-2V4Z");
 }
 
 </style>

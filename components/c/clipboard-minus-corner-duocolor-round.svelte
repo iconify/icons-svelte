@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="yv0shlb-w"/><path class="wa4ya8bno"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="tk5lf8bih"/><path class="rtouqckku"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:clipboard-minus-corner-duocolor-round" {...props}></Icon>
 <style>
@@ -17,13 +17,13 @@ const content = `<g class="nrj6p8qat"><path class="yv0shlb-w"/><path class="wa4y
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-:global(.wa4ya8bno) {
-  d: path("M9 5a4 4 0 0 0-4 4v8a4 4 0 0 0 4 4M19 9a4 4 0 0 0-4-4M9 5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2M9 5a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2");
+:global(.rtouqckku) {
+  d: path("M9 5a4 4 0 0 0-4 4v8a4 4 0 0 0 4 4h3.355M19 13V9a4 4 0 0 0-4-4M9 5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2M9 5a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2");
 }
 
-:global(.yv0shlb-w) {
+:global(.tk5lf8bih) {
   stroke-opacity: 0.4;
-  d: path("M13 16h8");
+  d: path("M15 17h6");
 }
 
 </style>

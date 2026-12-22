@@ -5,14 +5,21 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="xo_qyrzvj"/>`;
+const content = `<g class="cuyn6tgcc"><path class="kg8gfus3t"/><path class="x8wjjwbpn"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:columns-bulk-sharp" {...props}></Icon>
 <style>
-:global(.xo_qyrzvj) {
+:global(.cuyn6tgcc) {
   fill: currentColor;
+}
+
+:global(.kg8gfus3t) {
   fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
   d: path("M4 3h6a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1m10 0h6a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1h-6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1");
+}
+
+:global(.x8wjjwbpn) {
+  d: path("M3 20V4a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1m10 0V4a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1h-6a1 1 0 0 1-1-1M5 5v14h4V5Zm10 0v14h4V5Z");
 }
 
 </style>

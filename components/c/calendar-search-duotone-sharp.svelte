@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path class="c__mxzcyr"/><path class="ljqmmzbrg"/></g>`;
+const content = `<g class="ft5dv1b6b"><path class="c__mxzcyr"/><path class="p3ojmikuh"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:calendar-search-duotone-sharp" {...props}></Icon>
 <style>
@@ -19,12 +19,12 @@ const content = `<g class="ft5dv1b6b"><path class="c__mxzcyr"/><path class="ljqm
   fill: none;
 }
 
-:global(.ljqmmzbrg) {
+:global(.p3ojmikuh) {
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M4 5h16v16H4Zm4-2v2m8-2v2M4 9h16M9 14a2 2 0 1 0 4 0a2 2 0 0 0-4 0m4 2l2 2");
+  d: path("M4 5h16v16H4Zm4-2v2m8-2v2M4 9h16M9 14.5a2.5 2.5 0 1 0 5 0a2.5 2.5 0 0 0-5 0m4.268 1.768L15 18");
 }
 
 </style>

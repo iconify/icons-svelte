@@ -5,13 +5,13 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="wbbqp8bsh"/>`;
+const content = `<path class="qh8-dh8on"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:navigation-alt-fill-round" {...props}></Icon>
 <style>
-:global(.wbbqp8bsh) {
+:global(.qh8-dh8on) {
   fill: currentColor;
-  d: path("M17.949 17.684c.13.392.182.805.152 1.217c-.054.772-.399 1.601-1.111 1.98c-.449.24-.983.24-1.437.013l-2-1a3.48 3.48 0 0 0-3.106 0l-2 1a1.56 1.56 0 0 1-1.437-.013c-.712-.379-1.057-1.208-1.111-1.98a3.1 3.1 0 0 1 .152-1.217l4-12a2.055 2.055 0 0 1 3.898 0Z");
+  d: path("M17.888 17.502a2.387 2.387 0 0 1-3.335 2.892l-1.211-.605a3 3 0 0 0-2.684 0l-1.211.605a2.387 2.387 0 0 1-3.335-2.892L9.786 6.479a2.335 2.335 0 0 1 4.428-.001Z");
 }
 
 </style>

@@ -5,13 +5,12 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="fzwh2xuoy"/><path class="pdd69nhds"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="ozn_t7bmd"/><path class="hg1v8j-0b"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:server-search-corner-duocolor" {...props}></Icon>
 <style>
-:global(.fzwh2xuoy) {
-  stroke-opacity: 0.4;
-  d: path("M18 18a2.828 2.828 0 1 1-4-4a2.828 2.828 0 0 1 4 4m0 0l3 3");
+:global(.hg1v8j-0b) {
+  d: path("M12 4h7a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm-.755 16H5a2 2 0 0 1-2-2v-2a2 2 0 0 1 2-2h6.865M7 7zm0 10z");
 }
 
 :global(.nrj6p8qat) {
@@ -22,8 +21,9 @@ const content = `<g class="nrj6p8qat"><path class="fzwh2xuoy"/><path class="pdd6
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-:global(.pdd69nhds) {
-  d: path("M3 6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Zm6 14H5a2 2 0 0 1-2-2v-2a2 2 0 0 1 2-2h4M7 7h.01M7 17h.01");
+:global(.ozn_t7bmd) {
+  stroke-opacity: 0.4;
+  d: path("M20 20a2.828 2.828 0 1 1-4-4a2.828 2.828 0 0 1 4 4m0 0l2 2");
 }
 
 </style>

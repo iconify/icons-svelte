@@ -5,12 +5,12 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="oe7_vcbri"/><path class="i4ft-wb3e"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="oe7_vcbri"/><path class="hinep5g3c"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:tree-pine-duocolor-round" {...props}></Icon>
 <style>
-:global(.i4ft-wb3e) {
-  d: path("m14 7l4 4c.369.369-.262 1-1 1h-2l5 5c.369.369-.262 1-1 1H5c-.738 0-1.369-.631-1-1l5-5H7c-.738 0-1.369-.631-1-1l4-4H7l5-4l5 4z");
+:global(.hinep5g3c) {
+  d: path("m14 7l3.586 3.586A.828.828 0 0 1 17 12h-2l4.586 4.586A.828.828 0 0 1 19 18H5a.828.828 0 0 1-.586-1.414L9 12H7a.828.828 0 0 1-.586-1.414L10 7H9c-.663 0-.956-.835-.438-1.25L10.75 4a2 2 0 0 1 2.498 0l2.19 1.75C15.955 6.166 15.662 7 15 7z");
 }
 
 :global(.nrj6p8qat) {

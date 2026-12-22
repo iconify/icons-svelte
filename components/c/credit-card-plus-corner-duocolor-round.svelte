@@ -5,13 +5,13 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="m0z_pzvrc"/><path class="xw83m5bno"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="h7-t2qbtf"/><path class="vygi7nbqv"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:credit-card-plus-corner-duocolor-round" {...props}></Icon>
 <style>
-:global(.m0z_pzvrc) {
+:global(.h7-t2qbtf) {
   stroke-opacity: 0.4;
-  d: path("M13 17h8m-4-4v8");
+  d: path("M15 18h6m-3-3v6");
 }
 
 :global(.nrj6p8qat) {
@@ -22,8 +22,8 @@ const content = `<g class="nrj6p8qat"><path class="m0z_pzvrc"/><path class="xw83
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-:global(.xw83m5bno) {
-  d: path("M21 9a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v6a4 4 0 0 0 4 4h2M3 9h18");
+:global(.vygi7nbqv) {
+  d: path("M11 19H7a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4v2.535M3 9h18M7 15h4");
 }
 
 </style>

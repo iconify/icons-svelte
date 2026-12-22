@@ -5,17 +5,17 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="dpsf-bb7q"/><path class="is_4m5cif"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="lt_r2cbtz"/><path class="is_4m5cif"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:house-search-duocolor-sharp" {...props}></Icon>
 <style>
-:global(.dpsf-bb7q) {
-  stroke-opacity: 0.4;
-  d: path("M9 13a2 2 0 1 0 4 0a2 2 0 0 0-4 0m4 2l2 2");
-}
-
 :global(.is_4m5cif) {
   d: path("m12 3l8 7v11H4V10z");
+}
+
+:global(.lt_r2cbtz) {
+  stroke-opacity: 0.4;
+  d: path("M9 13.5a2.5 2.5 0 1 0 5 0a2.5 2.5 0 0 0-5 0m4.268 1.768L15 17");
 }
 
 :global(.nrj6p8qat) {

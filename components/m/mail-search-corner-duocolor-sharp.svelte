@@ -5,12 +5,12 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="ozn_t7bmd"/><path class="epbcczbdi"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="ozn_t7bmd"/><path class="coytqccdx"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:mail-search-corner-duocolor-sharp" {...props}></Icon>
 <style>
-:global(.epbcczbdi) {
-  d: path("M11 19H3V5h18v6M3 5l6 6h6l6-6");
+:global(.coytqccdx) {
+  d: path("M11.173 19H3V5h18v6.471M3 5l6 6h6l6-6");
 }
 
 :global(.nrj6p8qat) {

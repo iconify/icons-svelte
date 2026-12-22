@@ -5,13 +5,13 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="vyb_i5bzj"/>`;
+const content = `<path class="o6sgng1tg"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:server-minus-corner-fill" {...props}></Icon>
 <style>
-:global(.vyb_i5bzj) {
+:global(.o6sgng1tg) {
   fill: currentColor;
-  d: path("M5 3h14a3 3 0 0 1 3 3v2a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3m2.01 3H7a1 1 0 0 0 0 2h.01a1 1 0 0 0 0-2M9 21H5a3 3 0 0 1-3-3v-2a3 3 0 0 1 3-3h4a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1m-1.99-5H7a1 1 0 0 0 0 2h.01a1 1 0 0 0 0-2M21 16a1 1 0 0 1 0 2h-8a1 1 0 0 1 0-2Z");
+  d: path("M5 3h14a3 3 0 0 1 3 3v2a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3m2 5a1 1 0 1 0 0-2a1 1 0 0 0 0 2m5.347 13H5a3 3 0 0 1-3-3v-2a3 3 0 0 1 3-3h7.347a1 1 0 0 1 .662 1.749a2.9 2.9 0 0 0-.745 1.015c-.175.388-.265.81-.264 1.236c-.001.426.089.848.264 1.236c.172.388.426.734.745 1.015A.999.999 0 0 1 12.347 21M8 17a1 1 0 1 0-2 0a1 1 0 0 0 2 0m7-1h6a1 1 0 0 1 0 2h-6a1 1 0 0 1 0-2");
 }
 
 </style>

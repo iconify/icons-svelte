@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path class="y5xasbcun"/><path class="lq5qfobdv"/></g>`;
+const content = `<g class="ft5dv1b6b"><path class="k403_5ifs"/><path class="h-c74qyit"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:package-plus-corner-duotone" {...props}></Icon>
 <style>
@@ -13,18 +13,18 @@ const content = `<g class="ft5dv1b6b"><path class="y5xasbcun"/><path class="lq5q
   fill: none;
 }
 
-:global(.lq5qfobdv) {
+:global(.h-c74qyit) {
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M4 8v10a2 2 0 0 0 2 2h2M4 8l1-2c.613-1.226 1.387-2 2-2h10c.613 0 1.387.774 2 2l1 2M4 8h16m-7 9h8m-4-4v8");
+  d: path("M4 8v10a2 2 0 0 0 2 2h5.127M20 11.127V8M4 8l1-2c.613-1.226 1.387-2 2-2h10c.613 0 1.387.774 2 2l1 2M4 8h16m-5 10h6m-3-3v6");
 }
 
-:global(.y5xasbcun) {
+:global(.k403_5ifs) {
   fill: currentColor;
   fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
-  d: path("M5 6c.326-.651 1.15-1.999 2-2h10c.85.001 1.674 1.349 2 2l1 2H4Z");
+  d: path("M5 6c.339-.676 1.145-1.998 2-2h10c.855.002 1.661 1.324 2 2l1 2H4Z");
 }
 
 </style>

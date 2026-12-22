@@ -5,17 +5,12 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="e906b4bdd"/><path class="kgw43-t1y"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="phl1oub2d"/><path class="mq4alx0ch"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:credit-card-warning-corner-duocolor" {...props}></Icon>
 <style>
-:global(.e906b4bdd) {
-  stroke-opacity: 0.4;
-  d: path("M17 14v4m0 3h.01");
-}
-
-:global(.kgw43-t1y) {
-  d: path("M21 9V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h4M3 9h18");
+:global(.mq4alx0ch) {
+  d: path("M14 19H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4.535M3 9h18M7 15h4");
 }
 
 :global(.nrj6p8qat) {
@@ -24,6 +19,11 @@ const content = `<g class="nrj6p8qat"><path class="e906b4bdd"/><path class="kgw4
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+:global(.phl1oub2d) {
+  stroke-opacity: 0.4;
+  d: path("M18 15v3m0 3h.01");
 }
 
 </style>

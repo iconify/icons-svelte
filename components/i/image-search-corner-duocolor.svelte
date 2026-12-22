@@ -5,14 +5,10 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="ozn_t7bmd"/><path class="el2-dfzza"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="ozn_t7bmd"/><path class="x7xqu1j-b"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:image-search-corner-duocolor" {...props}></Icon>
 <style>
-:global(.el2-dfzza) {
-  d: path("M11 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6M3 17l5-5a1.414 1.414 0 0 1 2 0l1 1m3-5a1 1 0 1 0 2 0a1 1 0 0 0-2 0");
-}
-
 :global(.nrj6p8qat) {
   fill: none;
   stroke: currentColor;
@@ -24,6 +20,10 @@ const content = `<g class="nrj6p8qat"><path class="ozn_t7bmd"/><path class="el2-
 :global(.ozn_t7bmd) {
   stroke-opacity: 0.4;
   d: path("M20 20a2.828 2.828 0 1 1-4-4a2.828 2.828 0 0 1 4 4m0 0l2 2");
+}
+
+:global(.x7xqu1j-b) {
+  d: path("M11.471 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6.471M3 16l4-4a1.415 1.415 0 0 1 2 0l2.737 2.737M12 8a1 1 0 1 0 2 0a1 1 0 0 0-2 0");
 }
 
 </style>

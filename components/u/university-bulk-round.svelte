@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="cuyn6tgcc"><path class="edl3hzbmh"/><path class="zr4xd_bgf"/></g>`;
+const content = `<g class="cuyn6tgcc"><path class="ibhlkvbti"/><path class="zr4xd_bgf"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:university-bulk-round" {...props}></Icon>
 <style>
@@ -13,9 +13,9 @@ const content = `<g class="cuyn6tgcc"><path class="edl3hzbmh"/><path class="zr4x
   fill: currentColor;
 }
 
-:global(.edl3hzbmh) {
+:global(.ibhlkvbti) {
   fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
-  d: path("m20.351 6.936l-8 3a1 1 0 0 1-.702 0l-8-3a1 1 0 0 1 0-1.872l8-3a1 1 0 0 1 .702 0l8 3a1 1 0 0 1 0 1.872");
+  d: path("m20.351 6.936l-7.298 2.737a3 3 0 0 1-2.106 0L3.649 6.936a1 1 0 0 1 0-1.872l7.298-2.737a3 3 0 0 1 2.106 0l7.298 2.737a1 1 0 0 1 0 1.872");
 }
 
 :global(.zr4xd_bgf) {

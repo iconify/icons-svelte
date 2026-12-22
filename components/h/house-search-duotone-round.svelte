@@ -5,20 +5,20 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path class="xvfhj-u6p"/><path class="cb1zbm3ij"/></g>`;
+const content = `<g class="ft5dv1b6b"><path class="xvfhj-u6p"/><path class="mt2nh9bxp"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:house-search-duotone-round" {...props}></Icon>
 <style>
-:global(.cb1zbm3ij) {
+:global(.ft5dv1b6b) {
+  fill: none;
+}
+
+:global(.mt2nh9bxp) {
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M12 21H8a4 4 0 0 1-4-4v-5.185a4 4 0 0 1 1.366-3.01l4-3.5a4 4 0 0 1 5.268 0l4 3.5A4 4 0 0 1 20 11.815V17a4 4 0 0 1-4 4zm-3-8a2 2 0 1 0 4 0a2 2 0 0 0-4 0m4 2l2 2");
-}
-
-:global(.ft5dv1b6b) {
-  fill: none;
+  d: path("M12 21H8a4 4 0 0 1-4-4v-5.185a4 4 0 0 1 1.366-3.01l4-3.5a4 4 0 0 1 5.268 0l4 3.5A4 4 0 0 1 20 11.815V17a4 4 0 0 1-4 4zm-3-7.5a2.5 2.5 0 1 0 5 0a2.5 2.5 0 0 0-5 0m4.268 1.768L15 17");
 }
 
 :global(.xvfhj-u6p) {

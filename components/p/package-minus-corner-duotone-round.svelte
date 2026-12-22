@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path class="ftbyj6eil"/><path class="l083zgb3w"/></g>`;
+const content = `<g class="ft5dv1b6b"><path class="j1b76grcg"/><path class="k-_ucdyox"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:package-minus-corner-duotone-round" {...props}></Icon>
 <style>
@@ -13,18 +13,18 @@ const content = `<g class="ft5dv1b6b"><path class="ftbyj6eil"/><path class="l083
   fill: none;
 }
 
-:global(.ftbyj6eil) {
+:global(.j1b76grcg) {
   fill: currentColor;
   fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
-  d: path("M5 6c.569-1.137 1.695-1.999 3-2h8c1.305.001 2.431.863 3 2l1 2H4Z");
+  d: path("M5 6c.568-1.133 1.7-1.998 3-2h8c1.3.002 2.432.867 3 2l1 2H4Z");
 }
 
-:global(.l083zgb3w) {
+:global(.k-_ucdyox) {
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M4 8v8a4 4 0 0 0 4 4M4 8l1-2c.613-1.226 1.774-2 3-2h8c1.226 0 2.387.774 3 2l1 2M4 8h16m-7 8h8");
+  d: path("M4 8v8a4 4 0 0 0 4 4h3.535M20 13V8M4 8l1-2c.613-1.226 1.774-2 3-2h8c1.226 0 2.387.774 3 2l1 2M4 8h16m-5 9h6");
 }
 
 </style>

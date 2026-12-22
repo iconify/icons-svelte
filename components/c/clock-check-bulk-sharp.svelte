@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="cuyn6tgcc"><path class="li6aiebmc"/><path class="nil64oboo"/></g>`;
+const content = `<g class="cuyn6tgcc"><path class="f--ieebgl"/><path class="nil64oboo"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:clock-check-bulk-sharp" {...props}></Icon>
 <style>
@@ -13,9 +13,9 @@ const content = `<g class="cuyn6tgcc"><path class="li6aiebmc"/><path class="nil6
   fill: currentColor;
 }
 
-:global(.li6aiebmc) {
+:global(.f--ieebgl) {
   fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
-  d: path("M19 12h-7v7a1 1 0 0 1-1 1a9 9 0 0 1-8.316-5.559A9 9 0 1 1 20 11a1 1 0 0 1-1 1");
+  d: path("m18.875 13.875l-1.293 1.293a1 1 0 0 1-1.175.177a3.004 3.004 0 0 0-4.317 3.406A1 1 0 0 1 11.137 20a9.002 9.002 0 1 1 4.512-16.707a9 9 0 0 1 4.163 9.543a1 1 0 0 1-.439.638q-.27.174-.498.401");
 }
 
 :global(.nil64oboo) {

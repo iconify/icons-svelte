@@ -5,12 +5,13 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="t94iyvbtl"/><path class="m9t7rsb7s"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="kfvf8rafh"/><path class="xg3h3obam"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:database-share-corner-duocolor" {...props}></Icon>
 <style>
-:global(.m9t7rsb7s) {
-  d: path("M3 6c0 1.657 2.686 3 6 3s6-1.343 6-3s-2.686-3-6-3s-6 1.343-6 3m0 0v10c0 1.657 2.686 3 6 3m6-13v3M3 11c0 1.657 2.686 3 6 3");
+:global(.kfvf8rafh) {
+  stroke-opacity: 0.4;
+  d: path("M17 15h4v4m0-4l-6 6");
 }
 
 :global(.nrj6p8qat) {
@@ -21,9 +22,8 @@ const content = `<g class="nrj6p8qat"><path class="t94iyvbtl"/><path class="m9t7
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-:global(.t94iyvbtl) {
-  stroke-opacity: 0.4;
-  d: path("M16 14h4v4m0-4l-6 6");
+:global(.xg3h3obam) {
+  d: path("M3 6c0 1.657 2.686 3 6 3s6-1.343 6-3s-2.686-3-6-3s-6 1.343-6 3m0 0v10c0 1.657 2.686 3 6 3c.704 0 1.379-.061 2-.172m4-7.7V6M3 11c0 1.657 2.686 3 6 3a11 11 0 0 0 2.881-.368");
 }
 
 </style>

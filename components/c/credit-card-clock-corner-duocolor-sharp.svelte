@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="wx9p5uqgi"/><path class="xy52n6bdp"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="v4l8xqbvq"/><path class="rhp1o53ur"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:credit-card-clock-corner-duocolor-sharp" {...props}></Icon>
 <style>
@@ -17,13 +17,13 @@ const content = `<g class="nrj6p8qat"><path class="wx9p5uqgi"/><path class="xy52
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-:global(.wx9p5uqgi) {
-  stroke-opacity: 0.4;
-  d: path("M12 17a5 5 0 1 0 10 0a5 5 0 0 0-10 0m5-2v2h2");
+:global(.rhp1o53ur) {
+  d: path("M10 19H3V5h18v4.015M3 9h18M7 15h3.25");
 }
 
-:global(.xy52n6bdp) {
-  d: path("M21 9V5H3v14h6M3 9h18");
+:global(.v4l8xqbvq) {
+  stroke-opacity: 0.4;
+  d: path("M14 18a4 4 0 1 0 8 0a4 4 0 0 0-8 0m4-1v1h1");
 }
 
 </style>

@@ -5,17 +5,17 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="v6gmbzcxq"/>`;
+const content = `<path class="rg2dx-bnw"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:trapezoid-duocolor" {...props}></Icon>
 <style>
-:global(.v6gmbzcxq) {
+:global(.rg2dx-bnw) {
   fill: none;
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("m12 5l9 2v10L3 21V3z");
+  d: path("m12 5l8.217 1.826a1 1 0 0 1 .783.976v8.396a1 1 0 0 1-.783.976l-16.24 3.61A.802.802 0 0 1 3 20V4c0-.513.475-.894.976-.783z");
 }
 
 </style>

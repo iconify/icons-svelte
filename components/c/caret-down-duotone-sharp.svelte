@@ -5,20 +5,20 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path class="zhhls1b0z"/><path class="x3rqkubjk"/></g>`;
+const content = `<g class="ft5dv1b6b"><path class="zhhls1b0z"/><path class="ffnd6mr3i"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:caret-down-duotone-sharp" {...props}></Icon>
 <style>
-:global(.ft5dv1b6b) {
-  fill: none;
-}
-
-:global(.x3rqkubjk) {
+:global(.ffnd6mr3i) {
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M8 10h8l-4 4Z");
+  d: path("M8 10h8l-4 4z");
+}
+
+:global(.ft5dv1b6b) {
+  fill: none;
 }
 
 :global(.zhhls1b0z) {

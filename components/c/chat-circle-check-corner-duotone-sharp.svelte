@@ -5,26 +5,26 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path class="flboyi84k"/><path class="rhjhktb4h"/></g>`;
+const content = `<g class="ft5dv1b6b"><path class="f150hvbvz"/><path class="w4crrnbmd"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:chat-circle-check-corner-duotone-sharp" {...props}></Icon>
 <style>
-:global(.flboyi84k) {
+:global(.f150hvbvz) {
   fill: currentColor;
   fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
-  d: path("M20 8H8v12l-5 1l1-5a8.945 8.945 0 0 1 16-8");
+  d: path("m20.429 12.036l-.019.003a4 4 0 0 0-2.242 1.129l-.812.812a1 1 0 0 1-1.036.237a4.007 4.007 0 0 0-4.825 5.722l-.062.987A9 9 0 0 1 8 20l-5 1l1-5A8.943 8.943 0 0 1 15.226 3.658A8.94 8.94 0 0 1 20.944 12q-.258 0-.515.036");
 }
 
 :global(.ft5dv1b6b) {
   fill: none;
 }
 
-:global(.rhjhktb4h) {
+:global(.w4crrnbmd) {
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("m8 20l-5 1l1-5a8.944 8.944 0 1 1 16-8m-7 9l3 3l5-6");
+  d: path("M11.433 20.926A8.9 8.9 0 0 1 8 20l-5 1l1-5a8.944 8.944 0 1 1 16.944-4M15 18l2 2l4-4");
 }
 
 </style>

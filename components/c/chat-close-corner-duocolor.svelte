@@ -5,25 +5,25 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="l9ycfeb_j"/><path class="j9xbtfbhn"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="vxa2dmz6j"/><path class="yejbb9c8o"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:chat-close-corner-duocolor" {...props}></Icon>
 <style>
-:global(.j9xbtfbhn) {
-  d: path("M9 17H8c-.64 0-1.36.36-2 1l-2 2c-.369.369-1-.262-1-1V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4");
-}
-
-:global(.l9ycfeb_j) {
-  stroke-opacity: 0.4;
-  d: path("m14 14l6 6m0-6l-6 6");
-}
-
 :global(.nrj6p8qat) {
   fill: none;
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+:global(.vxa2dmz6j) {
+  stroke-opacity: 0.4;
+  d: path("m16 16l4 4m0-4l-4 4");
+}
+
+:global(.yejbb9c8o) {
+  d: path("M12 17H8c-.64 0-1.36.36-2 1l-2 2c-.369.369-1-.262-1-1V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v7");
 }
 
 </style>

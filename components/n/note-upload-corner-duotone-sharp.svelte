@@ -5,26 +5,26 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path class="chfyw2b4v"/><path class="j5s6e2_gi"/></g>`;
+const content = `<g class="ft5dv1b6b"><path class="aoiw5ibnx"/><path class="arhh37bqc"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:note-upload-corner-duotone-sharp" {...props}></Icon>
 <style>
-:global(.chfyw2b4v) {
+:global(.aoiw5ibnx) {
   fill: currentColor;
   fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
-  d: path("M4 4h16v4H8v12H4Z");
+  d: path("M20 11.127h-.974A4 4 0 0 0 18.018 11h-.03c-1.058 0-2.072.42-2.82 1.168l-3 3a4 4 0 0 0-1.041 3.857V20H4V4h16Z");
 }
 
-:global(.ft5dv1b6b) {
-  fill: none;
-}
-
-:global(.j5s6e2_gi) {
+:global(.arhh37bqc) {
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M8 20H4V4h16v4m0 8l-3-3l-3 3m3-3v8");
+  d: path("M11.127 20H4V4h16v7.127M21 18l-3-3l-3 3m3-3v6");
+}
+
+:global(.ft5dv1b6b) {
+  fill: none;
 }
 
 </style>

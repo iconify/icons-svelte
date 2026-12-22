@@ -5,17 +5,12 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="fzwh2xuoy"/><path class="cjcrnhgsj"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="ozn_t7bmd"/><path class="f986zd9lb"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:cloud-search-corner-duocolor-sharp" {...props}></Icon>
 <style>
-:global(.cjcrnhgsj) {
-  d: path("M7 19A5 5 0 0 1 7 9c1.819-6.366 9.428-6.115 10.79 0");
-}
-
-:global(.fzwh2xuoy) {
-  stroke-opacity: 0.4;
-  d: path("M18 18a2.828 2.828 0 1 1-4-4a2.828 2.828 0 0 1 4 4m0 0l3 3");
+:global(.f986zd9lb) {
+  d: path("M11.173 19H7A5 5 0 0 1 7 9c2-7 11-6 11 2");
 }
 
 :global(.nrj6p8qat) {
@@ -24,6 +19,11 @@ const content = `<g class="nrj6p8qat"><path class="fzwh2xuoy"/><path class="cjcr
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+:global(.ozn_t7bmd) {
+  stroke-opacity: 0.4;
+  d: path("M20 20a2.828 2.828 0 1 1-4-4a2.828 2.828 0 0 1 4 4m0 0l2 2");
 }
 
 </style>

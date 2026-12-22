@@ -5,12 +5,13 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="pgpbwyp0g"/><path class="ggg8arb0z"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="je5p-64ip"/><path class="ykwupvpxo"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:house-shield-corner-duocolor" {...props}></Icon>
 <style>
-:global(.ggg8arb0z) {
-  d: path("M8 21H6a2 2 0 0 1-2-2v-8.092a2 2 0 0 1 .683-1.506l6-5.25a2 2 0 0 1 2.634 0L17.714 8");
+:global(.je5p-64ip) {
+  stroke-opacity: 0.4;
+  d: path("M18 15h2a1 1 0 0 1 1 1v1c0 2-1.25 3.25-3 4c-1.75-.75-3-2-3-4v-1a1 1 0 0 1 1-1z");
 }
 
 :global(.nrj6p8qat) {
@@ -21,9 +22,8 @@ const content = `<g class="nrj6p8qat"><path class="pgpbwyp0g"/><path class="ggg8
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-:global(.pgpbwyp0g) {
-  stroke-opacity: 0.4;
-  d: path("M17 13h3a1 1 0 0 1 1 1v2c0 2.5-1.5 4-4 5c-2.5-1-4-2.5-4-5v-2a1 1 0 0 1 1-1z");
+:global(.ykwupvpxo) {
+  d: path("M10.8 21H6a2 2 0 0 1-2-2v-8.092c0-.577.249-1.126.683-1.506l6-5.25a2 2 0 0 1 2.634 0l6 5.25c.434.38.683.929.683 1.506V11");
 }
 
 </style>

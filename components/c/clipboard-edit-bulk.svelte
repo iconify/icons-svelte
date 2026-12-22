@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="cuyn6tgcc"><path class="sy9auzjda"/><path class="ogg8hfbmm"/></g>`;
+const content = `<g class="cuyn6tgcc"><path class="sy9auzjda"/><path class="so_ci7bhm"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:clipboard-edit-bulk" {...props}></Icon>
 <style>
@@ -13,8 +13,8 @@ const content = `<g class="cuyn6tgcc"><path class="sy9auzjda"/><path class="ogg8
   fill: currentColor;
 }
 
-:global(.ogg8hfbmm) {
-  d: path("M10 2h4a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2M8 16c0-.265.105-.52.293-.707l4-4a1 1 0 0 1 1.414 0l2 2a1 1 0 0 1 0 1.414l-4 4A1 1 0 0 1 11 19H9a1 1 0 0 1-1-1Z");
+:global(.so_ci7bhm) {
+  d: path("M10 2h4a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2M8 16c0-.265.105-.52.293-.707L11.586 12a2 2 0 0 1 2.828 0l.586.586a2 2 0 0 1 0 2.828l-3.293 3.293A1 1 0 0 1 11 19H9a1 1 0 0 1-1-1Z");
 }
 
 :global(.sy9auzjda) {

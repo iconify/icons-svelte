@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="a1mbuxbpb"/><path class="aay9q5bec"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="a1mbuxbpb"/><path class="oyxxgr-cp"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:house-map-pin-corner-duocolor-round" {...props}></Icon>
 <style>
@@ -14,16 +14,16 @@ const content = `<g class="nrj6p8qat"><path class="a1mbuxbpb"/><path class="aay9
   d: path("M17 21c-1.5-1-3-3-3-5a3 3 0 0 1 6 0c0 2-1.5 4-3 5m0-5h.01");
 }
 
-:global(.aay9q5bec) {
-  d: path("M8 21a4 4 0 0 1-4-4v-5.185a4 4 0 0 1 1.366-3.01l4-3.5a4 4 0 0 1 5.268 0L17.714 8");
-}
-
 :global(.nrj6p8qat) {
   fill: none;
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+:global(.oyxxgr-cp) {
+  d: path("M10.983 21H8a4 4 0 0 1-4-4v-5.185a4 4 0 0 1 1.366-3.01l4-3.5a4 4 0 0 1 5.268 0L18 8.257");
 }
 
 </style>

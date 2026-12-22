@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="wx9p5uqgi"/><path class="v2_l12bpv"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="v4l8xqbvq"/><path class="zmvbt02ui"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:file-clock-corner-duocolor-round" {...props}></Icon>
 <style>
@@ -17,13 +17,13 @@ const content = `<g class="nrj6p8qat"><path class="wx9p5uqgi"/><path class="v2_l
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-:global(.v2_l12bpv) {
-  d: path("M13 3H9a4 4 0 0 0-4 4v10a4 4 0 0 0 4 4m4-18l6 6m-6-6v4a2 2 0 0 0 2 2h4");
+:global(.v4l8xqbvq) {
+  stroke-opacity: 0.4;
+  d: path("M14 18a4 4 0 1 0 8 0a4 4 0 0 0-8 0m4-1v1h1");
 }
 
-:global(.wx9p5uqgi) {
-  stroke-opacity: 0.4;
-  d: path("M12 17a5 5 0 1 0 10 0a5 5 0 0 0-10 0m5-2v2h2");
+:global(.zmvbt02ui) {
+  d: path("M13 3H9a4 4 0 0 0-4 4v10a4 4 0 0 0 4 4h1.25M13 3l6 6m-6-6v4a2 2 0 0 0 2 2h4");
 }
 
 </style>

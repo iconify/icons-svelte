@@ -5,12 +5,12 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="nx4e6--5o"/><path class="n8z2dubjt"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="pkld_fqru"/><path class="mv38ocbrl"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:lock-edit-corner-duocolor-round" {...props}></Icon>
 <style>
-:global(.n8z2dubjt) {
-  d: path("M10 21H8a4 4 0 0 1-4-4v-4a4 4 0 0 1 4-4h8a4 4 0 0 1 3.464 2M8 9V7a4 4 0 1 1 8 0v2");
+:global(.mv38ocbrl) {
+  d: path("M10 21H8a4 4 0 0 1-4-4v-4a4 4 0 0 1 4-4h8M8 9V7a4 4 0 0 1 8 0v2");
 }
 
 :global(.nrj6p8qat) {
@@ -21,9 +21,9 @@ const content = `<g class="nrj6p8qat"><path class="nx4e6--5o"/><path class="n8z2
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-:global(.nx4e6--5o) {
+:global(.pkld_fqru) {
   stroke-opacity: 0.4;
-  d: path("M14 21v-3l4-4l3 3l-4 4Z");
+  d: path("M14 21v-3l3.293-3.293a1 1 0 0 1 1.414 0l1.586 1.586a1 1 0 0 1 0 1.414L17 21z");
 }
 
 </style>

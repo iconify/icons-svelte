@@ -5,13 +5,13 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="hkrtyhkex"/><path class="uf7ef_qpg"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="e3dypgbne"/><path class="uf7ef_qpg"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:taxi-duocolor-round" {...props}></Icon>
 <style>
-:global(.hkrtyhkex) {
+:global(.e3dypgbne) {
   stroke-opacity: 0.4;
-  d: path("M12 18H6a2 2 0 0 1-2-2v-4l1-2c.613-1.226 1.774-2 3-2h8c1.226 0 2.387.774 3 2l1 2v4a2 2 0 0 1-2 2zm-6 0h2v2H6Zm10 0h2v2h-2ZM3 12h18");
+  d: path("M12 18H6a2 2 0 0 1-2-2v-3.056a4 4 0 0 1 .422-1.789L5 10a3.62 3.62 0 0 1 3.236-2h7.528c1.37 0 2.623.774 3.236 2l.578 1.155a4 4 0 0 1 .422 1.79V16a2 2 0 0 1-2 2zm-6 0h2v2H6Zm10 0h2v2h-2ZM3 12h18");
 }
 
 :global(.nrj6p8qat) {

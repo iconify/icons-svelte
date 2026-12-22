@@ -5,14 +5,10 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="qkkte-raw"/><path class="g5s6ahb7t"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="qkkte-raw"/><path class="txmprfbey"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:house-user-corner-duocolor-sharp" {...props}></Icon>
 <style>
-:global(.g5s6ahb7t) {
-  d: path("M8 21H4V10l8-7l5.714 5");
-}
-
 :global(.nrj6p8qat) {
   fill: none;
   stroke: currentColor;
@@ -24,6 +20,10 @@ const content = `<g class="nrj6p8qat"><path class="qkkte-raw"/><path class="g5s6
 :global(.qkkte-raw) {
   stroke-opacity: 0.4;
   d: path("M15 14a2 2 0 1 0 4 0a2 2 0 0 0-4 0m-1 7c0-1.105 1.343-2 3-2s3 .895 3 2");
+}
+
+:global(.txmprfbey) {
+  d: path("M10 21H4V10l8-7l4.908 4.294");
 }
 
 </style>

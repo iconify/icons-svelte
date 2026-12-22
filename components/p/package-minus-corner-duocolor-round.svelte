@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="yv0shlb-w"/><path class="ze3pu0b9j"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="tk5lf8bih"/><path class="y-pk5xbyu"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:package-minus-corner-duocolor-round" {...props}></Icon>
 <style>
@@ -17,13 +17,13 @@ const content = `<g class="nrj6p8qat"><path class="yv0shlb-w"/><path class="ze3p
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-:global(.yv0shlb-w) {
+:global(.tk5lf8bih) {
   stroke-opacity: 0.4;
-  d: path("M13 16h8");
+  d: path("M15 17h6");
 }
 
-:global(.ze3pu0b9j) {
-  d: path("M4 8v8a4 4 0 0 0 4 4M4 8l1-2c.613-1.226 1.774-2 3-2h8c1.226 0 2.387.774 3 2l1 2M4 8h16");
+:global(.y-pk5xbyu) {
+  d: path("M4 8v8a4 4 0 0 0 4 4h3.535M20 13V8M4 8l1-2c.613-1.226 1.774-2 3-2h8c1.226 0 2.387.774 3 2l1 2M4 8h16");
 }
 
 </style>

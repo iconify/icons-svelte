@@ -5,13 +5,13 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="swxnh4qgt"/>`;
+const content = `<path class="pal7-3bcp"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:user-close-corner-fill" {...props}></Icon>
 <style>
-:global(.swxnh4qgt) {
+:global(.pal7-3bcp) {
   fill: currentColor;
-  d: path("M4 7a5 5 0 1 1 10.001.001A5 5 0 0 1 4 7m10.707 6.293L17 15.586l2.293-2.293a.999.999 0 1 1 1.414 1.414L18.414 17l2.293 2.293a.999.999 0 1 1-1.414 1.414L17 18.414l-2.293 2.293a.999.999 0 1 1-1.414-1.414L15.586 17l-2.293-2.293a.999.999 0 1 1 1.414-1.414M10 15v6a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1c0-1.862.731-3.636 2.05-4.95a6.9 6.9 0 0 1 2.225-1.499A6.9 6.9 0 0 1 9 14a1 1 0 0 1 1 1");
+  d: path("M4 7a5 5 0 1 1 10.001.001A5 5 0 0 1 4 7m9 13.004c-.002.251.029.504.09.747A1 1 0 0 1 12.121 22H3a1 1 0 0 1-1-1a7 7 0 0 1 .938-3.499a7 7 0 0 1 9.561-2.564c.31.178.501.508.501.866V20Zm3.707-4.711L18 16.586l1.293-1.293a.999.999 0 1 1 1.414 1.414L19.414 18l1.293 1.293a.999.999 0 1 1-1.414 1.414L18 19.414l-1.293 1.293a.999.999 0 1 1-1.414-1.414L16.586 18l-1.293-1.293a.999.999 0 1 1 1.414-1.414");
 }
 
 </style>

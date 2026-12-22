@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path class="ygbf3ub5p"/><path class="x12niil-w"/></g>`;
+const content = `<g class="ft5dv1b6b"><path class="kqh9c3uoq"/><path class="g4r98i2dy"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:credit-card-close-corner-duotone-sharp" {...props}></Icon>
 <style>
@@ -13,18 +13,18 @@ const content = `<g class="ft5dv1b6b"><path class="ygbf3ub5p"/><path class="x12n
   fill: none;
 }
 
-:global(.x12niil-w) {
+:global(.g4r98i2dy) {
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M21 9V5H3v14h6M3 9h18m-7 5l6 6m0-6l-6 6");
+  d: path("M12 19H3V5h18v7M3 9h18M7 15h4m5 1l4 4m0-4l-4 4");
 }
 
-:global(.ygbf3ub5p) {
+:global(.kqh9c3uoq) {
   fill: currentColor;
   fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
-  d: path("M21 5v4H9v10H3V5Z");
+  d: path("M21 12.12a4 4 0 0 0-1-.12h-3.985A4 4 0 0 0 12 16.019V19H3V5h18Z");
 }
 
 </style>

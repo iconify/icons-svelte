@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path class="onxvj9b_v"/><path class="y91m4hbzd"/></g>`;
+const content = `<g class="ft5dv1b6b"><path class="onxvj9b_v"/><path class="n75qccb2q"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:window-warning-corner-duotone-round" {...props}></Icon>
 <style>
@@ -13,18 +13,18 @@ const content = `<g class="ft5dv1b6b"><path class="onxvj9b_v"/><path class="y91m
   fill: none;
 }
 
-:global(.onxvj9b_v) {
-  fill: currentColor;
-  fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
-  d: path("M3 8a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4Z");
-}
-
-:global(.y91m4hbzd) {
+:global(.n75qccb2q) {
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M3 8a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4M8 20H7a4 4 0 0 1-4-4V8m0 0h18m-4 6v4m0 3h.01");
+  d: path("M14 20H7a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4v3.535M3 8h18m-3 7v3m0 3h.01");
+}
+
+:global(.onxvj9b_v) {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
+  d: path("M3 8a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4Z");
 }
 
 </style>
