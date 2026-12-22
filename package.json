@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/kubai-line",
   "type": "module",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "homepage": "https://icon-sets.iconify.design/kubai-line/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "MIT",
@@ -25,6 +25,10 @@
     "./ad": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/a/ad.svelte"
+    },
+    "./adult-content": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/a/adult-content.svelte"
     },
     "./air-conditioner": {
       "types": "./types/gfwqskkx.d.ts",
@@ -726,6 +730,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/broom-sparkles.svelte"
     },
+    "./brush": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/brush.svelte"
+    },
     "./brush-cleaning": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/brush-cleaning.svelte"
@@ -1346,6 +1354,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/cloud.svelte"
     },
+    "./cloud-alert": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/cloud-alert.svelte"
+    },
     "./cloud-backup": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/cloud-backup.svelte"
@@ -1353,6 +1365,10 @@
     "./cloud-check": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/cloud-check.svelte"
+    },
+    "./cloud-cog": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/cloud-cog.svelte"
     },
     "./cloud-download": {
       "types": "./types/gfwqskkx.d.ts",
@@ -1378,6 +1394,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/cloud-lightning-rain.svelte"
     },
+    "./cloud-lock": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/cloud-lock.svelte"
+    },
     "./cloud-moon": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/cloud-moon.svelte"
@@ -1385,6 +1405,10 @@
     "./cloud-moon-rain": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/cloud-moon-rain.svelte"
+    },
+    "./cloud-off": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/cloud-off.svelte"
     },
     "./cloud-rain": {
       "types": "./types/gfwqskkx.d.ts",
@@ -1414,9 +1438,17 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/cloud-sun-rain.svelte"
     },
+    "./cloud-sync": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/cloud-sync.svelte"
+    },
     "./cloud-upload": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/cloud-upload.svelte"
+    },
+    "./cloud-x": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/cloud-x.svelte"
     },
     "./clouds": {
       "types": "./types/gfwqskkx.d.ts",
@@ -1473,6 +1505,10 @@
     "./compass": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/compass.svelte"
+    },
+    "./compass-3": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/compass-3.svelte"
     },
     "./compass-drawing": {
       "types": "./types/gfwqskkx.d.ts",
@@ -4022,6 +4058,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/plus.svelte"
     },
+    "./plus-small": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/plus-small.svelte"
+    },
     "./plus-square": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/plus-square.svelte"
@@ -4382,6 +4422,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/search.svelte"
     },
+    "./search-ai": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/search-ai.svelte"
+    },
     "./search-check": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/search-check.svelte"
@@ -4449,6 +4493,10 @@
     "./settings": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/settings.svelte"
+    },
+    "./settings-hexagon": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/settings-hexagon.svelte"
     },
     "./shapes": {
       "types": "./types/gfwqskkx.d.ts",
@@ -5789,6 +5837,10 @@
     "./x-ray": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/x/x-ray.svelte"
+    },
+    "./x-small": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/x/x-small.svelte"
     },
     "./zap": {
       "types": "./types/gfwqskkx.d.ts",

@@ -2,12 +2,12 @@
 import Icon from '@iconify/css-svelte';
 import '../../css/n/nrj6p8qat.css';
 import '../../css/x/xxmxn0eem.css';
-import '../../css/h/h29tl544q.css';
+import '../../css/m/mfft37bzx.css';
 
 /** @type {{width?: string; height?: string;}} */
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="xxmxn0eem"/><path class="h29tl544q"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="xxmxn0eem"/><path class="mfft37bzx"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="kubai-line:heading-2" {...props}></Icon>
