@@ -1,12 +1,12 @@
 <script>
 import Icon from '@iconify/css-svelte';
-import '../../css/v/vl-jafa0z.css';
-import '../../css/e/e9d8alb2w.css';
+import '../../css/n/nyxid_5do.css';
+import '../../css/y/ypy968biv.css';
 
 /** @type {{width?: string; height?: string;}} */
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="vl-jafa0z"/><path class="e9d8alb2w"/>`;
+const content = `<path class="nyxid_5do"/><path class="ypy968biv"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="lucide-extended:cloud-download-filled" {...props}></Icon>

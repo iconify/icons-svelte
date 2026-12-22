@@ -1,13 +1,12 @@
 <script>
 import Icon from '@iconify/css-svelte';
-import '../../css/b/beh5j7yso.css';
-import '../../css/g/ggxl3abdx.css';
-import '../../css/v/vgshsqbxt.css';
+import '../../css/q/q-vzrc49l.css';
+import '../../css/k/kl_pzibwv.css';
 
 /** @type {{width?: string; height?: string;}} */
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="beh5j7yso"/><path class="ggxl3abdx"/><path class="vgshsqbxt"/>`;
+const content = `<path class="q-vzrc49l"/><path clip-rule="evenodd" class="kl_pzibwv"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="lucide-extended:circle-parking-off-filled" {...props}></Icon>

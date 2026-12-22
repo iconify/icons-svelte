@@ -1,11 +1,11 @@
 <script>
 import Icon from '@iconify/css-svelte';
-import '../../css/w/wlcfvsbiu.css';
+import '../../css/y/yotvht8xs.css';
 
 /** @type {{width?: string; height?: string;}} */
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="wlcfvsbiu"/>`;
+const content = `<path class="yotvht8xs"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="lucide-extended:battery-warning-filled" {...props}></Icon>

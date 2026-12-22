@@ -1,12 +1,12 @@
 <script>
 import Icon from '@iconify/css-svelte';
-import '../../css/w/wb3rc9oyk.css';
-import '../../css/g/glve-ra-p.css';
+import '../../css/t/tu-yry1nz.css';
+import '../../css/s/s00uwo3lk.css';
 
 /** @type {{width?: string; height?: string;}} */
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="wb3rc9oyk"/><path clip-rule="evenodd" class="glve-ra-p"/>`;
+const content = `<path class="tu-yry1nz"/><path clip-rule="evenodd" class="s00uwo3lk"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="lucide-extended:square-letter-p-filled" {...props}></Icon>
