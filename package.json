@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/tabler",
   "type": "module",
-  "version": "1.0.33",
+  "version": "1.0.34",
   "homepage": "https://icon-sets.iconify.design/tabler/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "MIT",
@@ -5382,6 +5382,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/brush-off.svelte"
     },
+    "./brush-paint": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/brush-paint.svelte"
+    },
     "./bubble": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/bubble.svelte"
@@ -9453,6 +9457,10 @@
     "./credit-card-refund": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/credit-card-refund.svelte"
+    },
+    "./creditcard-numbers": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/creditcard-numbers.svelte"
     },
     "./credits": {
       "types": "./types/gfwqskkx.d.ts",
@@ -16806,9 +16814,17 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/l/loader-4.svelte"
     },
+    "./loader-dense": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/l/loader-dense.svelte"
+    },
     "./loader-quarter": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/l/loader-quarter.svelte"
+    },
+    "./loader-slow": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/l/loader-slow.svelte"
     },
     "./location": {
       "types": "./types/gfwqskkx.d.ts",
@@ -18858,6 +18874,22 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/moon-filled.svelte"
     },
+    "./moon-first-quarter": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/moon-first-quarter.svelte"
+    },
+    "./moon-full": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/moon-full.svelte"
+    },
+    "./moon-last-quarter": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/moon-last-quarter.svelte"
+    },
+    "./moon-new": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/moon-new.svelte"
+    },
     "./moon-off": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/moon-off.svelte"
@@ -18865,6 +18897,22 @@
     "./moon-stars": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/moon-stars.svelte"
+    },
+    "./moon-waning-crescent": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/moon-waning-crescent.svelte"
+    },
+    "./moon-waning-gibbous": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/moon-waning-gibbous.svelte"
+    },
+    "./moon-waxing-crescent": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/moon-waxing-crescent.svelte"
+    },
+    "./moon-waxing-gibbous": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/moon-waxing-gibbous.svelte"
     },
     "./moped": {
       "types": "./types/gfwqskkx.d.ts",
@@ -20485,6 +20533,10 @@
     "./perfume": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/perfume.svelte"
+    },
+    "./person-mind-body": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/person-mind-body.svelte"
     },
     "./perspective": {
       "types": "./types/gfwqskkx.d.ts",
@@ -25238,6 +25290,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/star-off.svelte"
     },
+    "./starburst": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/starburst.svelte"
+    },
     "./stars": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/stars.svelte"
@@ -26617,6 +26673,22 @@
     "./trash-x-filled": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/trash-x-filled.svelte"
+    },
+    "./tray-arrow-down": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/tray-arrow-down.svelte"
+    },
+    "./tray-arrow-up": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/tray-arrow-up.svelte"
+    },
+    "./tray-empty": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/tray-empty.svelte"
+    },
+    "./tray-filled": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/tray-filled.svelte"
     },
     "./treadmill": {
       "types": "./types/gfwqskkx.d.ts",
