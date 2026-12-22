@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/kubai-duotone",
   "type": "module",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "homepage": "https://icon-sets.iconify.design/kubai-duotone/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "MIT",
@@ -21,6 +21,10 @@
     "./activity": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/a/activity.svelte"
+    },
+    "./adult-content": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/a/adult-content.svelte"
     },
     "./air-conditioner": {
       "types": "./types/gfwqskkx.d.ts",
@@ -694,9 +698,21 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/cloud.svelte"
     },
+    "./cloud-alert": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/cloud-alert.svelte"
+    },
+    "./cloud-backup": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/cloud-backup.svelte"
+    },
     "./cloud-check": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/cloud-check.svelte"
+    },
+    "./cloud-cog": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/cloud-cog.svelte"
     },
     "./cloud-download": {
       "types": "./types/gfwqskkx.d.ts",
@@ -710,9 +726,17 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/cloud-lightning.svelte"
     },
+    "./cloud-lock": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/cloud-lock.svelte"
+    },
     "./cloud-moon": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/cloud-moon.svelte"
+    },
+    "./cloud-off": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/cloud-off.svelte"
     },
     "./cloud-rain": {
       "types": "./types/gfwqskkx.d.ts",
@@ -730,9 +754,17 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/cloud-sun-rain.svelte"
     },
+    "./cloud-sync": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/cloud-sync.svelte"
+    },
     "./cloud-upload": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/cloud-upload.svelte"
+    },
+    "./cloud-x": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/cloud-x.svelte"
     },
     "./clover": {
       "types": "./types/gfwqskkx.d.ts",
