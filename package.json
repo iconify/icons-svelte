@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/devicon-plain",
   "type": "module",
-  "version": "1.0.47",
+  "version": "1.0.48",
   "homepage": "https://icon-sets.iconify.design/devicon-plain/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "MIT",
@@ -621,6 +621,14 @@
     "./cplusplus": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/cplusplus.svelte"
+    },
+    "./crio": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/crio.svelte"
+    },
+    "./crio-wordmark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/crio-wordmark.svelte"
     },
     "./csharp": {
       "types": "./types/gfwqskkx.d.ts",
@@ -1730,6 +1738,14 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/k/kibana-wordmark.svelte"
     },
+    "./knative": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/k/knative.svelte"
+    },
+    "./knative-wordmark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/k/knative-wordmark.svelte"
+    },
     "./knexjs-wordmark": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/k/knexjs-wordmark.svelte"
@@ -1777,6 +1793,14 @@
     "./kubernetes-wordmark": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/k/kubernetes-wordmark.svelte"
+    },
+    "./kyverno": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/k/kyverno.svelte"
+    },
+    "./kyverno-wordmark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/k/kyverno-wordmark.svelte"
     },
     "./labview": {
       "types": "./types/gfwqskkx.d.ts",
@@ -1889,6 +1913,14 @@
     "./logstash-wordmark": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/l/logstash-wordmark.svelte"
+    },
+    "./longhorn": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/l/longhorn.svelte"
+    },
+    "./longhorn-wordmark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/l/longhorn-wordmark.svelte"
     },
     "./lovable": {
       "types": "./types/gfwqskkx.d.ts",
@@ -2886,6 +2918,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/rollup-wordmark.svelte"
     },
+    "./rook-wordmark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/rook-wordmark.svelte"
+    },
     "./rqlite": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/rqlite.svelte"
@@ -2997,6 +3033,10 @@
     "./sfml": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/sfml.svelte"
+    },
+    "./shipwright": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/shipwright.svelte"
     },
     "./shotgrid": {
       "types": "./types/gfwqskkx.d.ts",
