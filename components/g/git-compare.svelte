@@ -1,8 +1,8 @@
 <script>
 import Icon from '@iconify/css-svelte';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/j/j6hfk5uuv.css';
-import '../../css/q/q2k1gbbop.css';
+import '../../css/u/ufy036bvi.css';
+import '../../css/t/tgn74hn7q.css';
 import '../../css/k/kdn1bv0pe.css';
 import '../../css/r/ro4ygg6ih.css';
 
@@ -10,6 +10,6 @@ import '../../css/r/ro4ygg6ih.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="j6hfk5uuv"/><path class="q2k1gbbop"/><path class="kdn1bv0pe"/><path class="ro4ygg6ih"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="ufy036bvi"/><path class="tgn74hn7q"/><path class="kdn1bv0pe"/><path class="ro4ygg6ih"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="kubai-line:git-compare" {...props}></Icon>

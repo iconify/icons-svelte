@@ -1,7 +1,7 @@
 <script>
 import Icon from '@iconify/css-svelte';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/o/opre7-39k.css';
+import '../../css/p/p83eu4nkv.css';
 import '../../css/x/xc-pvggcc.css';
 import '../../css/a/a6l3dmb0l.css';
 import '../../css/k/kpek21e6a.css';
@@ -13,6 +13,6 @@ import '../../css/l/lizur8lov.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path class="opre7-39k"/><path class="xc-pvggcc"/><path class="a6l3dmb0l"/><path class="kpek21e6a"/><path class="q3az-3b5r"/><path class="j0kjb6nkb"/><path class="lizur8lov"/></g>`;
+const content = `<g class="ft5dv1b6b"><path class="p83eu4nkv"/><path class="xc-pvggcc"/><path class="a6l3dmb0l"/><path class="kpek21e6a"/><path class="q3az-3b5r"/><path class="j0kjb6nkb"/><path class="lizur8lov"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="kubai-line:building" {...props}></Icon>

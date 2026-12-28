@@ -2,16 +2,16 @@
 import Icon from '@iconify/css-svelte';
 import '../../css/n/nrj6p8qat.css';
 import '../../css/d/dlkt7j5jj.css';
-import '../../css/z/zqwtcs8mp.css';
-import '../../css/l/l03_nlb6f.css';
-import '../../css/t/tnmkrxczu.css';
-import '../../css/w/ww6_o_bgi.css';
-import '../../css/z/zj2s9rb9q.css';
+import '../../css/k/k8vvnvb_j.css';
+import '../../css/z/ziz8vsd4p.css';
+import '../../css/f/fj23pdbio.css';
+import '../../css/m/mhpmdcbql.css';
+import '../../css/o/oy6zrkpnl.css';
 
 /** @type {{width?: string; height?: string;}} */
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="dlkt7j5jj"/><path class="zqwtcs8mp"/><path class="l03_nlb6f"/><path class="tnmkrxczu"/><path class="ww6_o_bgi"/><path class="zj2s9rb9q"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="dlkt7j5jj"/><path class="k8vvnvb_j"/><path class="ziz8vsd4p"/><path class="fj23pdbio"/><path class="mhpmdcbql"/><path class="oy6zrkpnl"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="kubai-line:lifebuoy" {...props}></Icon>

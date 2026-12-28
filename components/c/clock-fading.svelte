@@ -6,12 +6,12 @@ import '../../css/t/tl02knb6u.css';
 import '../../css/o/oqkg12boq.css';
 import '../../css/g/gotduwb5i.css';
 import '../../css/n/n2jq8n-1i.css';
-import '../../css/h/h20zapkid.css';
+import '../../css/u/ub8wrhizq.css';
 
 /** @type {{width?: string; height?: string;}} */
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="r8877xkzi"/><path class="tl02knb6u"/><path class="oqkg12boq"/><path class="gotduwb5i"/><path class="n2jq8n-1i"/><path class="h20zapkid"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="r8877xkzi"/><path class="tl02knb6u"/><path class="oqkg12boq"/><path class="gotduwb5i"/><path class="n2jq8n-1i"/><path class="ub8wrhizq"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="kubai-line:clock-fading" {...props}></Icon>
