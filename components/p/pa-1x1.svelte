@@ -1,16 +1,14 @@
 <script>
 import Icon from '@iconify/css-svelte';
-import '../../css/j/jy6v7eb4r.css';
-import '../../css/d/d2kvgvbvc.css';
-import '../../css/r/rbxrtkbxv.css';
-import '../../css/n/nsww5-bjh.css';
-import '../../css/a/apb2sjb1d.css';
-import '../../css/q/qiyli8b2j.css';
+import '../../css/e/erzf03bmv.css';
+import '../../css/v/v-p34bbzm.css';
+import '../../css/l/lunawrfkk.css';
+import '../../css/d/dlutgacca.css';
 
 /** @type {{width?: string; height?: string;}} */
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":512,"height":512};
-const content = `<defs><clipPath id="SVGIm7SndZc"><path class="jy6v7eb4r"/></clipPath></defs><g clip-path="url(#SVGIm7SndZc)" class="d2kvgvbvc"><path class="rbxrtkbxv"/><path class="nsww5-bjh"/><path class="apb2sjb1d"/><path class="qiyli8b2j"/></g>`;
+const content = `<path class="erzf03bmv"/><path class="v-p34bbzm"/><path class="lunawrfkk"/><path class="dlutgacca"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="flag:pa-1x1" {...props}></Icon>
