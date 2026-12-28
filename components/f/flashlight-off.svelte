@@ -1,11 +1,11 @@
 <script>
 import Icon from '@iconify/css-svelte';
-import '../../css/x/xcwb-tbcn.css';
+import '../../css/x/x7kvwccox.css';
 
 /** @type {{width?: string; height?: string;}} */
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="xcwb-tbcn"/>`;
+const content = `<path class="x7kvwccox"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="vadivam:flashlight-off" {...props}></Icon>

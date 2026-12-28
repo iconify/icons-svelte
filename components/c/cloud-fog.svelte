@@ -1,11 +1,11 @@
 <script>
 import Icon from '@iconify/css-svelte';
-import '../../css/x/xcvqu-9ho.css';
+import '../../css/l/l1r2x0bpy.css';
 
 /** @type {{width?: string; height?: string;}} */
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="xcvqu-9ho"/>`;
+const content = `<path class="l1r2x0bpy"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="vadivam:cloud-fog" {...props}></Icon>

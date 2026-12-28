@@ -1,11 +1,13 @@
 <script>
 import Icon from '@iconify/css-svelte';
-import '../../css/e/ew2vtpdse.css';
+import '../../css/n/nrj6p8qat.css';
+import '../../css/o/oumgtd-in.css';
+import '../../css/b/b_q4j9b_x.css';
 
 /** @type {{width?: string; height?: string;}} */
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="ew2vtpdse"/>`;
+const content = `<g class="nrj6p8qat"><path class="oumgtd-in"/><path class="b_q4j9b_x"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="vadivam:file-scan" {...props}></Icon>

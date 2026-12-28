@@ -1,11 +1,11 @@
 <script>
 import Icon from '@iconify/css-svelte';
-import '../../css/o/ojyyr6ytj.css';
+import '../../css/q/qv5zkbc2u.css';
 
 /** @type {{width?: string; height?: string;}} */
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="ojyyr6ytj"/>`;
+const content = `<path class="qv5zkbc2u"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="vadivam:cloud-drizzle" {...props}></Icon>

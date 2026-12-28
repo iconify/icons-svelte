@@ -1,13 +1,13 @@
 <script>
 import Icon from '@iconify/css-svelte';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/u/u7ozr2vll.css';
-import '../../css/x/xu0fbwney.css';
+import '../../css/j/jl8jcjbbf.css';
+import '../../css/t/tj8aa5ube.css';
 
 /** @type {{width?: string; height?: string;}} */
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="u7ozr2vll"/><path class="xu0fbwney"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="jl8jcjbbf"/><path class="tj8aa5ube"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="vadivam:life-buoy" {...props}></Icon>
