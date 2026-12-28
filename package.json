@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/devicon",
   "type": "module",
-  "version": "1.0.52",
+  "version": "1.0.53",
   "homepage": "https://icon-sets.iconify.design/devicon/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "MIT",
@@ -198,6 +198,14 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/a/apacheignite-wordmark.svelte"
     },
+    "./apachejmeter": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/a/apachejmeter.svelte"
+    },
+    "./apachejmeter-wordmark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/a/apachejmeter-wordmark.svelte"
+    },
     "./apachekafka": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/a/apachekafka.svelte"
@@ -205,6 +213,14 @@
     "./apachekafka-wordmark": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/a/apachekafka-wordmark.svelte"
+    },
+    "./apachesolr": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/a/apachesolr.svelte"
+    },
+    "./apachesolr-wordmark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/a/apachesolr-wordmark.svelte"
     },
     "./apachespark": {
       "types": "./types/gfwqskkx.d.ts",
@@ -345,6 +361,10 @@
     "./azurelogicapps": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/a/azurelogicapps.svelte"
+    },
+    "./azureopenai": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/a/azureopenai.svelte"
     },
     "./azuresqldatabase": {
       "types": "./types/gfwqskkx.d.ts",
@@ -1062,6 +1082,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/d/discordjs-wordmark.svelte"
     },
+    "./discordpy": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/d/discordpy.svelte"
+    },
     "./djangorest": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/d/djangorest.svelte"
@@ -1329,6 +1353,10 @@
     "./feathersjs": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/feathersjs.svelte"
+    },
+    "./fediverse": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/fediverse.svelte"
     },
     "./fedora": {
       "types": "./types/gfwqskkx.d.ts",
@@ -1706,6 +1734,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/g/googlecolab.svelte"
     },
+    "./googleforms": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/g/googleforms.svelte"
+    },
     "./goravel": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/g/goravel.svelte"
@@ -1745,6 +1777,14 @@
     "./grails": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/g/grails.svelte"
+    },
+    "./grav": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/g/grav.svelte"
+    },
+    "./grav-wordmark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/g/grav-wordmark.svelte"
     },
     "./groovy": {
       "types": "./types/gfwqskkx.d.ts",
@@ -1958,6 +1998,14 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/i/illustrator.svelte"
     },
+    "./imba": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/i/imba.svelte"
+    },
+    "./imba-wordmark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/i/imba-wordmark.svelte"
+    },
     "./inertiajs": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/i/inertiajs.svelte"
@@ -2157,6 +2205,14 @@
     "./juce-wordmark": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/j/juce-wordmark.svelte"
+    },
+    "./judge0": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/j/judge0.svelte"
+    },
+    "./judge0-wordmark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/j/judge0-wordmark.svelte"
     },
     "./jule": {
       "types": "./types/gfwqskkx.d.ts",
@@ -2665,6 +2721,10 @@
     "./micronaut-wordmark": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/micronaut-wordmark.svelte"
+    },
+    "./microsoftentraid": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/microsoftentraid.svelte"
     },
     "./microsoftgraph": {
       "types": "./types/gfwqskkx.d.ts",
@@ -3786,6 +3846,14 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/remix-wordmark.svelte"
     },
+    "./remixide": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/remixide.svelte"
+    },
+    "./remixide-wordmark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/remixide-wordmark.svelte"
+    },
     "./render": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/render.svelte"
@@ -3950,6 +4018,14 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/scikitlearn.svelte"
     },
+    "./scrapy": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/scrapy.svelte"
+    },
+    "./scrapy-wordmark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/scrapy-wordmark.svelte"
+    },
     "./sdl": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/sdl.svelte"
@@ -4102,6 +4178,14 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/sonarqubeforide-wordmark.svelte"
     },
+    "./sonarqubeserver": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/sonarqubeserver.svelte"
+    },
+    "./sonarqubeserver-wordmark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/sonarqubeserver-wordmark.svelte"
+    },
     "./sourceengine": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/sourceengine.svelte"
@@ -4177,6 +4261,14 @@
     "./sqlite-wordmark": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/sqlite-wordmark.svelte"
+    },
+    "./squid": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/squid.svelte"
+    },
+    "./squid-wordmark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/squid-wordmark.svelte"
     },
     "./ssh": {
       "types": "./types/gfwqskkx.d.ts",
@@ -4438,6 +4530,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/tauri-wordmark.svelte"
     },
+    "./teal": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/teal.svelte"
+    },
     "./teamcity": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/teamcity.svelte"
@@ -4445,6 +4541,14 @@
     "./teamcity-wordmark": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/teamcity-wordmark.svelte"
+    },
+    "./telegraf": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/telegraf.svelte"
+    },
+    "./telegraf-wordmark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/telegraf-wordmark.svelte"
     },
     "./teleport": {
       "types": "./types/gfwqskkx.d.ts",
@@ -4493,6 +4597,14 @@
     "./terramate-wordmark": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/terramate-wordmark.svelte"
+    },
+    "./testcafe": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/testcafe.svelte"
+    },
+    "./testcafe-wordmark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/testcafe-wordmark.svelte"
     },
     "./testinglibrary": {
       "types": "./types/gfwqskkx.d.ts",
@@ -4625,6 +4737,14 @@
     "./trello-wordmark": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/trello-wordmark.svelte"
+    },
+    "./trino": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/trino.svelte"
+    },
+    "./trino-wordmark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/trino-wordmark.svelte"
     },
     "./trpc": {
       "types": "./types/gfwqskkx.d.ts",
@@ -4790,6 +4910,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/v/vault-wordmark.svelte"
     },
+    "./vector": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/v/vector.svelte"
+    },
     "./veevalidate": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/v/veevalidate.svelte"
@@ -4918,6 +5042,22 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/v/vyper-wordmark.svelte"
     },
+    "./wagtail": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/w/wagtail.svelte"
+    },
+    "./wagtail-wordmark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/w/wagtail-wordmark.svelte"
+    },
+    "./wails": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/w/wails.svelte"
+    },
+    "./wails-wordmark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/w/wails-wordmark.svelte"
+    },
     "./wakatime": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/w/wakatime.svelte"
@@ -4945,6 +5085,14 @@
     "./web3js": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/w/web3js.svelte"
+    },
+    "./webcomponents": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/w/webcomponents.svelte"
+    },
+    "./webdriverio": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/w/webdriverio.svelte"
     },
     "./webflow": {
       "types": "./types/gfwqskkx.d.ts",
@@ -5113,6 +5261,14 @@
     "./yunohost": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/y/yunohost.svelte"
+    },
+    "./zabbix": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/z/zabbix.svelte"
+    },
+    "./zabbix-wordmark": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/z/zabbix-wordmark.svelte"
     },
     "./zed": {
       "types": "./types/gfwqskkx.d.ts",
