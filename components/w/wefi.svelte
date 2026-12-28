@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="atspw3b_w"/>`;
+const content = `<path class="atspw3b_w"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token-branded:wefi" {...props}></Icon>
 <style>

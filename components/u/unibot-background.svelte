@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="qpktwccdw"/><path class="ii3pgxlnd"/><path class="yqkcxc1mf"/><path class="ex3z5oj0g"/><path class="xg5h7shdz"/><path class="c5h5kfd8s"/><path class="pc64l8b0w"/><path class="lpdgp0bvi"/><path class="tmlf22kit"/><path class="whv04kbya"/><path class="alrq0m56m"/><path class="xnsr34bgt"/><path class="tq3rjxkkp"/><path class="i5n2y_bhf"/><path class="c0mvhnbuq"/><path class="q64ao7e1j"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="qpktwccdw"/><path class="ii3pgxlnd"/><path class="yqkcxc1mf"/><path class="ex3z5oj0g"/><path class="xg5h7shdz"/><path class="c5h5kfd8s"/><path class="pc64l8b0w"/><path class="lpdgp0bvi"/><path class="tmlf22kit"/><path class="whv04kbya"/><path class="alrq0m56m"/><path class="xnsr34bgt"/><path class="tq3rjxkkp"/><path class="i5n2y_bhf"/><path class="c0mvhnbuq"/><path class="q64ao7e1j"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token-branded:unibot-background" {...props}></Icon>
 <style>
@@ -53,11 +53,6 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("M11.75 5.5H11l.75.5h.75l-.75-1zM9 19l-4.5-4l1 1.5z");
 }
 
-:global(.py7ktqbvf) {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 :global(.q64ao7e1j) {
   fill: var(--svg-color--fff, #fff);
   d: path("m10.5 8.25l9-4.25l-9.75 6.25z");
@@ -66,6 +61,10 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
 :global(.qpktwccdw) {
   fill: var(--svg-color--a057a5, #a057a5);
   d: path("M24 0H0v24h24z");
+}
+
+:global(.t_ev7s-sv) {
+  d: path("M0 0h24v24H0z");
 }
 
 :global(.tmlf22kit) {

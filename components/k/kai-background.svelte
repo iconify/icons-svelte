@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="nbpio-bzr"/><path class="b--o8ebpv"/><path class="n7ljaohhg"/><path class="j8qsuojrw"/><path class="ys05igozt"/><path class="s0z06gbow"/><path class="gpep0wbxi"/><path class="gkc_2sfvl"/><path class="zr85wkbnv"/><path class="u_dvmqmbt"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="nbpio-bzr"/><path class="b--o8ebpv"/><path class="n7ljaohhg"/><path class="j8qsuojrw"/><path class="ys05igozt"/><path class="s0z06gbow"/><path class="gpep0wbxi"/><path class="gkc_2sfvl"/><path class="zr85wkbnv"/><path class="u_dvmqmbt"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token-branded:kai-background" {...props}></Icon>
 <style>
@@ -43,14 +43,13 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("M24 0H0v24h24z");
 }
 
-:global(.py7ktqbvf) {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 :global(.s0z06gbow) {
   fill: var(--svg-color--fff, #fff);
   d: path("m14.406 6.125l1.817 3.11l2-3.777zM13.112 18.79l-2.444-6.889l6 2.223z");
+}
+
+:global(.t_ev7s-sv) {
+  d: path("M0 0h24v24H0z");
 }
 
 :global(.u_dvmqmbt) {

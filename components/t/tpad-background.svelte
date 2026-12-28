@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="mumfproca"/><path fill="url(#SVGFsBTWdVW)" class="yzhukmb5n"/></g><defs><linearGradient id="SVGFsBTWdVW" x1="11.711" x2="17.593" y1="16.036" y2="14.065" gradientUnits="userSpaceOnUse"><stop class="s-hug556i"/><stop offset="1" class="wtn33i8_k"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="mumfproca"/><path fill="url(#SVGFsBTWdVW)" class="yzhukmb5n"/></g><defs><linearGradient id="SVGFsBTWdVW" x1="11.711" x2="17.593" y1="16.036" y2="14.065" gradientUnits="userSpaceOnUse"><stop class="s-hug556i"/><stop offset="1" class="wtn33i8_k"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token-branded:tpad-background" {...props}></Icon>
 <style>
@@ -18,13 +18,12 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("M24 0H0v24h24z");
 }
 
-:global(.py7ktqbvf) {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 :global(.s-hug556i) {
   stop-color: var(--svg-color--fc01c2, #fc01c2);
+}
+
+:global(.t_ev7s-sv) {
+  d: path("M0 0h24v24H0z");
 }
 
 :global(.wtn33i8_k) {

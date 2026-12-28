@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path fill="url(#SVGqG2sqepB)" class="jrm-t_hzk"/><path fill="url(#SVGS4gz9bwW)" class="evq5rou-s"/><path fill="url(#SVGNche5d4O)" class="vb2jey48x"/></g><defs><linearGradient id="SVGqG2sqepB" x1="14.111" x2="5.169" y1="4.844" y2="17.833" gradientUnits="userSpaceOnUse"><stop class="qj2numbbd"/><stop offset="1" class="fiy11wxak"/></linearGradient><linearGradient id="SVGS4gz9bwW" x1="7.665" x2="13.476" y1="4.257" y2="20.52" gradientUnits="userSpaceOnUse"><stop offset=".05" class="skzipr1zn"/><stop offset=".93" class="te1o4ry8t"/></linearGradient><linearGradient id="SVGNche5d4O" x1="3.998" x2="17.078" y1="16.938" y2="16.938" gradientUnits="userSpaceOnUse"><stop offset=".16" class="qj2numbbd"/><stop offset="1" class="fiy11wxak"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path fill="url(#SVGqG2sqepB)" class="jrm-t_hzk"/><path fill="url(#SVGS4gz9bwW)" class="evq5rou-s"/><path fill="url(#SVGNche5d4O)" class="vb2jey48x"/></g><defs><linearGradient id="SVGqG2sqepB" x1="14.111" x2="5.169" y1="4.844" y2="17.833" gradientUnits="userSpaceOnUse"><stop class="qj2numbbd"/><stop offset="1" class="fiy11wxak"/></linearGradient><linearGradient id="SVGS4gz9bwW" x1="7.665" x2="13.476" y1="4.257" y2="20.52" gradientUnits="userSpaceOnUse"><stop offset=".05" class="skzipr1zn"/><stop offset=".93" class="te1o4ry8t"/></linearGradient><linearGradient id="SVGNche5d4O" x1="3.998" x2="17.078" y1="16.938" y2="16.938" gradientUnits="userSpaceOnUse"><stop offset=".16" class="qj2numbbd"/><stop offset="1" class="fiy11wxak"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token-branded:ata-background" {...props}></Icon>
 <style>
@@ -30,17 +30,16 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("M16.009 5.983a5.535 5.535 0 0 0-8.847 1.1L4.718 11.42c-.125.215-.23.44-.32.66l.01.02c.245 1.034.95 3.448 3.964 3.813c.165.02.315.03.46.03a1.385 1.385 0 0 1-1.195-2.07l3.379-5.887c.115-.2.37-.45.54-.565c.834-.9 2.269-1.794 4.453-1.439");
 }
 
-:global(.py7ktqbvf) {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 :global(.qj2numbbd) {
   stop-color: var(--svg-color--fcca02, #fcca02);
 }
 
 :global(.skzipr1zn) {
   stop-color: var(--svg-color--aa1215, #aa1215);
+}
+
+:global(.t_ev7s-sv) {
+  d: path("M0 0h24v24H0z");
 }
 
 :global(.te1o4ry8t) {

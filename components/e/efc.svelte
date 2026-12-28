@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="oa929nbbv"><path clip-rule="evenodd" class="y7pgu9b0b"/><path clip-rule="evenodd" class="zbd364gkx"/><path class="xtx-dgv_s"/><path class="r7hej600d"/><path class="m4_bknb0p"/><path class="onofdwb1g"/><path class="b0wr6rvwa"/><path class="f-rc6rctw"/><path class="gu0q-bk7x"/><path class="vum3u6c8w"/><path class="jyyover3m"/><path class="w8lfzwbjg"/><path class="imadt0b7w"/><path class="e93a4dbel"/><path class="red7glxbh"/><path clip-rule="evenodd" class="eifh749xi"/><path class="f_2n8_bco"/><path class="ojonmlc7r"/><path class="h210fbciw"/></g>`;
+const content = `<g class="oa929nbbv"><path class="y7pgu9b0b"/><path class="zbd364gkx"/><path class="xtx-dgv_s"/><path class="r7hej600d"/><path class="m4_bknb0p"/><path class="onofdwb1g"/><path class="b0wr6rvwa"/><path class="f-rc6rctw"/><path class="gu0q-bk7x"/><path class="vum3u6c8w"/><path class="jyyover3m"/><path class="w8lfzwbjg"/><path class="imadt0b7w"/><path class="e93a4dbel"/><path class="red7glxbh"/><path class="eifh749xi"/><path class="f_2n8_bco"/><path class="ojonmlc7r"/><path class="h210fbciw"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token-branded:efc" {...props}></Icon>
 <style>

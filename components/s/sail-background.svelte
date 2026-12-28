@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fill="url(#SVGNEiCAcUD)" class="r4i437pya"/><path class="mf4pnlbit"/><path class="rvs6wlb1t"/><path class="dvswfsb9n"/><path class="u8vzbej5j"/></g><defs><linearGradient id="SVGNEiCAcUD" x1="11.997" x2="11.997" y1="4.006" y2="20" gradientUnits="userSpaceOnUse"><stop class="bwz5beuwo"/><stop offset=".54" class="y8d0ac9pe"/><stop offset="1" class="yuvxxfndb"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path fill="url(#SVGNEiCAcUD)" class="r4i437pya"/><path class="mf4pnlbit"/><path class="rvs6wlb1t"/><path class="dvswfsb9n"/><path class="u8vzbej5j"/></g><defs><linearGradient id="SVGNEiCAcUD" x1="11.997" x2="11.997" y1="4.006" y2="20" gradientUnits="userSpaceOnUse"><stop class="bwz5beuwo"/><stop offset=".54" class="y8d0ac9pe"/><stop offset="1" class="yuvxxfndb"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token-branded:sail-background" {...props}></Icon>
 <style>
@@ -27,11 +27,6 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fil
   d: path("M15.892 18.003c-4.982-6.201-3.46-10.586-2.076-12.004c-3.736 3.403-2.421 8.752-1.297 11c1.038.602 2.681.917 3.373 1z");
 }
 
-:global(.py7ktqbvf) {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 :global(.r4i437pya) {
   d: path("M24 0H0v24h24z");
 }
@@ -39,6 +34,10 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fil
 :global(.rvs6wlb1t) {
   fill: var(--svg-color--fff, #fff);
   d: path("M7.07 15c.208-4.401 4.584-9.167 6.746-11C9.457 9.6 10.789 14.832 12 16.748z");
+}
+
+:global(.t_ev7s-sv) {
+  d: path("M0 0h24v24H0z");
 }
 
 :global(.u8vzbej5j) {

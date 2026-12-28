@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path fill="url(#SVG2FeAaeef)" class="fa3zq_6yc"/><path class="v8reluywj"/><path class="zwxygdcqd"/><path class="t5e5pzbpt"/><path class="qdsbyfpab"/><path class="htozl2yoj"/><path clip-rule="evenodd" class="p6-ikmb_q"/><path class="sa5562baa"/><path class="i32dqibhv"/><path class="jis4wl-th"/><path class="opfvdcccd"/><path class="nlthqpbno"/><path class="ao2hfbb4a"/><path class="ratvp2b0d"/><defs><linearGradient id="SVG2FeAaeef" x1="11.998" x2="11.998" y1="2.999" y2="20.999" gradientUnits="userSpaceOnUse"><stop offset=".46" class="gf9f92xyu"/><stop offset="1" class="l23sodqhh"/></linearGradient></defs></g>`;
+const content = `<g class="ft5dv1b6b"><path fill="url(#SVG2FeAaeef)" class="fa3zq_6yc"/><path class="v8reluywj"/><path class="zwxygdcqd"/><path class="t5e5pzbpt"/><path class="qdsbyfpab"/><path class="htozl2yoj"/><path class="p6-ikmb_q"/><path class="sa5562baa"/><path class="i32dqibhv"/><path class="jis4wl-th"/><path class="opfvdcccd"/><path class="nlthqpbno"/><path class="ao2hfbb4a"/><path class="ratvp2b0d"/><defs><linearGradient id="SVG2FeAaeef" x1="11.998" x2="11.998" y1="2.999" y2="20.999" gradientUnits="userSpaceOnUse"><stop offset=".46" class="gf9f92xyu"/><stop offset="1" class="l23sodqhh"/></linearGradient></defs></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token-branded:elon" {...props}></Icon>
 <style>

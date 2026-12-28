@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="y52_pcbpy"/><path class="iz7m3_7rn"/><path clip-rule="evenodd" class="z5z36jpne"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="y52_pcbpy"/><path class="iz7m3_7rn"/><path class="z5z36jpne"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token-branded:paribu-background" {...props}></Icon>
 <style>
@@ -18,8 +18,7 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("M13.717 11.56q.223-.138.36-.385q.135-.246.135-.649q0-.401-.136-.649a1 1 0 0 0-.36-.384a1.4 1.4 0 0 0-.52-.183a4 4 0 0 0-.613-.047h-1.44v2.526h1.44q.318 0 .614-.047q.294-.047.52-.183");
 }
 
-:global(.py7ktqbvf) {
-  fill: var(--svg-color--fff, #fff);
+:global(.t_ev7s-sv) {
   d: path("M0 0h24v24H0z");
 }
 

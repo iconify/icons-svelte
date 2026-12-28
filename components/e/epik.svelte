@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path clip-rule="evenodd" class="tr7xbqb4y"/><path fill="url(#SVGmqZOleIW)" class="wj_q9hbwi"/><path class="xx5_o3b8y"/><defs><linearGradient id="SVGmqZOleIW" x1="24.167" x2="23.76" y1="6.416" y2="18.358" gradientUnits="userSpaceOnUse"><stop class="lgq976b8j"/><stop offset=".17" class="fmfw85b0z"/><stop offset=".24" class="fmfw85b0z"/><stop offset=".32" class="lgq976b8j"/><stop offset=".42" class="fmfw85b0z"/><stop offset=".58" class="fmfw85b0z"/><stop offset=".67" class="lgq976b8j"/><stop offset=".76" class="fmfw85b0z"/><stop offset=".84" class="fmfw85b0z"/><stop offset="1" class="lgq976b8j"/></linearGradient></defs></g>`;
+const content = `<g class="ft5dv1b6b"><path class="tr7xbqb4y"/><path fill="url(#SVGmqZOleIW)" class="wj_q9hbwi"/><path class="xx5_o3b8y"/><defs><linearGradient id="SVGmqZOleIW" x1="24.167" x2="23.76" y1="6.416" y2="18.358" gradientUnits="userSpaceOnUse"><stop class="lgq976b8j"/><stop offset=".17" class="fmfw85b0z"/><stop offset=".24" class="fmfw85b0z"/><stop offset=".32" class="lgq976b8j"/><stop offset=".42" class="fmfw85b0z"/><stop offset=".58" class="fmfw85b0z"/><stop offset=".67" class="lgq976b8j"/><stop offset=".76" class="fmfw85b0z"/><stop offset=".84" class="fmfw85b0z"/><stop offset="1" class="lgq976b8j"/></linearGradient></defs></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token-branded:epik" {...props}></Icon>
 <style>

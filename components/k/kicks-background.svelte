@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fill="url(#SVGcHD7ybQZ)" class="r4i437pya"/><path class="ri7ktzlem"/><path clip-rule="evenodd" class="h4n99q4yj"/><path class="kp00_5b8h"/></g><defs><linearGradient id="SVGcHD7ybQZ" x1="8.87" x2="8.87" y1="9.043" y2="15.304" gradientUnits="userSpaceOnUse"><stop class="oq8n5-bdi"/><stop offset="1" class="m0ptyceir"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path fill="url(#SVGcHD7ybQZ)" class="r4i437pya"/><path class="ri7ktzlem"/><path class="h4n99q4yj"/><path class="kp00_5b8h"/></g><defs><linearGradient id="SVGcHD7ybQZ" x1="8.87" x2="8.87" y1="9.043" y2="15.304" gradientUnits="userSpaceOnUse"><stop class="oq8n5-bdi"/><stop offset="1" class="m0ptyceir"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token-branded:kicks-background" {...props}></Icon>
 <style>
@@ -32,11 +32,6 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fil
   stop-color: var(--svg-color--ff5959, #ff5959);
 }
 
-:global(.py7ktqbvf) {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 :global(.r4i437pya) {
   d: path("M24 0H0v24h24z");
 }
@@ -44,6 +39,10 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fil
 :global(.ri7ktzlem) {
   fill: var(--svg-color--fff, #fff);
   d: path("m8.358 9.639l.163-.595H6.01a1.11 1.11 0 0 0-1.096.887L4.71 10.95a.737.737 0 0 0 .73.877h2.362l.372-1.392H7.165l-.185.522h-.897a.208.208 0 0 1-.209-.257l.16-.63a.21.21 0 0 1 .209-.16h1.753c.17 0 .317-.111.362-.271m4.518 3.478l.167-.595h-2.156a1.12 1.12 0 0 0-1.103.887l-.205 1.02a.737.737 0 0 0 .733.876h2.143l.188-.87h-1.687a.21.21 0 0 1-.209-.257l.164-.63a.21.21 0 0 1 .208-.16h1.392c.174 0 .32-.11.362-.271z");
+}
+
+:global(.t_ev7s-sv) {
+  d: path("M0 0h24v24H0z");
 }
 
 </style>

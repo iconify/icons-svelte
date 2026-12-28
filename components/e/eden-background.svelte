@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fill="url(#SVGmqvwuCam)" class="r4i437pya"/><path clip-rule="evenodd" class="iy1oo6llf"/></g><defs><linearGradient id="SVGmqvwuCam" x1="7.48" x2="16.498" y1="16.645" y2="9.462" gradientUnits="userSpaceOnUse"><stop class="jggj2ub1v"/><stop offset="1" class="oz9227rbr"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path fill="url(#SVGmqvwuCam)" class="r4i437pya"/><path class="iy1oo6llf"/></g><defs><linearGradient id="SVGmqvwuCam" x1="7.48" x2="16.498" y1="16.645" y2="9.462" gradientUnits="userSpaceOnUse"><stop class="jggj2ub1v"/><stop offset="1" class="oz9227rbr"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token-branded:eden-background" {...props}></Icon>
 <style>
@@ -27,13 +27,12 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fil
   stop-color: var(--svg-color--bdf418, #bdf418);
 }
 
-:global(.py7ktqbvf) {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 :global(.r4i437pya) {
   d: path("M24 0H0v24h24z");
+}
+
+:global(.t_ev7s-sv) {
+  d: path("M0 0h24v24H0z");
 }
 
 </style>

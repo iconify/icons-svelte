@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="mumfproca"/><path class="yk0wamuwn"/><path class="yegwx2oek"/><path class="wtm3epb3k"/><path class="fnm8-tbwv"/><path class="l_9b2n2yf"/><path class="n1fjfx_yt"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="mumfproca"/><path class="yk0wamuwn"/><path class="yegwx2oek"/><path class="wtm3epb3k"/><path class="fnm8-tbwv"/><path class="l_9b2n2yf"/><path class="n1fjfx_yt"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token-branded:xi-background" {...props}></Icon>
 <style>
@@ -33,8 +33,7 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("M8.445 15.778v1.11l-2.222-1.333l.889-.444zm-1.777-1.111l-.89.444v-2.888l1.778-1.111V9.334l1.334-.667l.888.667l-1.333.667v1.555l-1.777 1.111z");
 }
 
-:global(.py7ktqbvf) {
-  fill: var(--svg-color--fff, #fff);
+:global(.t_ev7s-sv) {
   d: path("M0 0h24v24H0z");
 }
 

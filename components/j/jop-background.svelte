@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<defs><path id="SVGP39apLaf" class="py7ktqbvf"/><path id="SVGWnJjWdbG" class="pgkgqet8d"/></defs><g class="ft5dv1b6b"><g clip-path="url(#SVGRlZmidyt)"><use href="#SVGP39apLaf"/><path class="fs7r_wgeb"/><use href="#SVGWnJjWdbG"/><path class="i1m3oackq"/><use href="#SVGWnJjWdbG"/></g><defs><clipPath id="SVGRlZmidyt"><use href="#SVGP39apLaf"/></clipPath></defs></g>`;
+const content = `<defs><path id="SVGWnJjWdbG" class="pgkgqet8d"/></defs><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="py7ktqbvf"/><path class="fs7r_wgeb"/><use href="#SVGWnJjWdbG"/><path class="i1m3oackq"/><use href="#SVGWnJjWdbG"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token-branded:jop-background" {...props}></Icon>
 <style>
@@ -30,6 +30,10 @@ const content = `<defs><path id="SVGP39apLaf" class="py7ktqbvf"/><path id="SVGWn
 
 :global(.py7ktqbvf) {
   fill: var(--svg-color--fff, #fff);
+  d: path("M0 0h24v24H0z");
+}
+
+:global(.t_ev7s-sv) {
   d: path("M0 0h24v24H0z");
 }
 

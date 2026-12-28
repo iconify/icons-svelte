@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="z9wgrzaeb"/><path class="qm20hhbbb"/><path class="lmef1bcjx"/><path class="znj36yb0v"/><path clip-rule="evenodd" class="e52-bn-qz"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="z9wgrzaeb"/><path class="qm20hhbbb"/><path class="lmef1bcjx"/><path class="znj36yb0v"/><path class="e52-bn-qz"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token-branded:ejs-background" {...props}></Icon>
 <style>
@@ -24,14 +24,13 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("m7.334 14.586l2.462-2.457a.623.623 0 1 1-.885-.88l-2.08 2.075c.116.436.28.862.503 1.262m4.533-.377l-2.453 2.457a5.5 5.5 0 0 0 1.262.503l2.155-2.16l-.08.08a.624.624 0 1 1-.884-.88");
 }
 
-:global(.py7ktqbvf) {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 :global(.qm20hhbbb) {
   fill: var(--svg-color--fff, #fff);
   d: path("M15.613 8.383L11.715 9.45l.378.382l-2.298 2.298a.623.623 0 1 1-.884-.88l4.413-4.414a5.333 5.333 0 1 0 3.84 3.84L12.75 15.09a.624.624 0 0 1-.88-.885l2.297-2.298l.418.414z");
+}
+
+:global(.t_ev7s-sv) {
+  d: path("M0 0h24v24H0z");
 }
 
 :global(.z9wgrzaeb) {

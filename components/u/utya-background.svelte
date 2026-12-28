@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="p39xqz5jw"/><path class="c1jpldlum"/><path class="o0j7kiupo"/><path class="nfzsmdbiy"/><path class="lzhvx6bzg"/><path class="qswr6oz0m"/><path class="qy5u3rj_q"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="p39xqz5jw"/><path class="c1jpldlum"/><path class="o0j7kiupo"/><path class="nfzsmdbiy"/><path class="lzhvx6bzg"/><path class="qswr6oz0m"/><path class="qy5u3rj_q"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token-branded:utya-background" {...props}></Icon>
 <style>
@@ -38,11 +38,6 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("M24 0H0v24h24z");
 }
 
-:global(.py7ktqbvf) {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 :global(.qswr6oz0m) {
   fill: var(--svg-color--c41800, #c41800);
   d: path("M9.779 12.565c1.514.624 4.007.58 5.342-.044c-.133.49-.534.668-.712.801c-.713.356-1.603.49-2.093.445c-.667 0-1.647-.178-2.27-.534c-.267-.178-.356-.445-.267-.668");
@@ -51,6 +46,10 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
 :global(.qy5u3rj_q) {
   fill: var(--svg-color--000, #000);
   d: path("M9.868 9.048a.757.935 0 1 1 0 1.87a.757.935 0 1 1 0-1.87m4.719-.222a.757.935 0 1 1 0 1.87a.757.935 0 1 1 0-1.87");
+}
+
+:global(.t_ev7s-sv) {
+  d: path("M0 0h24v24H0z");
 }
 
 </style>

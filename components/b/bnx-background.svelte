@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fill="url(#SVGMW5ZrcuC)" class="r4i437pya"/><path class="a4m25qb3c"/><path class="rbw1e8t3a"/></g><defs><linearGradient id="SVGMW5ZrcuC" x1="12.524" x2="12.773" y1="3.751" y2="20.502" gradientUnits="userSpaceOnUse"><stop class="s9r4x3b3x"/><stop offset="1" class="rk74sxbvk"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path fill="url(#SVGMW5ZrcuC)" class="r4i437pya"/><path class="a4m25qb3c"/><path class="rbw1e8t3a"/></g><defs><linearGradient id="SVGMW5ZrcuC" x1="12.524" x2="12.773" y1="3.751" y2="20.502" gradientUnits="userSpaceOnUse"><stop class="s9r4x3b3x"/><stop offset="1" class="rk74sxbvk"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token-branded:bnx-background" {...props}></Icon>
 <style>
@@ -16,11 +16,6 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fil
 
 :global(.ft5dv1b6b) {
   fill: none;
-}
-
-:global(.py7ktqbvf) {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
 }
 
 :global(.r4i437pya) {
@@ -38,6 +33,10 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fil
 
 :global(.s9r4x3b3x) {
   stop-color: var(--svg-color--f15f3e, #f15f3e);
+}
+
+:global(.t_ev7s-sv) {
+  d: path("M0 0h24v24H0z");
 }
 
 </style>

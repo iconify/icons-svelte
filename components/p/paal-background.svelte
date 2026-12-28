@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="kw7899bkb"/><path class="bi05l737e"/><path class="bidm5eb5i"/><path clip-rule="evenodd" class="yor1amblc"/><path class="qkdkdbc8w"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="kw7899bkb"/><path class="bi05l737e"/><path class="bidm5eb5i"/><path class="yor1amblc"/><path class="qkdkdbc8w"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token-branded:paal-background" {...props}></Icon>
 <style>
@@ -28,14 +28,13 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("M24 0H0v24h24z");
 }
 
-:global(.py7ktqbvf) {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 :global(.qkdkdbc8w) {
   fill: var(--svg-color--fff, #fff);
   d: path("M14.823 7.291a.47.47 0 1 0 0-.941a.47.47 0 0 0 0 .941m1.41 1.41a.47.47 0 1 0 0-.94a.47.47 0 0 0 0 .94m-2.35 0a.47.47 0 1 0 0-.94a.47.47 0 0 0 0 .94m.47 2.822a.94.94 0 1 0 0-1.882a.94.94 0 0 0 0 1.882m2.35 0a.47.47 0 1 0 .001-.94a.47.47 0 0 0 0 .94m-2.35 1.41a.47.47 0 1 0 0-.94a.47.47 0 0 0 0 .94m1.645 1.411a.706.706 0 1 0 0-1.411a.706.706 0 0 0 0 1.411m1.646 0a.47.47 0 1 0 0-.94a.47.47 0 0 0 0 .94m-3.526 1.41a.706.706 0 1 0 0-1.41a.706.706 0 0 0 0 1.41m2.115.471a.47.47 0 1 0 0-.94a.47.47 0 0 0 0 .94m-2.35 1.41a.47.47 0 1 0 0-.939a.47.47 0 0 0 0 .94");
+}
+
+:global(.t_ev7s-sv) {
+  d: path("M0 0h24v24H0z");
 }
 
 :global(.yor1amblc) {

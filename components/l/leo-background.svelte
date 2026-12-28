@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fill="url(#SVGzu0nzdbg)" class="r4i437pya"/><path class="jfwr8cpks"/></g><defs><linearGradient id="SVGzu0nzdbg" x1="12" x2="12" y1="4" y2="20.005" gradientUnits="userSpaceOnUse"><stop class="r4_qxlbeh"/><stop offset=".13" class="nqwt5jb2r"/><stop offset=".35" class="ll9--ib7o"/><stop offset=".64" class="i84mf0b0d"/><stop offset=".98" class="i1fo_yb_q"/><stop offset="1" class="ax7x9d8wu"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path fill="url(#SVGzu0nzdbg)" class="r4i437pya"/><path class="jfwr8cpks"/></g><defs><linearGradient id="SVGzu0nzdbg" x1="12" x2="12" y1="4" y2="20.005" gradientUnits="userSpaceOnUse"><stop class="r4_qxlbeh"/><stop offset=".13" class="nqwt5jb2r"/><stop offset=".35" class="ll9--ib7o"/><stop offset=".64" class="i84mf0b0d"/><stop offset=".98" class="i1fo_yb_q"/><stop offset="1" class="ax7x9d8wu"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token-branded:leo-background" {...props}></Icon>
 <style>
@@ -38,17 +38,16 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fil
   stop-color: var(--svg-color--f8e330, #f8e330);
 }
 
-:global(.py7ktqbvf) {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 :global(.r4_qxlbeh) {
   stop-color: var(--svg-color--f6e93d, #f6e93d);
 }
 
 :global(.r4i437pya) {
   d: path("M24 0H0v24h24z");
+}
+
+:global(.t_ev7s-sv) {
+  d: path("M0 0h24v24H0z");
 }
 
 </style>

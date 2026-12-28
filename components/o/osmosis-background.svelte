@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="f_kp7wk1n"/><path clip-rule="evenodd" class="hbrt9eb4q"/><path class="yraj8wbde"/><path clip-rule="evenodd" class="b7guuxbqn"/><path class="kdyzk1bvf"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="f_kp7wk1n"/><path class="hbrt9eb4q"/><path class="yraj8wbde"/><path class="b7guuxbqn"/><path class="kdyzk1bvf"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token-branded:osmosis-background" {...props}></Icon>
 <style>
@@ -35,8 +35,7 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("M17.617 12.994c0-.722-1.21-1.136-2.821-1.278c-1.165-.095-2.342.023-3.69.449c-1.165.355-2.215.297-2.981.202c-1.702-.202-2.638-.224-2.638.627c0 1.23 2.421 2.769 6.053 2.237c1.84-.272 2.787-.83 3.872-1.208c1.177-.402 2.205-.39 2.205-1.03");
 }
 
-:global(.py7ktqbvf) {
-  fill: var(--svg-color--fff, #fff);
+:global(.t_ev7s-sv) {
   d: path("M0 0h24v24H0z");
 }
 

@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path fill="url(#SVGY5GXkbXE)" class="a_8pog9fn"/><path fill="url(#SVGfCcxNban)" clip-rule="evenodd" class="vsqr1_bfv"/><path fill="url(#SVGAxgFERcC)" clip-rule="evenodd" class="zwuuiqb9s"/></g><defs><linearGradient id="SVGY5GXkbXE" x1="7.548" x2="16.392" y1="6.595" y2="16.638" gradientUnits="userSpaceOnUse"><stop class="ebq2mgboy"/><stop offset="1" class="cu8te_b2r"/></linearGradient><linearGradient id="SVGfCcxNban" x1="7.74" x2="17.75" y1="6.145" y2="17.44" gradientUnits="userSpaceOnUse"><stop class="nmstq8dsr"/><stop offset=".47" class="l_3ghu9fj"/><stop offset="1" class="prkolbb5i"/></linearGradient><linearGradient id="SVGAxgFERcC" x1="8.432" x2="15.247" y1="9.11" y2="14.999" gradientUnits="userSpaceOnUse"><stop class="q_1v5rwdg"/><stop offset="1" class="vgwsibb6s"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path fill="url(#SVGY5GXkbXE)" class="a_8pog9fn"/><path fill="url(#SVGfCcxNban)" class="vsqr1_bfv"/><path fill="url(#SVGAxgFERcC)" class="zwuuiqb9s"/></g><defs><linearGradient id="SVGY5GXkbXE" x1="7.548" x2="16.392" y1="6.595" y2="16.638" gradientUnits="userSpaceOnUse"><stop class="ebq2mgboy"/><stop offset="1" class="cu8te_b2r"/></linearGradient><linearGradient id="SVGfCcxNban" x1="7.74" x2="17.75" y1="6.145" y2="17.44" gradientUnits="userSpaceOnUse"><stop class="nmstq8dsr"/><stop offset=".47" class="l_3ghu9fj"/><stop offset="1" class="prkolbb5i"/></linearGradient><linearGradient id="SVGAxgFERcC" x1="8.432" x2="15.247" y1="9.11" y2="14.999" gradientUnits="userSpaceOnUse"><stop class="q_1v5rwdg"/><stop offset="1" class="vgwsibb6s"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token-branded:pkr-background" {...props}></Icon>
 <style>
@@ -42,13 +42,12 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   stop-color: var(--svg-color--1d010d, #1d010d);
 }
 
-:global(.py7ktqbvf) {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 :global(.q_1v5rwdg) {
   stop-color: var(--svg-color--ff14a4, #ff14a4);
+}
+
+:global(.t_ev7s-sv) {
+  d: path("M0 0h24v24H0z");
 }
 
 :global(.vgwsibb6s) {

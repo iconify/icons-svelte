@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="mumfproca"/><path fill="url(#SVG5Ncwic5C)" class="u05zzu6yb"/><path fill="url(#SVG0d2E4dUd)" class="m06u68aty"/><path fill="url(#SVGA650NeQy)" class="nxpe6wbxy"/></g><defs><linearGradient id="SVG5Ncwic5C" x1="4.8" x2="19.669" y1="7.831" y2="7.551" gradientUnits="userSpaceOnUse"><stop class="jadp8hbtx"/><stop offset=".43" class="nzbo6_o9j"/><stop offset=".75" class="lnkjy5but"/><stop offset=".93" class="l72ulrbnc"/><stop offset="1" class="kbtb4mb-r"/></linearGradient><linearGradient id="SVG0d2E4dUd" x1="4" x2="9.717" y1="9.934" y2="20.916" gradientUnits="userSpaceOnUse"><stop class="x6j39p1ip"/><stop offset="1" class="qv8r1ubyt"/></linearGradient><linearGradient id="SVGA650NeQy" x1="14.316" x2="14.316" y1="10.812" y2="18.526" gradientUnits="userSpaceOnUse"><stop class="v_pky4bfx"/><stop offset=".3" class="pbnpudxul"/><stop offset=".48" class="q6qt_ybka"/><stop offset="1" class="xdqm3bc4k"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="mumfproca"/><path fill="url(#SVG5Ncwic5C)" class="u05zzu6yb"/><path fill="url(#SVG0d2E4dUd)" class="m06u68aty"/><path fill="url(#SVGA650NeQy)" class="nxpe6wbxy"/></g><defs><linearGradient id="SVG5Ncwic5C" x1="4.8" x2="19.669" y1="7.831" y2="7.551" gradientUnits="userSpaceOnUse"><stop class="jadp8hbtx"/><stop offset=".43" class="nzbo6_o9j"/><stop offset=".75" class="lnkjy5but"/><stop offset=".93" class="l72ulrbnc"/><stop offset="1" class="kbtb4mb-r"/></linearGradient><linearGradient id="SVG0d2E4dUd" x1="4" x2="9.717" y1="9.934" y2="20.916" gradientUnits="userSpaceOnUse"><stop class="x6j39p1ip"/><stop offset="1" class="qv8r1ubyt"/></linearGradient><linearGradient id="SVGA650NeQy" x1="14.316" x2="14.316" y1="10.812" y2="18.526" gradientUnits="userSpaceOnUse"><stop class="v_pky4bfx"/><stop offset=".3" class="pbnpudxul"/><stop offset=".48" class="q6qt_ybka"/><stop offset="1" class="xdqm3bc4k"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token-branded:toshi-background" {...props}></Icon>
 <style>
@@ -50,17 +50,16 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   stop-color: var(--svg-color--84e7ae, #84e7ae);
 }
 
-:global(.py7ktqbvf) {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 :global(.q6qt_ybka) {
   stop-color: var(--svg-color--70d78f, #70d78f);
 }
 
 :global(.qv8r1ubyt) {
   stop-color: var(--svg-color--77e397, #77e397);
+}
+
+:global(.t_ev7s-sv) {
+  d: path("M0 0h24v24H0z");
 }
 
 :global(.u05zzu6yb) {

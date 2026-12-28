@@ -5,17 +5,16 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGdTsR8dtt)"><path class="xg8_nc1ux"/><path class="xnjpnybdp"/></g><defs><clipPath id="SVGdTsR8dtt"><path class="g1t4b6brm"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGpG0MwbTL)"><path class="xg8_nc1ux"/><path class="xnjpnybdp"/></g><defs><clipPath id="SVGpG0MwbTL"><path class="f_esnp0sg"/></clipPath></defs></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token-branded:apechain" {...props}></Icon>
 <style>
-:global(.ft5dv1b6b) {
-  fill: none;
+:global(.f_esnp0sg) {
+  d: path("M3 5h18v13.761H3z");
 }
 
-:global(.g1t4b6brm) {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M3 5h18v13.761H3z");
+:global(.ft5dv1b6b) {
+  fill: none;
 }
 
 :global(.xg8_nc1ux) {

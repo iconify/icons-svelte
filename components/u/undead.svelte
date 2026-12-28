@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path class="ltnjqcbqj"/><path class="ltg4pzezu"/><path clip-rule="evenodd" class="zdtizwbms"/><path clip-rule="evenodd" class="khi54db_j"/><path class="v96q6z_pn"/><path clip-rule="evenodd" class="yglrba_qi"/></g>`;
+const content = `<g class="ft5dv1b6b"><path class="ltnjqcbqj"/><path class="ltg4pzezu"/><path class="zdtizwbms"/><path class="khi54db_j"/><path class="v96q6z_pn"/><path class="yglrba_qi"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token-branded:undead" {...props}></Icon>
 <style>

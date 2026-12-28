@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path class="uji2fbllt"/><path class="pifd29for"/><path class="uassz-cki"/><path class="fke1ocbiz"/><path class="mfmzottuc"/><path class="pvlyzmbwn"/><path class="bq3deebff"/><path class="ks_8g1bkq"/><path class="bgocmjbzs"/><path class="y9swoxbnj"/><path class="pnx5leq5z"/><path class="cbk4mvbic"/><path class="gftp0ab9c"/><path class="q8sn-xv2l"/><path class="k35qi0fln"/><path class="bdn7rs90r"/><path class="so4864k1y"/><path clip-rule="evenodd" class="zmgehzbev"/></g>`;
+const content = `<g class="ft5dv1b6b"><path class="uji2fbllt"/><path class="pifd29for"/><path class="uassz-cki"/><path class="fke1ocbiz"/><path class="mfmzottuc"/><path class="pvlyzmbwn"/><path class="bq3deebff"/><path class="ks_8g1bkq"/><path class="bgocmjbzs"/><path class="y9swoxbnj"/><path class="pnx5leq5z"/><path class="cbk4mvbic"/><path class="gftp0ab9c"/><path class="q8sn-xv2l"/><path class="k35qi0fln"/><path class="bdn7rs90r"/><path class="so4864k1y"/><path class="zmgehzbev"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token-branded:cmos" {...props}></Icon>
 <style>

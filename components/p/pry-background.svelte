@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path class="wute-9bsg"/><path class="rszcu_b3i"/><path class="j61demleo"/><path class="b2s0f6kyr"/><path class="faqa8-7bv"/><path class="t1oru6iha"/><path class="f691vob5a"/><path class="mtyw5jbrt"/><path class="xbcxs1njk"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path class="wute-9bsg"/><path class="rszcu_b3i"/><path class="j61demleo"/><path class="b2s0f6kyr"/><path class="faqa8-7bv"/><path class="t1oru6iha"/><path class="f691vob5a"/><path class="mtyw5jbrt"/><path class="xbcxs1njk"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token-branded:pry-background" {...props}></Icon>
 <style>
@@ -43,14 +43,13 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("M8.445 7.706q.212-.172.444-.324v3.062H6.62c.044-.142.088-.284.141-.422h1.685z");
 }
 
-:global(.py7ktqbvf) {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 :global(.rszcu_b3i) {
   fill: var(--svg-color--000, #000);
   d: path("M15.112 7.378c.155.107.302.214.444.33V10l1.676.004q.086.213.15.44h-2.27z");
+}
+
+:global(.t_ev7s-sv) {
+  d: path("M0 0h24v24H0z");
 }
 
 :global(.t1oru6iha) {

@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path class="dklyl40xv"/><path fill="url(#SVGwZIvEejJ)" clip-rule="evenodd" class="frmcr_bou"/><path class="v_vykh7iv"/><path class="g42urvhbk"/><path class="jgdsabc-x"/><path clip-rule="evenodd" class="uzrn6f27t"/><defs><linearGradient id="SVGwZIvEejJ" x1="14.058" x2="5.645" y1="1.254" y2="20.342" gradientUnits="userSpaceOnUse"><stop class="hmfiphj9y"/><stop offset="1" class="ht8zy-hyf"/></linearGradient></defs></g>`;
+const content = `<g class="ft5dv1b6b"><path class="dklyl40xv"/><path fill="url(#SVGwZIvEejJ)" class="frmcr_bou"/><path class="v_vykh7iv"/><path class="g42urvhbk"/><path class="jgdsabc-x"/><path class="uzrn6f27t"/><defs><linearGradient id="SVGwZIvEejJ" x1="14.058" x2="5.645" y1="1.254" y2="20.342" gradientUnits="userSpaceOnUse"><stop class="hmfiphj9y"/><stop offset="1" class="ht8zy-hyf"/></linearGradient></defs></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token-branded:fida" {...props}></Icon>
 <style>

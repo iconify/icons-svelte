@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path class="n_7kuvbad"/><path clip-rule="evenodd" class="sww1v8bmu"/><path clip-rule="evenodd" class="lc0jb5-lw"/><path class="oo5iik5sj"/><path class="vggq_ebde"/><path class="e4h2kkbqu"/><path clip-rule="evenodd" class="q0q2odb-s"/><path class="dbsivrx8l"/><path clip-rule="evenodd" class="hy29ky9-s"/><path class="qvr_py6nm"/><path clip-rule="evenodd" class="wwg60ofci"/><path class="ztbv-bbba"/><path class="nujc46b1d"/><path class="m0kkj0blt"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path class="n_7kuvbad"/><path class="sww1v8bmu"/><path class="lc0jb5-lw"/><path class="oo5iik5sj"/><path class="vggq_ebde"/><path class="e4h2kkbqu"/><path class="q0q2odb-s"/><path class="dbsivrx8l"/><path class="hy29ky9-s"/><path class="qvr_py6nm"/><path class="wwg60ofci"/><path class="ztbv-bbba"/><path class="nujc46b1d"/><path class="m0kkj0blt"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token-branded:goz-background" {...props}></Icon>
 <style>
@@ -60,11 +60,6 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("M15.172 12.96c0 2.028-1.977 3.426-3.172 4.09c-1.195-.66-3.172-2.062-3.172-4.094V8.344h6.344z");
 }
 
-:global(.py7ktqbvf) {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 :global(.q0q2odb-s) {
   fill: var(--svg-color--e42313, #e42313);
   fill-rule: evenodd;
@@ -80,6 +75,10 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   fill: var(--svg-color--e42313, #e42313);
   fill-rule: evenodd;
   d: path("M12 19.058a7.059 7.059 0 1 0 0-14.117a7.059 7.059 0 0 0 0 14.117m0 .471a7.53 7.53 0 1 0 0-15.058a7.53 7.53 0 0 0 0 15.058");
+}
+
+:global(.t_ev7s-sv) {
+  d: path("M0 0h24v24H0z");
 }
 
 :global(.vggq_ebde) {

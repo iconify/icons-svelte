@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="nplxrbcws"/><path clip-rule="evenodd" class="rh_jqrswi"/><path clip-rule="evenodd" class="b1vqsys4a"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="nplxrbcws"/><path class="rh_jqrswi"/><path class="b1vqsys4a"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token-branded:juris-background" {...props}></Icon>
 <style>
@@ -24,15 +24,14 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("M24 0H0v24h24z");
 }
 
-:global(.py7ktqbvf) {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 :global(.rh_jqrswi) {
   fill: var(--svg-color--fff, #fff);
   fill-rule: evenodd;
   d: path("M18.856 10.142a2320 2320 0 0 1-4.005 7.2H9.14L6.288 12.2l2.86-5.142h4.568L14.86 5H8.004L4 12.2c.968 1.747 3.019 5.434 3.996 7.2h8L20 12.2z");
+}
+
+:global(.t_ev7s-sv) {
+  d: path("M0 0h24v24H0z");
 }
 
 </style>

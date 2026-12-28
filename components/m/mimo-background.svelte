@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fill="url(#SVGLqpUvejF)" class="r4i437pya"/><path class="wzp01rb2d"/></g><defs><linearGradient id="SVGLqpUvejF" x1="6.631" x2="12.282" y1="8.81" y2="18.237" gradientUnits="userSpaceOnUse"><stop class="a5_plybwd"/><stop offset="1" class="f231scehu"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path fill="url(#SVGLqpUvejF)" class="r4i437pya"/><path class="wzp01rb2d"/></g><defs><linearGradient id="SVGLqpUvejF" x1="6.631" x2="12.282" y1="8.81" y2="18.237" gradientUnits="userSpaceOnUse"><stop class="a5_plybwd"/><stop offset="1" class="f231scehu"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token-branded:mimo-background" {...props}></Icon>
 <style>
@@ -21,13 +21,12 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fil
   fill: none;
 }
 
-:global(.py7ktqbvf) {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 :global(.r4i437pya) {
   d: path("M24 0H0v24h24z");
+}
+
+:global(.t_ev7s-sv) {
+  d: path("M0 0h24v24H0z");
 }
 
 :global(.wzp01rb2d) {

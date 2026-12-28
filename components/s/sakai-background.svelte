@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path class="h37zbxbsf"/><path class="dsuif_bzo"/><path class="ef_58gvyc"/><path class="rjf3ieunk"/><path class="vsvh8sbqi"/><path class="jzapiokjn"/><path class="klqmw4a8c"/><path class="ms2-yhb1h"/><path class="k0tjbq0ky"/><path class="pw5q0lb8b"/><path class="s0ahwbbjo"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path class="h37zbxbsf"/><path class="dsuif_bzo"/><path class="ef_58gvyc"/><path class="rjf3ieunk"/><path class="vsvh8sbqi"/><path class="jzapiokjn"/><path class="klqmw4a8c"/><path class="ms2-yhb1h"/><path class="k0tjbq0ky"/><path class="pw5q0lb8b"/><path class="s0ahwbbjo"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token-branded:sakai-background" {...props}></Icon>
 <style>
@@ -58,11 +58,6 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("m19.111 16l-3.555-2L12 16v4z");
 }
 
-:global(.py7ktqbvf) {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 :global(.rjf3ieunk) {
   fill: var(--svg-color--76e8b5, #76e8b5);
   d: path("M8.444 6L12 8l-3.556 2z");
@@ -71,6 +66,10 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
 :global(.s0ahwbbjo) {
   fill: var(--svg-color--348aa7, #348aa7);
   d: path("M15.556 10V6l3.555 2z");
+}
+
+:global(.t_ev7s-sv) {
+  d: path("M0 0h24v24H0z");
 }
 
 :global(.vsvh8sbqi) {

@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path class="yejov9bzr"/><path clip-rule="evenodd" class="ki60swbcy"/><path class="rrentebct"/><path class="xgreujnge"/><path class="l12h3r1be"/><path class="b2fay31ck"/><path class="j0x7d4vnl"/><path class="sbuqrtuux"/><path class="fqy-sbcqu"/><path class="k6w23sb7v"/><path class="oub-f2beh"/><path class="s-w-jfbtq"/><path class="az3aqifzm"/><path class="pgktdbckl"/><path class="ndltrislo"/><path class="rk8usbfmd"/><path class="fof50kbnk"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path class="yejov9bzr"/><path class="ki60swbcy"/><path class="rrentebct"/><path class="xgreujnge"/><path class="l12h3r1be"/><path class="b2fay31ck"/><path class="j0x7d4vnl"/><path class="sbuqrtuux"/><path class="fqy-sbcqu"/><path class="k6w23sb7v"/><path class="oub-f2beh"/><path class="s-w-jfbtq"/><path class="az3aqifzm"/><path class="pgktdbckl"/><path class="ndltrislo"/><path class="rk8usbfmd"/><path class="fof50kbnk"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token-branded:donut-background" {...props}></Icon>
 <style>
@@ -74,11 +74,6 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("M15.493 9.511a.843.843 0 0 1 1.227.205c.285.418.2 1-.195 1.307l-.463.355a.847.847 0 0 1-1.227-.204a.97.97 0 0 1 .196-1.307z");
 }
 
-:global(.py7ktqbvf) {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 :global(.rk8usbfmd) {
   fill: var(--svg-color--000, #000);
   d: path("M8.528 14.765a.855.855 0 0 1 1.156.37a.87.87 0 0 1-.369 1.16l-.956.497a.855.855 0 0 1-1.209-1.025a.87.87 0 0 1 .423-.504z");
@@ -97,6 +92,10 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
 :global(.sbuqrtuux) {
   fill: var(--svg-color--000, #000);
   d: path("M16.907 14.245c-.089-.396.142-.796.52-.89c.378-.097.756.147.845.543l.378 1.636c.088.396-.143.795-.52.889c-.378.098-.756-.147-.845-.542z");
+}
+
+:global(.t_ev7s-sv) {
+  d: path("M0 0h24v24H0z");
 }
 
 :global(.xgreujnge) {

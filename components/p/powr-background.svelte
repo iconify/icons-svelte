@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="jwg64abhl"/><path class="ue0l4jbrj"/><path class="zxmtnpbjp"/><path class="y25fjim3e"/><path class="ipyrjfbpz"/><path class="z-i4l_bpn"/><path class="whh5wvjzu"/><path class="ojvby90se"/><path class="r-shxbcnw"/><path class="by1tt_-1q"/><path class="w8dlvn3gr"/><path class="h_6xy8f1t"/><path class="w1twwlpjx"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="jwg64abhl"/><path class="ue0l4jbrj"/><path class="zxmtnpbjp"/><path class="y25fjim3e"/><path class="ipyrjfbpz"/><path class="z-i4l_bpn"/><path class="whh5wvjzu"/><path class="ojvby90se"/><path class="r-shxbcnw"/><path class="by1tt_-1q"/><path class="w8dlvn3gr"/><path class="h_6xy8f1t"/><path class="w1twwlpjx"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token-branded:powr-background" {...props}></Icon>
 <style>
@@ -42,15 +42,14 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   opacity: var(--svg-opacity--0-5, 0.5);
 }
 
-:global(.py7ktqbvf) {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 :global(.r-shxbcnw) {
   fill: var(--svg-color--fff, #fff);
   d: path("m11.97 20l-2.644-2.644l2.643-2.649l2.65 2.649z");
   opacity: var(--svg-opacity--0-55, 0.55);
+}
+
+:global(.t_ev7s-sv) {
+  d: path("M0 0h24v24H0z");
 }
 
 :global(.ue0l4jbrj) {
