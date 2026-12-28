@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/meteor-icons",
   "type": "module",
-  "version": "1.0.13",
+  "version": "1.0.14",
   "homepage": "https://icon-sets.iconify.design/meteor-icons/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "MIT",
@@ -230,6 +230,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/ban.svelte"
     },
+    "./bank": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/bank.svelte"
+    },
     "./barcode": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/barcode.svelte"
@@ -381,6 +385,10 @@
     "./camera": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/camera.svelte"
+    },
+    "./captions": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/captions.svelte"
     },
     "./carrot": {
       "types": "./types/gfwqskkx.d.ts",
@@ -670,6 +678,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/cross.svelte"
     },
+    "./crown": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/crown.svelte"
+    },
     "./cube": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/cube.svelte"
@@ -826,6 +838,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-down.svelte"
     },
+    "./file-history": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-history.svelte"
+    },
     "./file-lines": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-lines.svelte"
@@ -878,6 +894,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/flag.svelte"
     },
+    "./flask": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/flask.svelte"
+    },
     "./flipboard": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/flipboard.svelte"
@@ -921,6 +941,10 @@
     "./gamepad-modern": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/g/gamepad-modern.svelte"
+    },
+    "./gauge": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/g/gauge.svelte"
     },
     "./gear": {
       "types": "./types/gfwqskkx.d.ts",
@@ -1093,6 +1117,10 @@
     "./hexagon": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/h/hexagon.svelte"
+    },
+    "./history": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/h/history.svelte"
     },
     "./home": {
       "types": "./types/gfwqskkx.d.ts",
@@ -1506,6 +1534,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/pinterest.svelte"
     },
+    "./plane": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/plane.svelte"
+    },
     "./planet": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/planet.svelte"
@@ -1522,6 +1554,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/plus.svelte"
     },
+    "./pointer": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/pointer.svelte"
+    },
     "./power": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/power.svelte"
@@ -1537,6 +1573,10 @@
     "./prompt": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/p/prompt.svelte"
+    },
+    "./puzzle": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/p/puzzle.svelte"
     },
     "./qrcode": {
       "types": "./types/gfwqskkx.d.ts",
@@ -1598,6 +1638,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/rotate.svelte"
     },
+    "./route": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/route.svelte"
+    },
     "./row": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/row.svelte"
@@ -1610,9 +1654,17 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/rss.svelte"
     },
+    "./ruler": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/ruler.svelte"
+    },
     "./rust": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/rust.svelte"
+    },
+    "./scissors": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/scissors.svelte"
     },
     "./search": {
       "types": "./types/gfwqskkx.d.ts",
@@ -1758,6 +1810,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/sticker.svelte"
     },
+    "./store": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/store.svelte"
+    },
     "./strikethrough": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/strikethrough.svelte"
@@ -1805,6 +1861,10 @@
     "./table-sheet": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/table-sheet.svelte"
+    },
+    "./tablet": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/tablet.svelte"
     },
     "./tag": {
       "types": "./types/gfwqskkx.d.ts",
