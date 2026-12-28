@@ -7,6 +7,6 @@ import '../../css/v/v-vpnibfp.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="m3eb4sd6f"/><path clip-rule="evenodd" class="v-vpnibfp"/>`;
+const content = `<path class="m3eb4sd6f"/><path class="v-vpnibfp"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:xno" {...props}></Icon>

@@ -6,6 +6,6 @@ import '../../css/p/poq3ynbiy.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="poq3ynbiy"/>`;
+const content = `<path class="poq3ynbiy"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:saitama" {...props}></Icon>

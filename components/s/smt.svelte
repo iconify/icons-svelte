@@ -6,6 +6,6 @@ import '../../css/k/k7nf2wbln.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="k7nf2wbln"/>`;
+const content = `<path class="k7nf2wbln"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:smt" {...props}></Icon>

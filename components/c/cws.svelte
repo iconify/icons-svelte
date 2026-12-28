@@ -7,6 +7,6 @@ import '../../css/f/fckebnbbh.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="wtlmueb0q"/><path clip-rule="evenodd" class="fckebnbbh"/>`;
+const content = `<path class="wtlmueb0q"/><path class="fckebnbbh"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:cws" {...props}></Icon>

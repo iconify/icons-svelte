@@ -8,6 +8,6 @@ import '../../css/q/qapg4nbep.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="rvj5dzbtl"/><path class="inpc4rroq"/><path clip-rule="evenodd" class="qapg4nbep"/>`;
+const content = `<path class="rvj5dzbtl"/><path class="inpc4rroq"/><path class="qapg4nbep"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:fer" {...props}></Icon>

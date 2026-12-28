@@ -7,6 +7,6 @@ import '../../css/w/wzzwvy7vs.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="ueoqvskua"/><path class="wzzwvy7vs"/>`;
+const content = `<path class="ueoqvskua"/><path class="wzzwvy7vs"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:alcx" {...props}></Icon>

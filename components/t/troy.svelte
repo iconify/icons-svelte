@@ -8,6 +8,6 @@ import '../../css/j/j1it0mrui.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="avagvcb4q"/><path clip-rule="evenodd" class="ydk2xxbih"/><path class="j1it0mrui"/>`;
+const content = `<path class="avagvcb4q"/><path class="ydk2xxbih"/><path class="j1it0mrui"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:troy" {...props}></Icon>

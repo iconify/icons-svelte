@@ -6,6 +6,6 @@ import '../../css/b/brcwsrjui.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="brcwsrjui"/>`;
+const content = `<path class="brcwsrjui"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:wozx" {...props}></Icon>

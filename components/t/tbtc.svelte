@@ -6,6 +6,6 @@ import '../../css/q/qq36llb-i.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="qq36llb-i"/>`;
+const content = `<path class="qq36llb-i"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:tbtc" {...props}></Icon>

@@ -11,6 +11,6 @@ import '../../css/d/deicl5brl.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="gwmlxiynb"/><path clip-rule="evenodd" class="jdfmcfbkc"/><path class="yy8aoacbq"/><path class="efnborbkf"/><path class="feuxlfrmn"/><path clip-rule="evenodd" class="deicl5brl"/>`;
+const content = `<path class="gwmlxiynb"/><path class="jdfmcfbkc"/><path class="yy8aoacbq"/><path class="efnborbkf"/><path class="feuxlfrmn"/><path class="deicl5brl"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:fida" {...props}></Icon>

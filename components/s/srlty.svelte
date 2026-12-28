@@ -6,6 +6,6 @@ import '../../css/g/ghlx8ic-t.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="ghlx8ic-t"/>`;
+const content = `<path class="ghlx8ic-t"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:srlty" {...props}></Icon>

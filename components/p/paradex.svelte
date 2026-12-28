@@ -6,6 +6,6 @@ import '../../css/v/vx4um1rco.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="vx4um1rco"/>`;
+const content = `<path class="vx4um1rco"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:paradex" {...props}></Icon>

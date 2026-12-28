@@ -9,6 +9,6 @@ import '../../css/n/nzkrizz9p.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="c466a129i"/><path class="zysww9lsz"/><path class="um8cl-nkw"/><path clip-rule="evenodd" class="nzkrizz9p"/>`;
+const content = `<path class="c466a129i"/><path class="zysww9lsz"/><path class="um8cl-nkw"/><path class="nzkrizz9p"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:rail" {...props}></Icon>

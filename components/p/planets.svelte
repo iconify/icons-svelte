@@ -8,6 +8,6 @@ import '../../css/l/ltwci7nut.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="riomwtb3m"/><path class="xcwrauxib"/><path class="ltwci7nut"/>`;
+const content = `<path class="riomwtb3m"/><path class="xcwrauxib"/><path class="ltwci7nut"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:planets" {...props}></Icon>

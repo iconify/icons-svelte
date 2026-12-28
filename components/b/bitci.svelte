@@ -6,6 +6,6 @@ import '../../css/a/a_crekb6g.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="a_crekb6g"/>`;
+const content = `<path class="a_crekb6g"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:bitci" {...props}></Icon>

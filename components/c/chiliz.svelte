@@ -7,6 +7,6 @@ import '../../css/i/ichklriki.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="tewny_bsl"/><path clip-rule="evenodd" class="ichklriki"/>`;
+const content = `<path class="tewny_bsl"/><path class="ichklriki"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:chiliz" {...props}></Icon>

@@ -6,6 +6,6 @@ import '../../css/x/xy6_ilbhh.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="xy6_ilbhh"/>`;
+const content = `<path class="xy6_ilbhh"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:mean" {...props}></Icon>

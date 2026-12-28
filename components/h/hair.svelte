@@ -9,6 +9,6 @@ import '../../css/j/jfwgumbcn.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="qapg4nbep"/><path class="xtc8foe2n"/><path class="tqa0n8bym"/><path class="jfwgumbcn"/>`;
+const content = `<path class="qapg4nbep"/><path class="xtc8foe2n"/><path class="tqa0n8bym"/><path class="jfwgumbcn"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:hair" {...props}></Icon>

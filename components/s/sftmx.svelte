@@ -7,6 +7,6 @@ import '../../css/a/amj00lbxa.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="aa_s2gbth"/><path clip-rule="evenodd" class="amj00lbxa"/>`;
+const content = `<path class="aa_s2gbth"/><path class="amj00lbxa"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:sftmx" {...props}></Icon>

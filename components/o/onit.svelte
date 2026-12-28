@@ -6,6 +6,6 @@ import '../../css/t/tc9mwi-qz.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="tc9mwi-qz"/>`;
+const content = `<path class="tc9mwi-qz"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:onit" {...props}></Icon>

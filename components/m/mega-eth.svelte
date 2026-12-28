@@ -8,6 +8,6 @@ import '../../css/a/avb8i1b-g.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="gwzpwfbbu"/><path clip-rule="evenodd" class="ri95jlkhc"/><path class="avb8i1b-g"/>`;
+const content = `<path class="gwzpwfbbu"/><path class="ri95jlkhc"/><path class="avb8i1b-g"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:mega-eth" {...props}></Icon>

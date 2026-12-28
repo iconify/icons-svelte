@@ -6,6 +6,6 @@ import '../../css/c/coidrp9ng.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="coidrp9ng"/>`;
+const content = `<path class="coidrp9ng"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:klt" {...props}></Icon>

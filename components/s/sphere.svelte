@@ -6,6 +6,6 @@ import '../../css/i/icfnvtb-k.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="icfnvtb-k"/>`;
+const content = `<path class="icfnvtb-k"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:sphere" {...props}></Icon>

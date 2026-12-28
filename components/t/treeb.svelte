@@ -6,6 +6,6 @@ import '../../css/d/dfdl7e5aj.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="dfdl7e5aj"/>`;
+const content = `<path class="dfdl7e5aj"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:treeb" {...props}></Icon>

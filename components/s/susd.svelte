@@ -10,6 +10,6 @@ import '../../css/g/gna-ztm3m.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="q2bcx3mob"/><path class="efw24oblo"/><path class="r29q0j4dc"/><path class="uukhb0tao"/><path class="gna-ztm3m"/>`;
+const content = `<path class="q2bcx3mob"/><path class="efw24oblo"/><path class="r29q0j4dc"/><path class="uukhb0tao"/><path class="gna-ztm3m"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:susd" {...props}></Icon>

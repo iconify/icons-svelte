@@ -8,6 +8,6 @@ import '../../css/f/fy61_f-vm.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="nxdb5_76z"/><path clip-rule="evenodd" class="mq0bfxeqb"/><path class="fy61_f-vm"/>`;
+const content = `<path class="nxdb5_76z"/><path class="mq0bfxeqb"/><path class="fy61_f-vm"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:sushi" {...props}></Icon>

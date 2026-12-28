@@ -6,6 +6,6 @@ import '../../css/l/lxi8jpt5v.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="lxi8jpt5v"/>`;
+const content = `<path class="lxi8jpt5v"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:tron" {...props}></Icon>

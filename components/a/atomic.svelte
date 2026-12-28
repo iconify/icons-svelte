@@ -6,6 +6,6 @@ import '../../css/g/gv8g7sb_b.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="gv8g7sb_b"/>`;
+const content = `<path class="gv8g7sb_b"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:atomic" {...props}></Icon>

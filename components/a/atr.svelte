@@ -7,6 +7,6 @@ import '../../css/j/j7_i9vbmi.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="wkgqlmcvg"/><path class="j7_i9vbmi"/>`;
+const content = `<path class="wkgqlmcvg"/><path class="j7_i9vbmi"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:atr" {...props}></Icon>

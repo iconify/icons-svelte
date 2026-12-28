@@ -8,6 +8,6 @@ import '../../css/z/zmts5cclx.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="p92uzhv3v"/><path class="v_hbntbgs"/><path clip-rule="evenodd" class="zmts5cclx"/>`;
+const content = `<path class="p92uzhv3v"/><path class="v_hbntbgs"/><path class="zmts5cclx"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:luca" {...props}></Icon>

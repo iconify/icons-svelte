@@ -8,6 +8,6 @@ import '../../css/d/daur5ccoo.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="i-0j_gbpc"/><path clip-rule="evenodd" class="lxltxnh8y"/><path class="daur5ccoo"/>`;
+const content = `<path class="i-0j_gbpc"/><path class="lxltxnh8y"/><path class="daur5ccoo"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:hawk" {...props}></Icon>

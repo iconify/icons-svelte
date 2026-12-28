@@ -6,6 +6,6 @@ import '../../css/m/mvwgtebaj.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="mvwgtebaj"/>`;
+const content = `<path class="mvwgtebaj"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:dag" {...props}></Icon>

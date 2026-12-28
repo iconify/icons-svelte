@@ -9,6 +9,6 @@ import '../../css/a/a9osemp6h.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="ssdxi2bok"/><path class="b2qgwseyp"/><path class="lqp4slntg"/><path clip-rule="evenodd" class="a9osemp6h"/>`;
+const content = `<path class="ssdxi2bok"/><path class="b2qgwseyp"/><path class="lqp4slntg"/><path class="a9osemp6h"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:super-seed" {...props}></Icon>

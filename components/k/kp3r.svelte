@@ -6,6 +6,6 @@ import '../../css/g/g2hlhdbkw.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="g2hlhdbkw"/>`;
+const content = `<path class="g2hlhdbkw"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:kp3r" {...props}></Icon>

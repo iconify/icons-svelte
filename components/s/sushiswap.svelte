@@ -8,6 +8,6 @@ import '../../css/y/yokpzofkd.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g clip-rule="evenodd" class="n1lsf0bnc"><path class="cxmk01b3w"/><path class="yokpzofkd"/></g>`;
+const content = `<g class="n1lsf0bnc"><path class="cxmk01b3w"/><path class="yokpzofkd"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:sushiswap" {...props}></Icon>

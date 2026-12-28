@@ -7,6 +7,6 @@ import '../../css/g/g1vnq256e.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="xqs_ijbso"/><path class="g1vnq256e"/>`;
+const content = `<path class="xqs_ijbso"/><path class="g1vnq256e"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:fantom" {...props}></Icon>

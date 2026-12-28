@@ -7,6 +7,6 @@ import '../../css/k/kphbbgbvu.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="p9qs0v4_t"/><path class="kphbbgbvu"/>`;
+const content = `<path class="p9qs0v4_t"/><path class="kphbbgbvu"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:xprt" {...props}></Icon>

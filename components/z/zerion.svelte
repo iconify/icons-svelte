@@ -6,6 +6,6 @@ import '../../css/w/wmpd8_b-s.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="wmpd8_b-s"/>`;
+const content = `<path class="wmpd8_b-s"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:zerion" {...props}></Icon>

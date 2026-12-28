@@ -6,6 +6,6 @@ import '../../css/p/pary7iblg.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="pary7iblg"/>`;
+const content = `<path class="pary7iblg"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:ghny" {...props}></Icon>

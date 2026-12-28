@@ -6,6 +6,6 @@ import '../../css/w/wmepz7blb.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="wmepz7blb"/>`;
+const content = `<path class="wmepz7blb"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:aleph" {...props}></Icon>

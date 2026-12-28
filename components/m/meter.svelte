@@ -8,6 +8,6 @@ import '../../css/n/n4pad3bdb.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g clip-rule="evenodd" class="n1lsf0bnc"><path class="kxy9zjy5m"/><path class="n4pad3bdb"/></g>`;
+const content = `<g class="n1lsf0bnc"><path class="kxy9zjy5m"/><path class="n4pad3bdb"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:meter" {...props}></Icon>

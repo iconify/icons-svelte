@@ -7,6 +7,6 @@ import '../../css/k/kmh9fqkcc.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="t4r1u1cta"/><path class="kmh9fqkcc"/>`;
+const content = `<path class="t4r1u1cta"/><path class="kmh9fqkcc"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:qtum" {...props}></Icon>

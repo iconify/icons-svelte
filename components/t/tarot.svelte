@@ -6,6 +6,6 @@ import '../../css/m/mr6936bzt.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="mr6936bzt"/>`;
+const content = `<path class="mr6936bzt"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:tarot" {...props}></Icon>

@@ -6,6 +6,6 @@ import '../../css/s/sx4e6vbok.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="sx4e6vbok"/>`;
+const content = `<path class="sx4e6vbok"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:fpis" {...props}></Icon>

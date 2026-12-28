@@ -7,6 +7,6 @@ import '../../css/p/pf56m4b3o.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="vcocwydqh"/><path clip-rule="evenodd" class="pf56m4b3o"/>`;
+const content = `<path class="vcocwydqh"/><path class="pf56m4b3o"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:aevo" {...props}></Icon>

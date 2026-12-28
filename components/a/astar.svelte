@@ -12,6 +12,6 @@ import '../../css/z/zb0y1gryd.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="n83zn_bzc"/><path class="dbpj__cre"/><path class="mgi0k9bwq"/><path class="hu8xdko9s"/><path class="s-mc1cvtu"/><path class="d0fwjyg_x"/><path class="zb0y1gryd"/>`;
+const content = `<path class="n83zn_bzc"/><path class="dbpj__cre"/><path class="mgi0k9bwq"/><path class="hu8xdko9s"/><path class="s-mc1cvtu"/><path class="d0fwjyg_x"/><path class="zb0y1gryd"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:astar" {...props}></Icon>

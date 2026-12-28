@@ -6,6 +6,6 @@ import '../../css/s/splgddcpv.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="splgddcpv"/>`;
+const content = `<path class="splgddcpv"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:neo-x" {...props}></Icon>

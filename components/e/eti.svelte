@@ -6,6 +6,6 @@ import '../../css/k/ks4jvob4y.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="ks4jvob4y"/>`;
+const content = `<path class="ks4jvob4y"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:eti" {...props}></Icon>

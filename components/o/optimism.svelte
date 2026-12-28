@@ -6,6 +6,6 @@ import '../../css/d/dz2-91bzu.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="dz2-91bzu"/>`;
+const content = `<path class="dz2-91bzu"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:optimism" {...props}></Icon>

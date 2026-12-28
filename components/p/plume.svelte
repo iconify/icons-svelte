@@ -6,6 +6,6 @@ import '../../css/m/mmneijx0r.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="mmneijx0r"/>`;
+const content = `<path class="mmneijx0r"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:plume" {...props}></Icon>

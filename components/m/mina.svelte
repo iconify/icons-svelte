@@ -6,6 +6,6 @@ import '../../css/h/h5_s15unc.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="h5_s15unc"/>`;
+const content = `<path class="h5_s15unc"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:mina" {...props}></Icon>

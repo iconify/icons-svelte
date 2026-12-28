@@ -6,6 +6,6 @@ import '../../css/v/v40_13maw.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="v40_13maw"/>`;
+const content = `<path class="v40_13maw"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:wbt" {...props}></Icon>

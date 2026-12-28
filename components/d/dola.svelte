@@ -7,6 +7,6 @@ import '../../css/r/rwk1vccqi.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="sf70dbbds"/><path class="rwk1vccqi"/>`;
+const content = `<path class="sf70dbbds"/><path class="rwk1vccqi"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:dola" {...props}></Icon>

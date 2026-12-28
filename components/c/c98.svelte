@@ -6,6 +6,6 @@ import '../../css/r/rdsb-idre.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="rdsb-idre"/>`;
+const content = `<path class="rdsb-idre"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:c98" {...props}></Icon>

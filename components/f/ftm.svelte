@@ -7,6 +7,6 @@ import '../../css/w/wgjjxmigs.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="m6pwpnejz"/><path class="wgjjxmigs"/>`;
+const content = `<path class="m6pwpnejz"/><path class="wgjjxmigs"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:ftm" {...props}></Icon>

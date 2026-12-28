@@ -6,6 +6,6 @@ import '../../css/k/kegl7dpms.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="kegl7dpms"/>`;
+const content = `<path class="kegl7dpms"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:kwai" {...props}></Icon>

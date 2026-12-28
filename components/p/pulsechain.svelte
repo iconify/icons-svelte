@@ -6,6 +6,6 @@ import '../../css/d/d86hyrbtt.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="d86hyrbtt"/>`;
+const content = `<path class="d86hyrbtt"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:pulsechain" {...props}></Icon>

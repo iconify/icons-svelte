@@ -7,6 +7,6 @@ import '../../css/f/fgtzzk1mv.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="l3-5_c46r"/><path class="fgtzzk1mv"/>`;
+const content = `<path class="l3-5_c46r"/><path class="fgtzzk1mv"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:wagmigames" {...props}></Icon>

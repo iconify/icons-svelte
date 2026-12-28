@@ -6,6 +6,6 @@ import '../../css/l/l6ybm_0wd.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="l6ybm_0wd"/>`;
+const content = `<path class="l6ybm_0wd"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:ooki" {...props}></Icon>

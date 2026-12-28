@@ -7,6 +7,6 @@ import '../../css/j/ji6cdtapd.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="cikj799ze"/><path clip-rule="evenodd" class="ji6cdtapd"/>`;
+const content = `<path class="cikj799ze"/><path class="ji6cdtapd"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:let" {...props}></Icon>

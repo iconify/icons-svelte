@@ -7,6 +7,6 @@ import '../../css/q/q2qrt1hqd.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="l5xz9zb8a"/><path clip-rule="evenodd" class="q2qrt1hqd"/>`;
+const content = `<path class="l5xz9zb8a"/><path class="q2qrt1hqd"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:lpnt" {...props}></Icon>

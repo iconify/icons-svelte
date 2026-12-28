@@ -6,6 +6,6 @@ import '../../css/h/hxs0vnbaf.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="hxs0vnbaf"/>`;
+const content = `<path class="hxs0vnbaf"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:tlos" {...props}></Icon>

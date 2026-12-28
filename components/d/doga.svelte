@@ -9,6 +9,6 @@ import '../../css/u/u4n-q8ifu.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="iy3vbebii"/><path class="pshtltbvx"/><path clip-rule="evenodd" class="yax9-yihq"/><path class="u4n-q8ifu"/>`;
+const content = `<path class="iy3vbebii"/><path class="pshtltbvx"/><path class="yax9-yihq"/><path class="u4n-q8ifu"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:doga" {...props}></Icon>

@@ -6,6 +6,6 @@ import '../../css/h/hamr9_e6u.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="hamr9_e6u"/>`;
+const content = `<path class="hamr9_e6u"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:vpad" {...props}></Icon>

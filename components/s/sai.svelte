@@ -6,6 +6,6 @@ import '../../css/d/dl_94nbde.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="dl_94nbde"/>`;
+const content = `<path class="dl_94nbde"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:sai" {...props}></Icon>

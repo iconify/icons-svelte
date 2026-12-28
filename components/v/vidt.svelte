@@ -6,6 +6,6 @@ import '../../css/x/x99ip2bfh.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="x99ip2bfh"/>`;
+const content = `<path class="x99ip2bfh"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:vidt" {...props}></Icon>

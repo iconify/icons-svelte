@@ -7,6 +7,6 @@ import '../../css/p/pm0grmbol.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="zzqt9rbax"/><path class="pm0grmbol"/>`;
+const content = `<path class="zzqt9rbax"/><path class="pm0grmbol"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:cnd" {...props}></Icon>

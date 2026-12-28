@@ -9,6 +9,6 @@ import '../../css/a/aejponlie.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="pxm86wb9r"/><path clip-rule="evenodd" class="j7x77swvu"/><path class="hagay2vjp"/><path class="aejponlie"/>`;
+const content = `<path class="pxm86wb9r"/><path class="j7x77swvu"/><path class="hagay2vjp"/><path class="aejponlie"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:vxv" {...props}></Icon>

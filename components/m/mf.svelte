@@ -6,6 +6,6 @@ import '../../css/r/rydvi-yuh.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="rydvi-yuh"/>`;
+const content = `<path class="rydvi-yuh"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:mf" {...props}></Icon>

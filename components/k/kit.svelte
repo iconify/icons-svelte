@@ -6,6 +6,6 @@ import '../../css/d/dmaznebmg.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="dmaznebmg"/>`;
+const content = `<path class="dmaznebmg"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:kit" {...props}></Icon>

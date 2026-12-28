@@ -9,6 +9,6 @@ import '../../css/l/lxpaeopia.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="il0u59btn"/><path class="ai9whoirx"/><path clip-rule="evenodd" class="av0edef4u"/><path clip-rule="evenodd" class="lxpaeopia"/>`;
+const content = `<path class="il0u59btn"/><path class="ai9whoirx"/><path class="av0edef4u"/><path class="lxpaeopia"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:ethereum" {...props}></Icon>

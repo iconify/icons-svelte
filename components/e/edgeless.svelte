@@ -6,6 +6,6 @@ import '../../css/m/m10uxt63m.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="m10uxt63m"/>`;
+const content = `<path class="m10uxt63m"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:edgeless" {...props}></Icon>

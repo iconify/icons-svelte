@@ -9,6 +9,6 @@ import '../../css/m/mxgqkob2w.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="n8o7tqwml"/><path clip-rule="evenodd" class="d-cv43blx"/><path class="et53a2b1s"/><path class="mxgqkob2w"/>`;
+const content = `<path class="n8o7tqwml"/><path class="d-cv43blx"/><path class="et53a2b1s"/><path class="mxgqkob2w"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:cbx" {...props}></Icon>

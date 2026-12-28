@@ -8,6 +8,6 @@ import '../../css/z/z9_diac_i.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="gn2e4nb2l"/><path class="tr3-hqbzp"/><path class="z9_diac_i"/>`;
+const content = `<path class="gn2e4nb2l"/><path class="tr3-hqbzp"/><path class="z9_diac_i"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:nbt" {...props}></Icon>

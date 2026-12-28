@@ -6,6 +6,6 @@ import '../../css/z/zmaldu_ew.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="zmaldu_ew"/>`;
+const content = `<path class="zmaldu_ew"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:btg" {...props}></Icon>

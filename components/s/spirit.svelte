@@ -7,6 +7,6 @@ import '../../css/n/nr--xqbvo.css';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="coopzbbjy"/><path clip-rule="evenodd" class="nr--xqbvo"/>`;
+const content = `<path class="coopzbbjy"/><path class="nr--xqbvo"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="token:spirit" {...props}></Icon>
