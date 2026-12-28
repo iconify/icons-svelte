@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/lucide",
   "type": "module",
-  "version": "1.0.102",
+  "version": "1.0.103",
   "homepage": "https://icon-sets.iconify.design/lucide/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "ISC",
@@ -589,6 +589,10 @@
     "./badge-minus": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/badge-minus.svelte"
+    },
+    "./badge-off": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/badge-off.svelte"
     },
     "./badge-percent": {
       "types": "./types/gfwqskkx.d.ts",
@@ -1326,9 +1330,21 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/calendar-cog.svelte"
     },
+    "./calendar-day-first": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/calendar-day-first.svelte"
+    },
+    "./calendar-day-last": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/calendar-day-last.svelte"
+    },
     "./calendar-days": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/calendar-days.svelte"
+    },
+    "./calendar-dot": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/calendar-dot.svelte"
     },
     "./calendar-fold": {
       "types": "./types/gfwqskkx.d.ts",
@@ -1458,9 +1474,17 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/car-front.svelte"
     },
+    "./car-plug": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/car-plug.svelte"
+    },
     "./car-taxi-front": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/car-taxi-front.svelte"
+    },
+    "./car-zap": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/car-zap.svelte"
     },
     "./caravan": {
       "types": "./types/gfwqskkx.d.ts",
@@ -8182,6 +8206,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/tag.svelte"
     },
+    "./tag-cog": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/tag-cog.svelte"
+    },
     "./tag-plus": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/tag-plus.svelte"
@@ -8677,6 +8705,10 @@
     "./user-check": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/u/user-check.svelte"
+    },
+    "./user-clock": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/u/user-clock.svelte"
     },
     "./user-cog": {
       "types": "./types/gfwqskkx.d.ts",
