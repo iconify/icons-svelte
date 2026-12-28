@@ -1,0 +1,30 @@
+<script>
+import Icon from '@iconify/css-svelte';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="gp_8x1bzb"><path class="h11-f3b1y"/><path class="g9ji4ykiu"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="keyline-icons:printer-3d-sharp-two-tone" {...props}></Icon>
+<style>
+:global(.g9ji4ykiu) {
+  d: path("M8 2L16 2L16 7L13 10L11 10L8 7L8 2ZM1 4L8 4M16 4L23 4M7 14L17 14M5 18L19 18M3 22L21 22");
+}
+
+:global(.gp_8x1bzb) {
+  fill: none;
+  stroke: currentColor;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+:global(.h11-f3b1y) {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M7 2C7 1.4477 7.4477 1 8 1L16 1C16.5523 1 17 1.4477 17 2L17 7C17 7.2652 16.8946 7.5196 16.7071 7.7071L13.7071 10.7071C13.5196 10.8946 13.2652 11 13 11L11 11C10.7348 11 10.4804 10.8946 10.2929 10.7071L7.2929 7.7071C7.1054 7.5196 7 7.2652 7 7Z");
+  stroke: none;
+}
+
+</style>
