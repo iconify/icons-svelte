@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/vscode-icons",
   "type": "module",
-  "version": "1.0.84",
+  "version": "1.0.85",
   "homepage": "https://icon-sets.iconify.design/vscode-icons/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "MIT",
@@ -914,6 +914,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-design-tokens.svelte"
     },
+    "./file-type-devbox": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-devbox.svelte"
+    },
     "./file-type-devcontainer": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-devcontainer.svelte"
@@ -925,6 +929,10 @@
     "./file-type-devprune": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-devprune.svelte"
+    },
+    "./file-type-devspace": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-devspace.svelte"
     },
     "./file-type-devvit": {
       "types": "./types/gfwqskkx.d.ts",
@@ -1274,6 +1282,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-font.svelte"
     },
+    "./file-type-foreman": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-foreman.svelte"
+    },
     "./file-type-formkit": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-formkit.svelte"
@@ -1413,6 +1425,10 @@
     "./file-type-gitlab": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-gitlab.svelte"
+    },
+    "./file-type-gitleaks": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-gitleaks.svelte"
     },
     "./file-type-gitpod": {
       "types": "./types/gfwqskkx.d.ts",
@@ -1737,6 +1753,10 @@
     "./file-type-imgbot": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-imgbot.svelte"
+    },
+    "./file-type-importsort": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-importsort.svelte"
     },
     "./file-type-inc": {
       "types": "./types/gfwqskkx.d.ts",
@@ -2186,6 +2206,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-light-deno.svelte"
     },
+    "./file-type-light-devbox": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-light-devbox.svelte"
+    },
     "./file-type-light-devenv": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-light-devenv.svelte"
@@ -2257,6 +2281,10 @@
     "./file-type-light-gamemaker2": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-light-gamemaker2.svelte"
+    },
+    "./file-type-light-gitleaks": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-light-gitleaks.svelte"
     },
     "./file-type-light-gradle": {
       "types": "./types/gfwqskkx.d.ts",
@@ -2357,6 +2385,10 @@
     "./file-type-light-mailing": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-light-mailing.svelte"
+    },
+    "./file-type-light-mako": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-light-mako.svelte"
     },
     "./file-type-light-markuplint": {
       "types": "./types/gfwqskkx.d.ts",
@@ -2714,6 +2746,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-light-wesl.svelte"
     },
+    "./file-type-light-wpcli": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-light-wpcli.svelte"
+    },
     "./file-type-light-xfl": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-light-xfl.svelte"
@@ -2737,6 +2773,10 @@
     "./file-type-light-zeit": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-light-zeit.svelte"
+    },
+    "./file-type-light-zenodo": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-light-zenodo.svelte"
     },
     "./file-type-lighthouse": {
       "types": "./types/gfwqskkx.d.ts",
@@ -2786,6 +2826,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-lolcode.svelte"
     },
+    "./file-type-lottie": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-lottie.svelte"
+    },
     "./file-type-lsl": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-lsl.svelte"
@@ -2813,6 +2857,10 @@
     "./file-type-mailing": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-mailing.svelte"
+    },
+    "./file-type-mako": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-mako.svelte"
     },
     "./file-type-manifest": {
       "types": "./types/gfwqskkx.d.ts",
@@ -2993,6 +3041,10 @@
     "./file-type-mson": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-mson.svelte"
+    },
+    "./file-type-mssql": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-mssql.svelte"
     },
     "./file-type-msw": {
       "types": "./types/gfwqskkx.d.ts",
@@ -4086,6 +4138,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-red.svelte"
     },
+    "./file-type-redis": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-redis.svelte"
+    },
     "./file-type-registry": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-registry.svelte"
@@ -4454,6 +4510,18 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-solidity.svelte"
     },
+    "./file-type-sonarqube": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-sonarqube.svelte"
+    },
+    "./file-type-sonarqubecloud": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-sonarqubecloud.svelte"
+    },
+    "./file-type-sonarqubeide": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-sonarqubeide.svelte"
+    },
     "./file-type-source": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-source.svelte"
@@ -4589,6 +4657,10 @@
     "./file-type-swagger": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-swagger.svelte"
+    },
+    "./file-type-swan": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-swan.svelte"
     },
     "./file-type-swc": {
       "types": "./types/gfwqskkx.d.ts",
@@ -4930,6 +5002,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-vbproj.svelte"
     },
+    "./file-type-vcpkg": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-vcpkg.svelte"
+    },
     "./file-type-vcxproj": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-vcxproj.svelte"
@@ -5126,6 +5202,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-word2.svelte"
     },
+    "./file-type-wpcli": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-wpcli.svelte"
+    },
     "./file-type-wpml": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-wpml.svelte"
@@ -5233,6 +5313,14 @@
     "./file-type-zeit": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/file-type-zeit.svelte"
+    },
+    "./file-type-zenodo": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-zenodo.svelte"
+    },
+    "./file-type-zenscript": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/file-type-zenscript.svelte"
     },
     "./file-type-zensical": {
       "types": "./types/gfwqskkx.d.ts",
@@ -5561,6 +5649,22 @@
     "./folder-type-cmake-opened": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-type-cmake-opened.svelte"
+    },
+    "./folder-type-cnab": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-cnab.svelte"
+    },
+    "./folder-type-cnab-opened": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-cnab-opened.svelte"
+    },
+    "./folder-type-coderabbit": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-coderabbit.svelte"
+    },
+    "./folder-type-coderabbit-opened": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-coderabbit-opened.svelte"
     },
     "./folder-type-common": {
       "types": "./types/gfwqskkx.d.ts",
@@ -6402,6 +6506,14 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-type-log-opened.svelte"
     },
+    "./folder-type-lottie": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-lottie.svelte"
+    },
+    "./folder-type-lottie-opened": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-lottie-opened.svelte"
+    },
     "./folder-type-lua": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-type-lua.svelte"
@@ -6538,6 +6650,14 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-type-mongodb-opened.svelte"
     },
+    "./folder-type-mssql": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-mssql.svelte"
+    },
+    "./folder-type-mssql-opened": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-mssql-opened.svelte"
+    },
     "./folder-type-mypy": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-type-mypy.svelte"
@@ -6666,6 +6786,14 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-type-opencode-opened.svelte"
     },
+    "./folder-type-openid": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-openid.svelte"
+    },
+    "./folder-type-openid-opened": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-openid-opened.svelte"
+    },
     "./folder-type-package": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-type-package.svelte"
@@ -6769,6 +6897,14 @@
     "./folder-type-ravendb-opened": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-type-ravendb-opened.svelte"
+    },
+    "./folder-type-recoil": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-recoil.svelte"
+    },
+    "./folder-type-recoil-opened": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-recoil-opened.svelte"
     },
     "./folder-type-redhat": {
       "types": "./types/gfwqskkx.d.ts",
@@ -6897,6 +7033,22 @@
     "./folder-type-snaplet-opened": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-type-snaplet-opened.svelte"
+    },
+    "./folder-type-sonarqube": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-sonarqube.svelte"
+    },
+    "./folder-type-sonarqube-opened": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-sonarqube-opened.svelte"
+    },
+    "./folder-type-sonarqubeide": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-sonarqubeide.svelte"
+    },
+    "./folder-type-sonarqubeide-opened": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-sonarqubeide-opened.svelte"
     },
     "./folder-type-spin": {
       "types": "./types/gfwqskkx.d.ts",
@@ -7089,6 +7241,14 @@
     "./folder-type-vagrant-opened": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-type-vagrant-opened.svelte"
+    },
+    "./folder-type-vcpkg": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-vcpkg.svelte"
+    },
+    "./folder-type-vcpkg-opened": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-type-vcpkg-opened.svelte"
     },
     "./folder-type-vercel": {
       "types": "./types/gfwqskkx.d.ts",
