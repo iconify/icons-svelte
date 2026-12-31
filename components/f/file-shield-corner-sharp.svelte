@@ -5,17 +5,17 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="r6tsoab0n"/>`;
+const content = `<path class="qaw_s2m_v"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:file-shield-corner-sharp" {...props}></Icon>
 <style>
-:global(.r6tsoab0n) {
+:global(.qaw_s2m_v) {
   fill: none;
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M13 3H5v18h6.567M19 11V9m-6-6l6 6m-6-6v6h6m-1 6h3v2c0 2-1.25 3.25-3 4c-1.75-.75-3-2-3-4v-2z");
+  d: path("M13 3H5v18h6.567M19 11V9m-6-6l6 6m-6-6v6h6m-1 6q1.5 1 3 1v1c0 2-1.25 3.25-3 4c-1.75-.75-3-2-3-4v-1q1.5 0 3-1");
 }
 
 </style>

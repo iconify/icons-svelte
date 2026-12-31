@@ -1,0 +1,25 @@
+<script>
+import Icon from '@iconify/css-svelte';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="cuyn6tgcc"><path class="qebz58hxe"/><path class="d09z33sio"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:square-progress-half-bulk" {...props}></Icon>
+<style>
+:global(.cuyn6tgcc) {
+  fill: currentColor;
+}
+
+:global(.d09z33sio) {
+  d: path("M11 7a1 1 0 0 1 1-1a5.9 5.9 0 0 1 2.336.472c.713.3 1.361.737 1.907 1.285A5.98 5.98 0 0 1 18 12a5.97 5.97 0 0 1-1.757 4.243a6 6 0 0 1-1.907 1.285A5.9 5.9 0 0 1 12 18a1 1 0 0 1-1-1Zm2 8.875a4.002 4.002 0 0 0 0-7.75Z");
+}
+
+:global(.qebz58hxe) {
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M2 5a3 3 0 0 1 3-3h14a3 3 0 0 1 3 3v14a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3Z");
+}
+
+</style>

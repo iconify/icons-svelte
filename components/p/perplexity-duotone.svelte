@@ -1,0 +1,21 @@
+<script>
+import Icon from '@iconify/css-svelte';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<path class="c-qqf032s"/>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:perplexity-duotone" {...props}></Icon>
+<style>
+:global(.c-qqf032s) {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 3v18M7 9V4l5 5l5-5v5M7 21v-7l5-5l5 5v7M7 21l5-5l5 5M7 15H3V9h18v6h-4");
+}
+
+</style>

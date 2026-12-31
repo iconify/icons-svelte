@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="cuyn6tgcc"><path class="nciz9v9-c"/><path class="mk3e33uej"/></g>`;
+const content = `<g class="cuyn6tgcc"><path class="txm7iccfk"/><path class="w3mne80_s"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:drop-shadow-bulk-sharp" {...props}></Icon>
 <style>
@@ -13,13 +13,13 @@ const content = `<g class="cuyn6tgcc"><path class="nciz9v9-c"/><path class="mk3e
   fill: currentColor;
 }
 
-:global(.mk3e33uej) {
-  d: path("M20 7a1 1 0 0 1 2 0v14a1 1 0 0 1-1 1H7a1 1 0 0 1 0-2h13Z");
+:global(.txm7iccfk) {
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M17 6h4a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1h9V7a1 1 0 0 1 1-1");
 }
 
-:global(.nciz9v9-c) {
-  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
-  d: path("M3 2h12a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1");
+:global(.w3mne80_s) {
+  d: path("M2 17V3a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1");
 }
 
 </style>

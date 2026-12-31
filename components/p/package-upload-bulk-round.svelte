@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="cuyn6tgcc"><path class="ozzv6mtrh"/><path class="y7qsxqb_z"/></g>`;
+const content = `<g class="cuyn6tgcc"><path class="m-9pcubhu"/><path class="y7qsxqb_z"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:package-upload-bulk-round" {...props}></Icon>
 <style>
@@ -13,9 +13,9 @@ const content = `<g class="cuyn6tgcc"><path class="ozzv6mtrh"/><path class="y7qs
   fill: currentColor;
 }
 
-:global(.ozzv6mtrh) {
+:global(.m-9pcubhu) {
   fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
-  d: path("m3.106 7.553l1-2C4.848 4.069 6.307 3 8 3h8c1.693 0 3.152 1.069 3.894 2.553l1 2c.07.139.106.292.106.447v8a5 5 0 0 1-1.464 3.536A5 5 0 0 1 16 21H8a5 5 0 0 1-5-5V8c0-.155.036-.308.106-.447");
+  d: path("M4.106 5.553C4.848 4.069 6.307 3 8 3h8c1.693 0 3.152 1.069 3.894 2.553l1 2c.07.139.106.292.106.447v8a5 5 0 0 1-1.464 3.536A5 5 0 0 1 16 21H8a5 5 0 0 1-5-5V8c0-.155.036-.308.106-.447Z");
 }
 
 :global(.y7qsxqb_z) {

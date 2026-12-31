@@ -5,13 +5,13 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="a8bqnxjps"/>`;
+const content = `<path class="nds2bwbvh"/>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:window-minus-fill-sharp" {...props}></Icon>
 <style>
-:global(.a8bqnxjps) {
+:global(.nds2bwbvh) {
   fill: currentColor;
-  d: path("M2 20V4a1 1 0 0 1 1-1h18a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1m2-1h16V9H4Zm5-6h6a1 1 0 0 1 0 2H9a1 1 0 0 1 0-2");
+  d: path("M22 7H2V4a1 1 0 0 1 1-1h18a1 1 0 0 1 1 1Zm0 2v11a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V9Zm-7 5H9a1 1 0 0 0 0 2h6a1 1 0 0 0 0-2");
 }
 
 </style>

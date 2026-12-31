@@ -5,12 +5,17 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="s96axeblp"/><path class="efwzxob8a"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="izd9lacbg"/><path class="b2jsh3bku"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:shield-help-duocolor" {...props}></Icon>
 <style>
-:global(.efwzxob8a) {
-  d: path("M12 3h6a2 2 0 0 1 2 2v5c0 5.5-3.5 9-8 11c-4.5-2-8-5.5-8-11V5a2 2 0 0 1 2-2z");
+:global(.b2jsh3bku) {
+  d: path("M12 3q3.5 3 7 3a1 1 0 0 1 1 1v3c0 5.5-3.5 9-8 11c-4.5-2-8-5.5-8-11V7a1 1 0 0 1 1-1q3.5 0 7-3");
+}
+
+:global(.izd9lacbg) {
+  stroke-opacity: 0.4;
+  d: path("M10 11a2 2 0 1 1 2 2m0 3h.01");
 }
 
 :global(.nrj6p8qat) {
@@ -19,11 +24,6 @@ const content = `<g class="nrj6p8qat"><path class="s96axeblp"/><path class="efwz
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-}
-
-:global(.s96axeblp) {
-  stroke-opacity: 0.4;
-  d: path("M10 10a2 2 0 1 1 2 2m0 3h.01");
 }
 
 </style>

@@ -5,21 +5,21 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="cuyn6tgcc"><path class="lnef9ckzr"/><path class="ahc7rpbtm"/></g>`;
+const content = `<g class="cuyn6tgcc"><path class="tir6rpbaj"/><path class="k2kjdac-x"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:shield-info-bulk-round" {...props}></Icon>
 <style>
-:global(.ahc7rpbtm) {
-  d: path("M12 6h.01a1 1 0 0 1 0 2H12a1 1 0 0 1 0-2m1 4v4a1 1 0 0 1-2 0v-4a1 1 0 0 1 2 0");
-}
-
 :global(.cuyn6tgcc) {
   fill: currentColor;
 }
 
-:global(.lnef9ckzr) {
+:global(.k2kjdac-x) {
+  d: path("M12 7h.01a1 1 0 0 1 0 2H12a1 1 0 0 1 0-2m1 4v4a1 1 0 0 1-2 0v-4a1 1 0 0 1 2 0");
+}
+
+:global(.tir6rpbaj) {
   fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
-  d: path("M8 2h8a5 5 0 0 1 5 5v3c-.001 5.712-3.495 9.647-8.594 11.914a1 1 0 0 1-.812 0C6.495 19.647 3.001 15.712 3 10V7a5 5 0 0 1 5-5");
+  d: path("M21 7v3c-.001 5.712-3.495 9.647-8.594 11.914a1 1 0 0 1-.812 0C6.495 19.647 3.001 15.712 3 10V7a2 2 0 0 1 2-2c2.405-.001 4.569-1.235 6.349-2.759a1 1 0 0 1 1.302 0C14.431 3.765 16.595 4.999 19 5a2 2 0 0 1 2 2");
 }
 
 </style>

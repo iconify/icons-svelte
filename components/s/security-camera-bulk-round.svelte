@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="cuyn6tgcc"><path class="a_y186mvb"/><path class="h_4kdmbmy"/></g>`;
+const content = `<g class="cuyn6tgcc"><path class="a_y186mvb"/><path class="glni5ac-e"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:security-camera-bulk-round" {...props}></Icon>
 <style>
@@ -18,8 +18,8 @@ const content = `<g class="cuyn6tgcc"><path class="a_y186mvb"/><path class="h_4k
   fill: currentColor;
 }
 
-:global(.h_4kdmbmy) {
-  d: path("m16.571 6.74l.518 1.932a1 1 0 0 1-1.932.518l-.518-1.932a1 1 0 0 1 1.932-.518M13 13.141V16h5a1 1 0 0 1 2 0v5a1 1 0 0 1-2 0v-3h-6a1 1 0 0 1-1-1v-3.859a1 1 0 0 1 2 0");
+:global(.glni5ac-e) {
+  d: path("m16.571 6.74l.518 1.932a1 1 0 0 1-1.932.518l-.518-1.932a1 1 0 0 1 1.932-.518M13 13.141V15a.997.997 0 0 0 1 1h4a1 1 0 0 1 2 0v5a1 1 0 0 1-2 0v-3h-4a3 3 0 0 1-3-3v-1.859a1 1 0 0 1 2 0");
 }
 
 </style>

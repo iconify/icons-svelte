@@ -1,0 +1,30 @@
+<script>
+import Icon from '@iconify/css-svelte';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="ft5dv1b6b"><path class="ljicd8d5f"/><path class="yc_9azbie"/></g>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:webcam-off-duotone-sharp" {...props}></Icon>
+<style>
+:global(.ft5dv1b6b) {
+  fill: none;
+}
+
+:global(.ljicd8d5f) {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
+  d: path("M11.062 3.062a7 7 0 0 1 7.876 7.876ZM16.95 14.95a7 7 0 0 1-9.9-9.9Z");
+}
+
+:global(.yc_9azbie) {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7.05 5.05a7 7 0 0 0 9.9 9.9m1.988-4.012q.061-.46.062-.938a7 7 0 0 0-7.938-6.938M9.88 7.88a3 3 0 0 0 4.243 4.243M12 17v4m-4 0h8M4 2l18 18");
+}
+
+</style>

@@ -5,7 +5,7 @@ import Icon from '@iconify/css-svelte';
 let {width, height, ...props} = $props();
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path class="j7nzb9dqz"/><path class="aotm4fb4q"/></g>`;
+const content = `<g class="ft5dv1b6b"><path class="tcjc-bv4c"/><path class="aotm4fb4q"/></g>`;
 </script>
 <Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:megaphone-duotone-sharp" {...props}></Icon>
 <style>
@@ -21,10 +21,10 @@ const content = `<g class="ft5dv1b6b"><path class="j7nzb9dqz"/><path class="aotm
   fill: none;
 }
 
-:global(.j7nzb9dqz) {
+:global(.tcjc-bv4c) {
   fill: currentColor;
   fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
-  d: path("M21 3v16l-10-5V8Z");
+  d: path("m11 8l10-5v16l-10-5Z");
 }
 
 </style>

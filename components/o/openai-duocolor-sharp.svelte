@@ -1,0 +1,21 @@
+<script>
+import Icon from '@iconify/css-svelte';
+
+/** @type {{width?: string; height?: string;}} */
+let {width, height, ...props} = $props();
+
+const viewBox = {"width":24,"height":24};
+const content = `<path class="q5pifusvz"/>`;
+</script>
+<Icon width={width} height={height} viewBox={viewBox} content={content} fallback="coolicons:openai-duocolor-sharp" {...props}></Icon>
+<style>
+:global(.q5pifusvz) {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m12 9.229l5.4 3.117V17.4a3 3 0 0 1-5.803 1.068m2.803-7.854v6.236l-4.377 2.527a3 3 0 0 1-3.826-4.492m8.203-1.499L9 16.503l-4.377-2.526A3 3 0 0 1 6.6 8.417m5.4 6.354l-5.4-3.117V6.6a3 3 0 0 1 5.803-1.068M9.6 13.386V7.15l4.377-2.527a3 3 0 0 1 3.826 4.492M9.6 10.614L15 7.497l4.377 2.526a3 3 0 0 1-1.977 5.56");
+}
+
+</style>
