@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/material-icon-theme",
   "type": "module",
-  "version": "1.0.53",
+  "version": "1.0.54",
   "homepage": "https://icon-sets.iconify.design/material-icon-theme/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "MIT",
@@ -2802,6 +2802,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-views-open.svelte"
     },
+    "./folder-vite": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-vite.svelte"
+    },
     "./folder-vm": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-vm.svelte"
@@ -3229,6 +3233,10 @@
     "./jinja-light": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/j/jinja-light.svelte"
+    },
+    "./js-beautify": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/j/js-beautify.svelte"
     },
     "./jsconfig": {
       "types": "./types/gfwqskkx.d.ts",
