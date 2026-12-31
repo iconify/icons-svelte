@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/lucide",
   "type": "module",
-  "version": "1.0.103",
+  "version": "1.0.104",
   "homepage": "https://icon-sets.iconify.design/lucide/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "ISC",
@@ -462,6 +462,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/a/arrows-from-axis-vertical.svelte"
     },
+    "./arrows-out-vertical-in-horizontal": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/a/arrows-out-vertical-in-horizontal.svelte"
+    },
     "./arrows-to-axis-dashed-horizontal": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/a/arrows-to-axis-dashed-horizontal.svelte"
@@ -661,6 +665,10 @@
     "./banknote": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/b/banknote.svelte"
+    },
+    "./banknote-arrow-bend-up-left": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/b/banknote-arrow-bend-up-left.svelte"
     },
     "./banknote-arrow-down": {
       "types": "./types/gfwqskkx.d.ts",
@@ -2370,6 +2378,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/closed-caption.svelte"
     },
+    "./clothes-iron": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/c/clothes-iron.svelte"
+    },
     "./cloud": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/c/cloud.svelte"
@@ -3669,6 +3681,10 @@
     "./folder-network": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/folder-network.svelte"
+    },
+    "./folder-off": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/folder-off.svelte"
     },
     "./folder-open": {
       "types": "./types/gfwqskkx.d.ts",
@@ -5273,6 +5289,14 @@
     "./martini": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/m/martini.svelte"
+    },
+    "./material-roll": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/material-roll.svelte"
+    },
+    "./material-roll-off": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/m/material-roll-off.svelte"
     },
     "./maximize": {
       "types": "./types/gfwqskkx.d.ts",
@@ -7246,6 +7270,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/smartphone-charging.svelte"
     },
+    "./smartphone-music": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/s/smartphone-music.svelte"
+    },
     "./smartphone-nfc": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/s/smartphone-nfc.svelte"
@@ -8326,6 +8354,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/text-initial.svelte"
     },
+    "./text-margins": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/text-margins.svelte"
+    },
     "./text-pen": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/text-pen.svelte"
@@ -8529,6 +8561,10 @@
     "./trash-off": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/t/trash-off.svelte"
+    },
+    "./trash-rotate-ccw": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/t/trash-rotate-ccw.svelte"
     },
     "./tree-deciduous": {
       "types": "./types/gfwqskkx.d.ts",
@@ -8838,6 +8874,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/u/users-collaboration.svelte"
     },
+    "./users-plus": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/u/users-plus.svelte"
+    },
     "./users-round": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/u/users-round.svelte"
@@ -8845,6 +8885,10 @@
     "./users-round-collaboration": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/u/users-round-collaboration.svelte"
+    },
+    "./users-round-plus": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/u/users-round-plus.svelte"
     },
     "./utensils": {
       "types": "./types/gfwqskkx.d.ts",
@@ -8993,6 +9037,26 @@
     "./warehouse": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/w/warehouse.svelte"
+    },
+    "./warehouse-arrow-down": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/w/warehouse-arrow-down.svelte"
+    },
+    "./warehouse-arrow-up": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/w/warehouse-arrow-up.svelte"
+    },
+    "./warehouse-lock": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/w/warehouse-lock.svelte"
+    },
+    "./warehouse-opened": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/w/warehouse-opened.svelte"
+    },
+    "./warehouse-plug": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/w/warehouse-plug.svelte"
     },
     "./warehouse-waves": {
       "types": "./types/gfwqskkx.d.ts",
