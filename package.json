@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/codex",
   "type": "module",
-  "version": "1.0.9",
+  "version": "1.0.10",
   "homepage": "https://icon-sets.iconify.design/codex/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "MIT",
@@ -362,6 +362,10 @@
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/flag.svelte"
     },
+    "./flame": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/f/flame.svelte"
+    },
     "./flask": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/f/flask.svelte"
@@ -381,6 +385,10 @@
     "./git-branch": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/g/git-branch.svelte"
+    },
+    "./git-pull-request": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/g/git-pull-request.svelte"
     },
     "./globe": {
       "types": "./types/gfwqskkx.d.ts",
@@ -457,6 +465,10 @@
     "./inbox": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/i/inbox.svelte"
+    },
+    "./indent": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/i/indent.svelte"
     },
     "./info": {
       "types": "./types/gfwqskkx.d.ts",
@@ -869,6 +881,10 @@
     "./video": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/v/video.svelte"
+    },
+    "./video-off": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/v/video-off.svelte"
     },
     "./volume": {
       "types": "./types/gfwqskkx.d.ts",
