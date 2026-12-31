@@ -1,7 +1,7 @@
 {
   "name": "@iconify-svelte/kubai-line",
   "type": "module",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "homepage": "https://icon-sets.iconify.design/kubai-line/",
   "bugs": "https://github.com/iconify/icons-svelte/issues",
   "license": "MIT",
@@ -4853,6 +4853,14 @@
     "./rotate-cw": {
       "types": "./types/gfwqskkx.d.ts",
       "svelte": "./components/r/rotate-cw.svelte"
+    },
+    "./rotate-to-landscape": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/rotate-to-landscape.svelte"
+    },
+    "./rotate-to-portrait": {
+      "types": "./types/gfwqskkx.d.ts",
+      "svelte": "./components/r/rotate-to-portrait.svelte"
     },
     "./route": {
       "types": "./types/gfwqskkx.d.ts",
